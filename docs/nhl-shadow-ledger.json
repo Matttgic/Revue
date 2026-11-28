@@ -1,6 +1,6 @@
 {
   "version": "nhl_clairvoyance_moneypuck_shadow_v1",
-  "updated_at_utc": "2026-11-28T07:38:29.140259+00:00",
+  "updated_at_utc": "2026-11-28T16:12:53.086871+00:00",
   "rule": "Immutable predictions only if created >=20 minutes before kickoff",
   "evaluation": "2-way NHL final including OT/SO; Brier mean; no wagers/ROI",
   "events": [
@@ -16156,6 +16156,51 @@
           "name": "Leevi Merilinen",
           "games": 19,
           "save_pct": 0.8848
+        },
+        "selection_rule": "Most games played, not projected/confirmed starters"
+      },
+      "model_id": "clairvoyance_nhl_backend_formula_with_revue_elo_proxy",
+      "status": "pending",
+      "resolved_at_utc": null,
+      "result": null,
+      "home_goals": null,
+      "away_goals": null,
+      "brier": null,
+      "research_brier": null
+    },
+    {
+      "event_id": "2026020430",
+      "home": "NSH",
+      "away": "OTT",
+      "kickoff_utc": "2026-11-30T18:00:00+00:00",
+      "locked_at_utc": "2026-11-28T16:12:53.086871+00:00",
+      "source_prediction_at_utc": "2026-11-28T16:12:53.086871+00:00",
+      "home_win_probability": 0.41,
+      "away_win_probability": 0.59,
+      "research_home_win_probability": 0.424,
+      "research_model_id": "revue_nhl_low_sample_shrink_v1",
+      "source_updated_utc": {
+        "teams": "2026-11-28T11:42:09+00:00",
+        "goalies": "2026-11-28T11:42:30+00:00"
+      },
+      "source_snapshot_utc": {
+        "teams": "2026-11-28T15:47:06.015640+00:00",
+        "goalies": "2026-11-28T15:47:06.249646+00:00"
+      },
+      "xg_games_observed": {
+        "home": 25,
+        "away": 27
+      },
+      "historical_goalie_proxy": {
+        "home": {
+          "name": "Juuse Saros",
+          "games": 19,
+          "save_pct": 0.914
+        },
+        "away": {
+          "name": "Linus Ullmark",
+          "games": 15,
+          "save_pct": 0.9326
         },
         "selection_rule": "Most games played, not projected/confirmed starters"
       },
