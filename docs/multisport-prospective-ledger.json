@@ -25069,18 +25069,25 @@
       "away": "MTL",
       "kickoff_utc": "2026-11-28T21:00:00+00:00",
       "locked_at_utc": "2026-11-26T01:06:35.469310+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "revue_multisports_score_model": {
           "p_home": 0.5374,
           "source_generated_utc": "2026-11-26T01:06:05.883170+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 1,
+      "score": {
+        "home": 6,
+        "away": 2
+      },
+      "resolved_at_utc": "2026-11-29T00:28:00.493900+00:00",
+      "brier_by_model": {
+        "revue_multisports_score_model": 0.213999
+      },
+      "logloss_by_model": {
+        "revue_multisports_score_model": 0.621013
+      },
       "real_bet": false,
       "staked_units": 0
     },
@@ -25092,7 +25099,7 @@
       "away": "Magic",
       "kickoff_utc": "2026-11-28T22:00:00+00:00",
       "locked_at_utc": "2026-11-26T01:06:35.469310+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "revue_ensemble_mc_bayes_elo": {
           "p_home": 0.50418,
@@ -25103,11 +25110,20 @@
           "source_generated_utc": "2026-11-26T01:06:05.883170+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 0,
+      "score": {
+        "home": 91,
+        "away": 116
+      },
+      "resolved_at_utc": "2026-11-29T00:28:00.493900+00:00",
+      "brier_by_model": {
+        "revue_ensemble_mc_bayes_elo": 0.254197,
+        "revue_multisports_score_model": 0.267703
+      },
+      "logloss_by_model": {
+        "revue_ensemble_mc_bayes_elo": 0.701542,
+        "revue_multisports_score_model": 0.728567
+      },
       "real_bet": false,
       "staked_units": 0
     },
