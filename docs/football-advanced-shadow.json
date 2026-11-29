@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-29T17:55:55.300912+00:00",
+  "generated_at_utc": "2026-11-29T19:29:45.994836+00:00",
   "status": "shadow_experimental_never_auto_bet",
   "licensed_advanced_features": {
     "status": "no_authorized_source",
@@ -48,17 +48,17 @@
       ],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 19,
+        "n": 20,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.6206,
-          "logloss": 1.03837
+          "brier": 0.63195,
+          "logloss": 1.05279
         },
         "baseline": {
-          "brier": 0.62206,
-          "logloss": 1.03921
+          "brier": 0.6345,
+          "logloss": 1.05612
         },
-        "shadow_brier_delta_vs_baseline": -0.00146,
+        "shadow_brier_delta_vs_baseline": -0.00255,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
@@ -77,14 +77,14 @@
             "away": 6
           },
           "probabilities": {
-            "home_win_90": 0.5541,
-            "draw_90": 0.20833,
-            "away_win_90": 0.23757,
-            "over_2_5": 0.70532
+            "home_win_90": 0.55332,
+            "draw_90": 0.20867,
+            "away_win_90": 0.23801,
+            "over_2_5": 0.70447
           },
           "expected_score": {
-            "home": 2.267,
-            "away": 1.38
+            "home": 2.262,
+            "away": 1.379
           },
           "xg_used": false,
           "espn_stats_used": true,
@@ -133,14 +133,14 @@
         "n": 16,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.63694,
-          "logloss": 1.06424
+          "brier": 0.63683,
+          "logloss": 1.06408
         },
         "baseline": {
           "brier": 0.63586,
           "logloss": 1.0565
         },
-        "shadow_brier_delta_vs_baseline": 0.00108,
+        "shadow_brier_delta_vs_baseline": 0.00097,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
@@ -190,13 +190,13 @@
             "away": 7
           },
           "probabilities": {
-            "home_win_90": 0.31564,
-            "draw_90": 0.21303,
-            "away_win_90": 0.47133,
-            "over_2_5": 0.75055
+            "home_win_90": 0.31713,
+            "draw_90": 0.21292,
+            "away_win_90": 0.46995,
+            "over_2_5": 0.75191
           },
           "expected_score": {
-            "home": 1.724,
+            "home": 1.733,
             "away": 2.2
           },
           "xg_used": false,
@@ -221,14 +221,14 @@
             "away": 7
           },
           "probabilities": {
-            "home_win_90": 0.19703,
-            "draw_90": 0.19614,
-            "away_win_90": 0.60683,
-            "over_2_5": 0.68156
+            "home_win_90": 0.19694,
+            "draw_90": 0.1958,
+            "away_win_90": 0.60726,
+            "over_2_5": 0.68282
           },
           "expected_score": {
-            "home": 1.157,
-            "away": 2.356
+            "home": 1.159,
+            "away": 2.361
           },
           "xg_used": false,
           "espn_stats_used": true,
@@ -243,68 +243,36 @@
       ],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 26,
+        "n": 27,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.58767,
-          "logloss": 0.98475
+          "brier": 0.57122,
+          "logloss": 0.96199
         },
         "baseline": {
-          "brier": 0.59159,
-          "logloss": 0.99495
+          "brier": 0.57747,
+          "logloss": 0.97545
         },
-        "shadow_brier_delta_vs_baseline": -0.00392,
+        "shadow_brier_delta_vs_baseline": -0.00625,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
     "BUNDESLIGA": {
       "name": "Bundesliga",
-      "games": [
-        {
-          "event_id": "401884727",
-          "home": "Dortmund",
-          "away": "Leverkusen",
-          "start_utc": "2026-11-29T18:30:00+00:00",
-          "league": "BUNDESLIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 6,
-            "away": 6
-          },
-          "probabilities": {
-            "home_win_90": 0.4434,
-            "draw_90": 0.24303,
-            "away_win_90": 0.31357,
-            "over_2_5": 0.62288
-          },
-          "expected_score": {
-            "home": 1.766,
-            "away": 1.447
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-11-22T03:39:07.474382+00:00",
-            "away": "2026-11-22T03:39:07.474382+00:00"
-          }
-        }
-      ],
+      "games": [],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 16,
+        "n": 17,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.67024,
-          "logloss": 1.09987
+          "brier": 0.67657,
+          "logloss": 1.10675
         },
         "baseline": {
-          "brier": 0.6731,
-          "logloss": 1.11022
+          "brier": 0.67861,
+          "logloss": 1.11527
         },
-        "shadow_brier_delta_vs_baseline": -0.00286,
+        "shadow_brier_delta_vs_baseline": -0.00204,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
@@ -345,17 +313,17 @@
       ],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 16,
+        "n": 17,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.5677,
-          "logloss": 0.96987
+          "brier": 0.55976,
+          "logloss": 0.95791
         },
         "baseline": {
-          "brier": 0.57057,
-          "logloss": 0.96923
+          "brier": 0.56253,
+          "logloss": 0.9573
         },
-        "shadow_brier_delta_vs_baseline": -0.00287,
+        "shadow_brier_delta_vs_baseline": -0.00277,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
