@@ -1,61 +1,9 @@
 {
   "version": "revue_phase10_multisport_model_candidates_v1",
   "status": "shadow_research_only_unvalidated",
-  "generated_at_utc": "2026-11-29T16:18:17.353541+00:00",
-  "fixture_inventory_source_at_utc": "2026-11-29T12:31:06.758003+00:00",
+  "generated_at_utc": "2026-11-29T17:40:57.672216+00:00",
+  "fixture_inventory_source_at_utc": "2026-11-29T16:18:17.400284+00:00",
   "models": [
-    {
-      "event_id": "401874769",
-      "league": "SERIEA",
-      "home": "AS Roma",
-      "away": "Monza",
-      "start_utc": "2026-11-29T17:00:00+00:00",
-      "model_id": "revue_football_espn_shots_log_pool_v1",
-      "status": "shadow_research_only_unvalidated",
-      "probabilities": {
-        "home_win_90": 0.662521,
-        "draw_90": 0.160291,
-        "away_win_90": 0.177188,
-        "over_2_5": 0.789695
-      },
-      "calibrated": false,
-      "source_sql_parity": false,
-      "bookable_price_verified": false,
-      "EV": null,
-      "betting_recommendation": null,
-      "inputs_observed_utc": {
-        "multisports": "2026-11-29T14:54:52.060073+00:00",
-        "espn_shots_shadow": "2026-11-29T14:54:55.481220+00:00"
-      },
-      "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
-      "model_disagreement_tv": 0.06415
-    },
-    {
-      "event_id": "401882795",
-      "league": "LALIGA",
-      "home": "Celta Vigo",
-      "away": "Villarreal",
-      "start_utc": "2026-11-29T17:30:00+00:00",
-      "model_id": "revue_football_espn_shots_log_pool_v1",
-      "status": "shadow_research_only_unvalidated",
-      "probabilities": {
-        "home_win_90": 0.32621,
-        "draw_90": 0.321717,
-        "away_win_90": 0.352073,
-        "over_2_5": 0.30976
-      },
-      "calibrated": false,
-      "source_sql_parity": false,
-      "bookable_price_verified": false,
-      "EV": null,
-      "betting_recommendation": null,
-      "inputs_observed_utc": {
-        "multisports": "2026-11-29T14:54:52.060073+00:00",
-        "espn_shots_shadow": "2026-11-29T14:54:55.481220+00:00"
-      },
-      "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
-      "model_disagreement_tv": 0.02131
-    },
     {
       "event_id": "401884727",
       "league": "BUNDESLIGA",
@@ -640,19 +588,19 @@
     }
   ],
   "metrics": {
-    "candidates": 27,
-    "events_covered": 27,
+    "candidates": 25,
+    "events_covered": 25,
     "models_by_league": {
-      "SERIEA": 4,
-      "LALIGA": 3,
       "BUNDESLIGA": 1,
       "LIGUE1": 1,
+      "SERIEA": 3,
+      "LALIGA": 2,
       "NBA": 17,
       "PL": 1
     },
     "decisions": {
-      "not_pregame_20m": 12,
-      "football_correlated_research_pool": 10,
+      "not_pregame_20m": 4,
+      "football_correlated_research_pool": 8,
       "nba_advanced_prior_mode_unverified": 17
     }
   },
