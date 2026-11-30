@@ -1,10 +1,38 @@
 {
-  "generated_at_utc": "2026-11-30T15:57:40.875685+00:00",
+  "generated_at_utc": "2026-11-30T18:27:58.437178+00:00",
   "date_paris": "2026-11-30",
   "days": 3,
   "status": "prototype_non_calibre",
   "disclaimer": "Probabilités de recherche non calibrées. Sans cotes françaises ni EV. Aucun conseil de pari.",
   "competitions": {
+    "NFL": {
+      "name": "NFL",
+      "sport": "Football américain",
+      "model": "points",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401873094",
+          "home": "Buccaneers",
+          "away": "Panthers",
+          "start_utc": "2026-12-01T01:15:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win": 0.5503,
+            "away_win": 0.4497
+          },
+          "expected_score": {
+            "home": 24.7,
+            "away": 21.2
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 7
+          }
+        }
+      ]
+    },
     "NCAAB": {
       "name": "NCAA Basketball",
       "sport": "Basket",
@@ -176,34 +204,6 @@
       "model": "points",
       "status": "ok",
       "games": []
-    },
-    "NFL": {
-      "name": "NFL",
-      "sport": "Football américain",
-      "model": "points",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401873094",
-          "home": "Buccaneers",
-          "away": "Panthers",
-          "start_utc": "2026-12-01T01:15:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win": 0.5503,
-            "away_win": 0.4497
-          },
-          "expected_score": {
-            "home": 24.7,
-            "away": 21.2
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 7
-          }
-        }
-      ]
     },
     "NBA": {
       "name": "NBA",
@@ -726,58 +726,6 @@
         }
       ]
     },
-    "SERIEA": {
-      "name": "Serie A",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401875095",
-          "home": "Lecce",
-          "away": "Atalanta",
-          "start_utc": "2026-11-30T17:30:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.34,
-            "draw_90": 0.2087,
-            "away_win_90": 0.4513,
-            "over_2_5": 0.7363
-          },
-          "expected_score": {
-            "home": 1.73,
-            "away": 2.1
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 7
-          }
-        },
-        {
-          "event_id": "401875019",
-          "home": "Cagliari",
-          "away": "Milan",
-          "start_utc": "2026-11-30T19:45:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.2291,
-            "draw_90": 0.1955,
-            "away_win_90": 0.5754,
-            "over_2_5": 0.666
-          },
-          "expected_score": {
-            "home": 1.18,
-            "away": 2.25
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 7
-          }
-        }
-      ]
-    },
     "LALIGA": {
       "name": "La Liga",
       "sport": "Football",
@@ -852,6 +800,36 @@
         }
       ]
     },
+    "SERIEA": {
+      "name": "Serie A",
+      "sport": "Football",
+      "model": "soccer",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401875019",
+          "home": "Cagliari",
+          "away": "Milan",
+          "start_utc": "2026-11-30T19:45:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win_90": 0.2291,
+            "draw_90": 0.1955,
+            "away_win_90": 0.5754,
+            "over_2_5": 0.666
+          },
+          "expected_score": {
+            "home": 1.18,
+            "away": 2.25
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 7
+          }
+        }
+      ]
+    },
     "BUNDESLIGA": {
       "name": "Bundesliga",
       "sport": "Football",
@@ -886,30 +864,6 @@
       "model": "Elo + Poisson NHL",
       "status": "ok",
       "games": [
-        {
-          "event_id": "2026020430",
-          "home": "NSH",
-          "away": "OTT",
-          "start_utc": "2026-11-30T18:00:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win": 0.504,
-            "away_win": 0.496,
-            "regulation_draw": 0.1669,
-            "over_4_5": 0.713,
-            "over_5_5": 0.552,
-            "over_6_5": 0.3913
-          },
-          "expected_score": {
-            "home": 2.996,
-            "away": 2.99
-          },
-          "odds": null,
-          "training_games": {
-            "previous_season": 1312,
-            "current_season": 429
-          }
-        },
         {
           "event_id": "2026020431",
           "home": "NYR",
@@ -1262,76 +1216,6 @@
       "status": "ok",
       "games": [
         {
-          "event_id": "WTA:186896",
-          "home": "Polona Hercog",
-          "away": "Lea Ma",
-          "start_utc": "2026-11-30T16:30:00+00:00",
-          "status": "historique_insuffisant",
-          "model": "elo_individuel",
-          "probabilities": null,
-          "training_games": {
-            "home": 0,
-            "away": 0
-          },
-          "odds": null
-        },
-        {
-          "event_id": "WTA:186904",
-          "home": "Martina Colmegna",
-          "away": "Zhibek Kulambayeva",
-          "start_utc": "2026-11-30T16:30:00+00:00",
-          "status": "historique_insuffisant",
-          "model": "elo_individuel",
-          "probabilities": null,
-          "training_games": {
-            "home": 0,
-            "away": 0
-          },
-          "odds": null
-        },
-        {
-          "event_id": "WTA:187622",
-          "home": "Dulce Maria Villarreal",
-          "away": "Abigail Rencheli",
-          "start_utc": "2026-11-30T16:30:00+00:00",
-          "status": "historique_insuffisant",
-          "model": "elo_individuel",
-          "probabilities": null,
-          "training_games": {
-            "home": 0,
-            "away": 1
-          },
-          "odds": null
-        },
-        {
-          "event_id": "WTA:186899",
-          "home": "Laura Pigossi",
-          "away": "Valentina Vargas",
-          "start_utc": "2026-11-30T18:00:00+00:00",
-          "status": "historique_insuffisant",
-          "model": "elo_individuel",
-          "probabilities": null,
-          "training_games": {
-            "home": 0,
-            "away": 0
-          },
-          "odds": null
-        },
-        {
-          "event_id": "WTA:186900",
-          "home": "Carolina Alves",
-          "away": "Aran Teixido Garcia",
-          "start_utc": "2026-11-30T18:00:00+00:00",
-          "status": "historique_insuffisant",
-          "model": "elo_individuel",
-          "probabilities": null,
-          "training_games": {
-            "home": 1,
-            "away": 0
-          },
-          "odds": null
-        },
-        {
           "event_id": "WTA:186889",
           "home": "Justina Gonzalez Daniele",
           "away": "Julia Riera",
@@ -1668,9 +1552,20 @@
     "feeds_ok": 18,
     "feeds_partial": 0,
     "feeds_failed": 0,
-    "fixtures": 77,
-    "predicted": 55,
+    "fixtures": 70,
+    "predicted": 53,
     "league_feed_diagnostics": {
+      "NFL": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 65,
+        "cache_hits": 58,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 132,
+        "range_min": "2026-10-02",
+        "range_max": "2026-12-04"
+      },
       "NCAAB": {
         "status": "ok",
         "requests_ok": 7,
@@ -1692,17 +1587,6 @@
         "events": 7,
         "range_min": "2026-10-17",
         "range_max": "2026-11-01"
-      },
-      "NFL": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 65,
-        "cache_hits": 58,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 132,
-        "range_min": "2026-10-02",
-        "range_max": "2026-12-04"
       },
       "NBA": {
         "status": "ok",
@@ -1737,17 +1621,6 @@
         "range_min": "2026-10-10",
         "range_max": "2026-12-03"
       },
-      "SERIEA": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 60,
-        "cache_hits": 53,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 81,
-        "range_min": "2026-10-10",
-        "range_max": "2026-12-04"
-      },
       "LALIGA": {
         "status": "ok",
         "requests_ok": 7,
@@ -1757,6 +1630,17 @@
         "errors": [],
         "events": 74,
         "range_min": "2026-10-09",
+        "range_max": "2026-12-04"
+      },
+      "SERIEA": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 60,
+        "cache_hits": 53,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 81,
+        "range_min": "2026-10-10",
         "range_max": "2026-12-04"
       },
       "BUNDESLIGA": {
@@ -1805,7 +1689,7 @@
       },
       "NHL": {
         "status": "ok",
-        "events": 15,
+        "events": 14,
         "source": "Revue NHL independent (API NHL)"
       },
       "ATP": {
@@ -1814,7 +1698,7 @@
       },
       "WTA": {
         "status": "ok",
-        "events": 13
+        "events": 8
       },
       "UFC": {
         "status": "ok",
