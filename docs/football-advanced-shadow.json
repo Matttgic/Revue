@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T21:27:28.614665+00:00",
+  "generated_at_utc": "2026-11-30T23:58:07.386557+00:00",
   "status": "shadow_experimental_never_auto_bet",
   "licensed_advanced_features": {
     "status": "no_authorized_source",
@@ -292,6 +292,37 @@
             "home": "2026-11-30T02:07:37.310438+00:00",
             "away": "2026-11-30T02:07:37.310438+00:00"
           }
+        },
+        {
+          "event_id": "401878749",
+          "home": "Spurs",
+          "away": "Fulham",
+          "start_utc": "2026-12-03T20:00:00+00:00",
+          "league": "PL",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 7,
+            "away": 7
+          },
+          "probabilities": {
+            "home_win_90": 0.51727,
+            "draw_90": 0.2821,
+            "away_win_90": 0.20063,
+            "over_2_5": 0.37836
+          },
+          "expected_score": {
+            "home": 1.455,
+            "away": 0.749
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-30T02:07:37.310438+00:00",
+            "away": "2026-11-30T02:07:37.310438+00:00"
+          }
         }
       ],
       "evaluation": {
@@ -378,17 +409,17 @@
       ],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 18,
+        "n": 19,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.65515,
-          "logloss": 1.08705
+          "brier": 0.66375,
+          "logloss": 1.0963
         },
         "baseline": {
-          "brier": 0.64814,
-          "logloss": 1.0709
+          "brier": 0.65897,
+          "logloss": 1.08477
         },
-        "shadow_brier_delta_vs_baseline": 0.00701,
+        "shadow_brier_delta_vs_baseline": 0.00478,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
@@ -397,17 +428,17 @@
       "games": [],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 29,
+        "n": 30,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.56021,
-          "logloss": 0.94677
+          "brier": 0.5492,
+          "logloss": 0.93177
         },
         "baseline": {
-          "brier": 0.56877,
-          "logloss": 0.96261
+          "brier": 0.55884,
+          "logloss": 0.94894
         },
-        "shadow_brier_delta_vs_baseline": -0.00856,
+        "shadow_brier_delta_vs_baseline": -0.00964,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
@@ -451,7 +482,256 @@
     },
     "MLS": {
       "name": "MLS",
-      "games": [],
+      "games": [
+        {
+          "event_id": "401933719",
+          "home": "New England",
+          "away": "Philadelphia",
+          "start_utc": "2026-12-03T00:00:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 9
+          },
+          "probabilities": {
+            "home_win_90": 0.35576,
+            "draw_90": 0.27863,
+            "away_win_90": 0.36561,
+            "over_2_5": 0.48253
+          },
+          "expected_score": {
+            "home": 1.276,
+            "away": 1.327
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-29T10:51:01.760609+00:00",
+            "away": "2026-11-29T10:51:01.760609+00:00"
+          }
+        },
+        {
+          "event_id": "401933720",
+          "home": "Miami",
+          "away": "Columbus",
+          "start_utc": "2026-12-03T00:30:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 9
+          },
+          "probabilities": {
+            "home_win_90": 0.28106,
+            "draw_90": 0.22537,
+            "away_win_90": 0.49357,
+            "over_2_5": 0.67393
+          },
+          "expected_score": {
+            "home": 1.44,
+            "away": 2.032
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-28T13:31:51.127961+00:00",
+            "away": "2026-11-28T13:31:51.127961+00:00"
+          }
+        },
+        {
+          "event_id": "401933716",
+          "home": "Dallas",
+          "away": "Portland",
+          "start_utc": "2026-12-03T01:00:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 9
+          },
+          "probabilities": {
+            "home_win_90": 0.48813,
+            "draw_90": 0.22917,
+            "away_win_90": 0.2827,
+            "over_2_5": 0.66078
+          },
+          "expected_score": {
+            "home": 1.978,
+            "away": 1.424
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-29T17:55:54.691804+00:00",
+            "away": "2026-11-29T17:55:54.691804+00:00"
+          }
+        },
+        {
+          "event_id": "401933718",
+          "home": "Chicago",
+          "away": "Charlotte",
+          "start_utc": "2026-12-03T01:00:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 10,
+            "away": 9
+          },
+          "probabilities": {
+            "home_win_90": 0.35937,
+            "draw_90": 0.20013,
+            "away_win_90": 0.4405,
+            "over_2_5": 0.82461
+          },
+          "expected_score": {
+            "home": 2.115,
+            "away": 2.369
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-29T09:25:11.916753+00:00",
+            "away": "2026-11-29T09:25:11.916753+00:00"
+          }
+        },
+        {
+          "event_id": "401933736",
+          "home": "Nashville",
+          "away": "Cincinnati",
+          "start_utc": "2026-12-03T01:00:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 11
+          },
+          "probabilities": {
+            "home_win_90": 0.46686,
+            "draw_90": 0.27626,
+            "away_win_90": 0.25688,
+            "over_2_5": 0.44835
+          },
+          "expected_score": {
+            "home": 1.487,
+            "away": 0.982
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-29T12:24:32.188014+00:00",
+            "away": "2026-11-29T12:24:32.188014+00:00"
+          }
+        },
+        {
+          "event_id": "401933735",
+          "home": "St. Louis",
+          "away": "LAFC",
+          "start_utc": "2026-12-03T01:30:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 8
+          },
+          "probabilities": {
+            "home_win_90": 0.37231,
+            "draw_90": 0.22385,
+            "away_win_90": 0.40385,
+            "over_2_5": 0.72369
+          },
+          "expected_score": {
+            "home": 1.817,
+            "away": 1.938
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-29T14:54:55.147778+00:00",
+            "away": "2026-11-29T14:54:55.147778+00:00"
+          }
+        },
+        {
+          "event_id": "401933717",
+          "home": "Vancouver",
+          "away": "Salt Lake",
+          "start_utc": "2026-12-03T02:00:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 10,
+            "away": 10
+          },
+          "probabilities": {
+            "home_win_90": 0.51811,
+            "draw_90": 0.25595,
+            "away_win_90": 0.22594,
+            "over_2_5": 0.498
+          },
+          "expected_score": {
+            "home": 1.68,
+            "away": 0.986
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-28T16:31:38.389607+00:00",
+            "away": "2026-11-28T16:31:38.389607+00:00"
+          }
+        },
+        {
+          "event_id": "401933715",
+          "home": "San Jose",
+          "away": "Houston",
+          "start_utc": "2026-12-03T03:00:00+00:00",
+          "league": "MLS",
+          "model": "advanced_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 9
+          },
+          "probabilities": {
+            "home_win_90": 0.40598,
+            "draw_90": 0.25075,
+            "away_win_90": 0.34327,
+            "over_2_5": 0.59942
+          },
+          "expected_score": {
+            "home": 1.62,
+            "away": 1.482
+          },
+          "xg_used": false,
+          "espn_stats_used": true,
+          "status": "shadow_non_calibre",
+          "odds": null,
+          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
+          "espn_features_published_at": {
+            "home": "2026-11-29T09:25:11.916753+00:00",
+            "away": "2026-11-29T09:25:11.916753+00:00"
+          }
+        }
+      ],
       "evaluation": {
         "status": "small_historical_score_backtest",
         "n": 45,
