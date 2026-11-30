@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-11-30T02:07:39.702985+00:00",
+  "generated_at_utc": "2026-11-30T04:56:00.480797+00:00",
   "mode": "SHADOW_NO_BET",
   "source": "ESPN archived scores",
   "leagues": {
@@ -182,18 +182,18 @@
           "status": "shadow_non_calibre",
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
-            "home": 15,
+            "home": 16,
             "away": 15
           },
           "probabilities": {
-            "home_win": 0.60061,
-            "away_win": 0.39939
+            "home_win": 0.58704,
+            "away_win": 0.41296
           },
           "odds": null,
-          "expected_margin_home": 1.907,
+          "expected_margin_home": 1.477,
           "components": {
-            "elo_probability": 0.6226,
-            "margin_probability": 0.5631,
+            "elo_probability": 0.6094,
+            "margin_probability": 0.549,
             "last_games_form": 5
           }
         },
@@ -230,18 +230,18 @@
           "status": "shadow_non_calibre",
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
-            "home": 13,
+            "home": 14,
             "away": 13
           },
           "probabilities": {
-            "home_win": 0.55845,
-            "away_win": 0.44155
+            "home_win": 0.56344,
+            "away_win": 0.43656
           },
           "odds": null,
-          "expected_margin_home": 0.864,
+          "expected_margin_home": 0.573,
           "components": {
-            "elo_probability": 0.5759,
-            "margin_probability": 0.5287,
+            "elo_probability": 0.5895,
+            "margin_probability": 0.519,
             "last_games_form": 5
           }
         },
@@ -604,20 +604,44 @@
             "margin_probability": 0.6286,
             "last_games_form": 5
           }
+        },
+        {
+          "event_id": "401910084",
+          "league": "NBA",
+          "home": "Clippers",
+          "away": "Timberwolves",
+          "start_utc": "2026-12-03T03:30:00+00:00",
+          "status": "shadow_non_calibre",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 14,
+            "away": 15
+          },
+          "probabilities": {
+            "home_win": 0.39497,
+            "away_win": 0.60503
+          },
+          "odds": null,
+          "expected_margin_home": -3.019,
+          "components": {
+            "elo_probability": 0.3916,
+            "margin_probability": 0.4007,
+            "last_games_form": 5
+          }
         }
       ],
       "evaluation": {
-        "n": 113,
+        "n": 116,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.22802,
-          "logloss_binary": 0.64786
+          "brier_binary": 0.22533,
+          "logloss_binary": 0.64231
         },
         "baseline": {
-          "brier_binary": 0.22619,
-          "logloss_binary": 0.64363
+          "brier_binary": 0.22319,
+          "logloss_binary": 0.63738
         },
-        "brier_delta_candidate_minus_baseline": 0.00183,
+        "brier_delta_candidate_minus_baseline": 0.00214,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
@@ -887,6 +911,60 @@
           },
           "probabilities": null,
           "odds": null
+        },
+        {
+          "event_id": "401906763",
+          "league": "NCAAB",
+          "home": "Miami",
+          "away": "Alabama",
+          "start_utc": "2026-12-03T02:15:00+00:00",
+          "status": "shadow_non_calibre",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 9,
+            "away": 8
+          },
+          "probabilities": {
+            "home_win": 0.60532,
+            "away_win": 0.39468
+          },
+          "odds": null,
+          "expected_margin_home": 3.523,
+          "components": {
+            "elo_probability": 0.5934,
+            "margin_probability": 0.6256,
+            "last_games_form": 5
+          }
+        },
+        {
+          "event_id": "401929187",
+          "league": "NCAAB",
+          "home": "Gonzaga",
+          "away": "Eastern Oregon",
+          "start_utc": "2026-12-03T03:00:00+00:00",
+          "status": "insufficient_history",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 7,
+            "away": 0
+          },
+          "probabilities": null,
+          "odds": null
+        },
+        {
+          "event_id": "401921879",
+          "league": "NCAAB",
+          "home": "USC",
+          "away": "Washington",
+          "start_utc": "2026-12-03T03:30:00+00:00",
+          "status": "insufficient_history",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 8,
+            "away": 1
+          },
+          "probabilities": null,
+          "odds": null
         }
       ],
       "evaluation": {
@@ -932,17 +1010,17 @@
         }
       ],
       "evaluation": {
-        "n": 78,
+        "n": 79,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.23013,
-          "logloss_binary": 0.65284
+          "brier_binary": 0.23203,
+          "logloss_binary": 0.65673
         },
         "baseline": {
-          "brier_binary": 0.23085,
-          "logloss_binary": 0.65367
+          "brier_binary": 0.23351,
+          "logloss_binary": 0.65921
         },
-        "brier_delta_candidate_minus_baseline": -0.00072,
+        "brier_delta_candidate_minus_baseline": -0.00148,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
