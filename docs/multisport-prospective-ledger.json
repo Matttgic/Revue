@@ -26821,18 +26821,25 @@
       "away": "MTL",
       "kickoff_utc": "2026-12-01T02:30:00+00:00",
       "locked_at_utc": "2026-11-29T01:21:46.188052+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "revue_multisports_score_model": {
           "p_home": 0.5455,
           "source_generated_utc": "2026-11-29T00:33:12.196350+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 1,
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "resolved_at_utc": "2026-12-01T06:44:11.367824+00:00",
+      "brier_by_model": {
+        "revue_multisports_score_model": 0.20657
+      },
+      "logloss_by_model": {
+        "revue_multisports_score_model": 0.606052
+      },
       "real_bet": false,
       "staked_units": 0
     },
@@ -26844,7 +26851,7 @@
       "away": "Pelicans",
       "kickoff_utc": "2026-12-01T03:00:00+00:00",
       "locked_at_utc": "2026-11-29T01:21:46.188052+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "revue_ensemble_mc_bayes_elo": {
           "p_home": 0.50746,
@@ -26855,11 +26862,20 @@
           "source_generated_utc": "2026-11-29T00:33:12.196350+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 0,
+      "score": {
+        "home": 105,
+        "away": 113
+      },
+      "resolved_at_utc": "2026-12-01T06:44:11.367824+00:00",
+      "brier_by_model": {
+        "revue_ensemble_mc_bayes_elo": 0.257516,
+        "revue_multisports_score_model": 0.269984
+      },
+      "logloss_by_model": {
+        "revue_ensemble_mc_bayes_elo": 0.70818,
+        "revue_multisports_score_model": 0.733136
+      },
       "real_bet": false,
       "staked_units": 0
     },
