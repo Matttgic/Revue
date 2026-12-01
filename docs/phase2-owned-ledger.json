@@ -52356,13 +52356,30 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-01T10:42:42.079775+00:00",
+      "home_score": 105,
+      "away_score": 113,
+      "result": "away",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.53996832,
+          "log_loss": 0.73313619
+        },
+        "own_elo": {
+          "brier": 0.30402078,
+          "log_loss": 0.49410797
+        },
+        "advanced_team": {
+          "brier": 0.53832763,
+          "log_loss": 0.73149308
+        },
+        "montecarlo_bayes": {
+          "brier": 0.5150313,
+          "log_loss": 0.7081796
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -71641,6 +71658,23 @@
       "home_after": 1479.46,
       "away_after": 1512.46,
       "observed_home_outcome": 0
+    },
+    "NBA:401910067": {
+      "key": "NBA:401910067",
+      "league": "NBA",
+      "event_id": "401910067",
+      "home": "Kings",
+      "away": "Pelicans",
+      "start_utc": "2026-12-01T03:00:00+00:00",
+      "observed_at_utc": "2026-12-01T10:42:42.079775+00:00",
+      "home_score": 105,
+      "away_score": 113,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1361.14,
+      "away_before": 1436.87,
+      "home_after": 1351.71,
+      "away_after": 1446.3,
+      "observed_home_outcome": 0
     }
   },
   "elo_ratings": {
@@ -71656,7 +71690,7 @@
       "Celtics": 1547.66,
       "76ers": 1574.77,
       "Warriors": 1533.15,
-      "Kings": 1361.14,
+      "Kings": 1351.71,
       "Suns": 1486.02,
       "Spurs": 1594.28,
       "Rockets": 1601.57,
@@ -71674,7 +71708,7 @@
       "Knicks": 1533.14,
       "Jazz": 1416.39,
       "Lakers": 1577.94,
-      "Pelicans": 1436.87,
+      "Pelicans": 1446.3,
       "Grizzlies": 1579.16
     },
     "MLB": {
@@ -72017,5 +72051,5 @@
       "Dayton": 1513.22
     }
   },
-  "updated_at_utc": "2026-12-01T05:00:35.512559+00:00"
+  "updated_at_utc": "2026-12-01T15:56:52.560534+00:00"
 }
