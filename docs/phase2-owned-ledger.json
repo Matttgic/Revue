@@ -51747,13 +51747,30 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-01T05:00:21.184324+00:00",
+      "home_score": 20,
+      "away_score": 38,
+      "result": "away",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.607202,
+          "log_loss": 0.80073239
+        },
+        "own_elo": {
+          "brier": 0.47258977,
+          "log_loss": 0.66572994
+        },
+        "advanced_team": {
+          "brier": 0.60420826,
+          "log_loss": 0.79770802
+        },
+        "montecarlo_bayes": {
+          "brier": 0.57187235,
+          "log_loss": 0.7651374
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -71607,6 +71624,23 @@
       "home_after": 1394.75,
       "away_after": 1594.28,
       "observed_home_outcome": 1
+    },
+    "NFL:401873094": {
+      "key": "NFL:401873094",
+      "league": "NFL",
+      "event_id": "401873094",
+      "home": "Buccaneers",
+      "away": "Panthers",
+      "start_utc": "2026-12-01T01:15:00+00:00",
+      "observed_at_utc": "2026-12-01T05:00:21.184324+00:00",
+      "home_score": 20,
+      "away_score": 38,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1491.13,
+      "away_before": 1500.79,
+      "home_after": 1479.46,
+      "away_after": 1512.46,
+      "observed_home_outcome": 0
     }
   },
   "elo_ratings": {
@@ -71784,9 +71818,9 @@
       "Ravens": 1433.42,
       "Rams": 1534.79,
       "Bills": 1573.9,
-      "Panthers": 1500.79,
+      "Panthers": 1512.46,
       "Giants": 1521.35,
-      "Buccaneers": 1491.13,
+      "Buccaneers": 1479.46,
       "Chiefs": 1510.44,
       "Cowboys": 1485.15,
       "Commanders": 1524.68
@@ -71983,5 +72017,5 @@
       "Dayton": 1513.22
     }
   },
-  "updated_at_utc": "2026-12-01T04:53:19.085821+00:00"
+  "updated_at_utc": "2026-12-01T05:00:35.512559+00:00"
 }
