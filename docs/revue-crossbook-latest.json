@@ -1,21 +1,21 @@
 {
   "version": "revue_quotations_crossbook_coverage_v1",
-  "generated_at_utc": "2026-11-30T14:21:34.620512+00:00",
+  "generated_at_utc": "2026-12-01T05:00:22.087965+00:00",
   "status": "math_only_quotes_observed_no_bookable_confirmation",
   "source_snapshots": {
     "radar_6h": {
       "status": "validated_snapshot_radar",
       "events_considered": 0,
-      "observed_at_utc": "2026-11-30T13:26:22.996207+00:00"
+      "observed_at_utc": "2026-12-01T04:57:50.179641+00:00"
     },
     "full_scan": {
-      "status": "missing_or_stale",
-      "events_considered": 0,
-      "observed_at_utc": "2026-11-30T12:26:18.487844+00:00"
+      "status": "validated_snapshot_full",
+      "events_considered": 15,
+      "observed_at_utc": "2026-12-01T04:57:59.247987+00:00"
     }
   },
-  "source_event_snapshots_audited": 0,
-  "complete_cross_book_markets_checked": 0,
+  "source_event_snapshots_audited": 1,
+  "complete_cross_book_markets_checked": 5,
   "potential_snapshot_covers": [],
   "potential_snapshot_cover_count": 0,
   "minimum_theoretical_excess_pct": 0.5,
@@ -30,6 +30,11 @@
     "real_bets_enabled": false,
     "paid_api_calls_for_this_audit": 0
   },
-  "diagnostics": {},
+  "diagnostics": {
+    "one_book_all_best": 2,
+    "complete_cross_book_markets": 5,
+    "no_math_cover": 5,
+    "unsupported_or_ambiguous_settlement": 14
+  },
   "note": "Snapshot arithmetic only. Prices may disappear, drift, be restricted, be rejected, or settle differently. Require independent live bookmaker checks to execute; no bets recommended."
 }
