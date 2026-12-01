@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T02:58:24.648072+00:00",
+  "generated_at_utc": "2026-12-01T04:52:55.965585+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -15,40 +15,6 @@
   "leagues": {
     "NBA": {
       "games": [
-        {
-          "event_id": "401910067",
-          "league": "NBA",
-          "home": "Kings",
-          "away": "Pelicans",
-          "start_utc": "2026-12-01T03:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "shadow_non_calibre",
-          "training_games": {
-            "home": 14,
-            "away": 16
-          },
-          "probabilities": {
-            "home_win": 0.51147,
-            "away_win": 0.48853
-          },
-          "components": {
-            "monte_carlo": 0.51953,
-            "bayes": 0.4786,
-            "elo": 0.52492,
-            "weights": {
-              "monte_carlo": 0.52,
-              "bayes": 0.23,
-              "elo": 0.25
-            },
-            "iterations": 768,
-            "method": "deterministic_independent_gaussian_points"
-          },
-          "expected_score": {
-            "home": 113.58,
-            "away": 113.4
-          },
-          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
-        },
         {
           "event_id": "401910068",
           "league": "NBA",
@@ -762,27 +728,61 @@
             "away": 115.26
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401910089",
+          "league": "NBA",
+          "home": "Trail Blazers",
+          "away": "Jazz",
+          "start_utc": "2026-12-04T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "shadow_non_calibre",
+          "training_games": {
+            "home": 16,
+            "away": 16
+          },
+          "probabilities": {
+            "home_win": 0.68858,
+            "away_win": 0.31142
+          },
+          "components": {
+            "monte_carlo": 0.65885,
+            "bayes": 0.6885,
+            "elo": 0.75048,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 114.1,
+            "away": 109.42
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         }
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 114,
+        "n": 120,
         "scores": {
           "baseline": {
-            "brier_binary": 0.22315,
-            "logloss_binary": 0.63728
+            "brier_binary": 0.22744,
+            "logloss_binary": 0.64626
           },
           "previous_shadow": {
-            "brier_binary": 0.22542,
-            "logloss_binary": 0.64247
+            "brier_binary": 0.22842,
+            "logloss_binary": 0.6487
           },
           "ensemble": {
-            "brier_binary": 0.22287,
-            "logloss_binary": 0.63752
+            "brier_binary": 0.22555,
+            "logloss_binary": 0.64312
           }
         },
-        "delta_brier_vs_baseline": -0.00028,
-        "delta_brier_vs_previous_shadow": -0.00255,
+        "delta_brier_vs_baseline": -0.00189,
+        "delta_brier_vs_previous_shadow": -0.00287,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -1229,23 +1229,23 @@
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 79,
+        "n": 80,
         "scores": {
           "baseline": {
-            "brier_binary": 0.23351,
-            "logloss_binary": 0.65921
+            "brier_binary": 0.23438,
+            "logloss_binary": 0.66096
           },
           "previous_shadow": {
-            "brier_binary": 0.23203,
-            "logloss_binary": 0.65673
+            "brier_binary": 0.2329,
+            "logloss_binary": 0.65848
           },
           "ensemble": {
-            "brier_binary": 0.23111,
-            "logloss_binary": 0.65497
+            "brier_binary": 0.23179,
+            "logloss_binary": 0.65634
           }
         },
-        "delta_brier_vs_baseline": -0.0024,
-        "delta_brier_vs_previous_shadow": -0.00092,
+        "delta_brier_vs_baseline": -0.00259,
+        "delta_brier_vs_previous_shadow": -0.00111,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
