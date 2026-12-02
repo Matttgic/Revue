@@ -1,25 +1,59 @@
 {
-  "generated_at_utc": "2026-12-02T17:31:47.905545+00:00",
+  "generated_at_utc": "2026-12-02T20:02:48.045979+00:00",
   "status": "prospective_football_score_audit_only",
   "source": "ESPN final scores; only verified pre-match frozen predictions",
   "prediction_source": "Revue independent baseline and shadow model",
   "performance": {
     "ALL": {
       "n_recorded": 352,
-      "n_settled": 335,
-      "n_pending": 17,
+      "n_settled": 336,
+      "n_pending": 16,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
-          "brier": 0.599635,
-          "logloss": 1.003027
+          "brier": 0.599072,
+          "logloss": 1.002229
         },
         "shadow_metrics": {
-          "brier": 0.595568,
-          "logloss": 0.997106
+          "brier": 0.595138,
+          "logloss": 0.99649
         }
       },
-      "brier_delta_candidate_minus_baseline": -0.004067
+      "brier_delta_candidate_minus_baseline": -0.003934
+    },
+    "LIGUE1": {
+      "n_recorded": 63,
+      "n_settled": 61,
+      "n_pending": 2,
+      "n_invalid": 0,
+      "scores": {
+        "baseline_metrics": {
+          "brier": 0.581389,
+          "logloss": 0.977346
+        },
+        "shadow_metrics": {
+          "brier": 0.578107,
+          "logloss": 0.974312
+        }
+      },
+      "brier_delta_candidate_minus_baseline": -0.003282
+    },
+    "LALIGA": {
+      "n_recorded": 73,
+      "n_settled": 70,
+      "n_pending": 3,
+      "n_invalid": 0,
+      "scores": {
+        "baseline_metrics": {
+          "brier": 0.61738,
+          "logloss": 1.029483
+        },
+        "shadow_metrics": {
+          "brier": 0.610082,
+          "logloss": 1.019407
+        }
+      },
+      "brier_delta_candidate_minus_baseline": -0.007298
     },
     "SERIEA": {
       "n_recorded": 81,
@@ -55,23 +89,6 @@
       },
       "brier_delta_candidate_minus_baseline": -0.001768
     },
-    "LALIGA": {
-      "n_recorded": 73,
-      "n_settled": 69,
-      "n_pending": 4,
-      "n_invalid": 0,
-      "scores": {
-        "baseline_metrics": {
-          "brier": 0.620379,
-          "logloss": 1.033754
-        },
-        "shadow_metrics": {
-          "brier": 0.612387,
-          "logloss": 1.022732
-        }
-      },
-      "brier_delta_candidate_minus_baseline": -0.007992
-    },
     "PL": {
       "n_recorded": 80,
       "n_settled": 71,
@@ -89,39 +106,22 @@
       },
       "brier_delta_candidate_minus_baseline": -0.00049
     },
-    "LIGUE1": {
-      "n_recorded": 63,
-      "n_settled": 61,
-      "n_pending": 2,
-      "n_invalid": 0,
-      "scores": {
-        "baseline_metrics": {
-          "brier": 0.581389,
-          "logloss": 0.977346
-        },
-        "shadow_metrics": {
-          "brier": 0.578107,
-          "logloss": 0.974312
-        }
-      },
-      "brier_delta_candidate_minus_baseline": -0.003282
-    },
     "WITH_ESPN_SHOTS": {
       "n_recorded": 318,
-      "n_settled": 301,
-      "n_pending": 17,
+      "n_settled": 302,
+      "n_pending": 16,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
-          "brier": 0.599711,
-          "logloss": 1.002788
+          "brier": 0.599084,
+          "logloss": 1.0019
         },
         "shadow_metrics": {
-          "brier": 0.596252,
-          "logloss": 0.998068
+          "brier": 0.595771,
+          "logloss": 0.997379
         }
       },
-      "brier_delta_candidate_minus_baseline": -0.003459
+      "brier_delta_candidate_minus_baseline": -0.003313
     },
     "WITHOUT_ESPN_SHOTS": {
       "n_recorded": 34,
