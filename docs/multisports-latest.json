@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-02T12:02:12.061511+00:00",
+  "generated_at_utc": "2026-12-02T14:32:11.015925+00:00",
   "date_paris": "2026-12-02",
   "days": 3,
   "status": "prototype_non_calibre",
@@ -480,13 +480,6 @@
         }
       ]
     },
-    "MLB": {
-      "name": "MLB",
-      "sport": "Baseball",
-      "model": "runs",
-      "status": "ok",
-      "games": []
-    },
     "PL": {
       "name": "Premier League",
       "sport": "Football",
@@ -693,6 +686,43 @@
         }
       ]
     },
+    "MLB": {
+      "name": "MLB",
+      "sport": "Baseball",
+      "model": "runs",
+      "status": "ok",
+      "games": []
+    },
+    "SERIEA": {
+      "name": "Serie A",
+      "sport": "Football",
+      "model": "soccer",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401874984",
+          "home": "Bologna",
+          "away": "AS Roma",
+          "start_utc": "2026-12-04T19:45:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win_90": 0.3141,
+            "draw_90": 0.2196,
+            "away_win_90": 0.4663,
+            "over_2_5": 0.6577
+          },
+          "expected_score": {
+            "home": 1.44,
+            "away": 1.95
+          },
+          "odds": null,
+          "training_games": {
+            "home": 8,
+            "away": 8
+          }
+        }
+      ]
+    },
     "LALIGA": {
       "name": "La Liga",
       "sport": "Football",
@@ -767,32 +797,32 @@
         }
       ]
     },
-    "SERIEA": {
-      "name": "Serie A",
+    "LIGUE1": {
+      "name": "Ligue 1",
       "sport": "Football",
       "model": "soccer",
       "status": "ok",
       "games": [
         {
-          "event_id": "401874984",
-          "home": "Bologna",
-          "away": "AS Roma",
+          "event_id": "401876378",
+          "home": "Toulouse",
+          "away": "PSG",
           "start_utc": "2026-12-04T19:45:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win_90": 0.3141,
-            "draw_90": 0.2196,
-            "away_win_90": 0.4663,
-            "over_2_5": 0.6577
+            "home_win_90": 0.3042,
+            "draw_90": 0.2362,
+            "away_win_90": 0.4596,
+            "over_2_5": 0.5789
           },
           "expected_score": {
-            "home": 1.44,
-            "away": 1.95
+            "home": 1.28,
+            "away": 1.73
           },
           "odds": null,
           "training_games": {
-            "home": 8,
-            "away": 8
+            "home": 7,
+            "away": 7
           }
         }
       ]
@@ -818,36 +848,6 @@
           "expected_score": {
             "home": 2.02,
             "away": 1.4
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 7
-          }
-        }
-      ]
-    },
-    "LIGUE1": {
-      "name": "Ligue 1",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401876378",
-          "home": "Toulouse",
-          "away": "PSG",
-          "start_utc": "2026-12-04T19:45:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.3042,
-            "draw_90": 0.2362,
-            "away_win_90": 0.4596,
-            "over_2_5": 0.5789
-          },
-          "expected_score": {
-            "home": 1.28,
-            "away": 1.73
           },
           "odds": null,
           "training_games": {
@@ -1825,6 +1825,17 @@
         "range_min": "2026-11-01",
         "range_max": "2026-12-07"
       },
+      "PL": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 60,
+        "cache_hits": 53,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 90,
+        "range_min": "2026-10-10",
+        "range_max": "2026-12-06"
+      },
       "MLB": {
         "status": "ok",
         "requests_ok": 7,
@@ -1836,14 +1847,14 @@
         "range_min": "2026-10-31",
         "range_max": "2026-11-01"
       },
-      "PL": {
+      "SERIEA": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
         "cache_hits": 53,
         "requests_failed": 0,
         "errors": [],
-        "events": 90,
+        "events": 88,
         "range_min": "2026-10-10",
         "range_max": "2026-12-06"
       },
@@ -1858,18 +1869,7 @@
         "range_min": "2026-10-09",
         "range_max": "2026-12-06"
       },
-      "SERIEA": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 60,
-        "cache_hits": 53,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 88,
-        "range_min": "2026-10-10",
-        "range_max": "2026-12-06"
-      },
-      "BUNDESLIGA": {
+      "LIGUE1": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
@@ -1880,7 +1880,7 @@
         "range_min": "2026-10-09",
         "range_max": "2026-12-06"
       },
-      "LIGUE1": {
+      "BUNDESLIGA": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
