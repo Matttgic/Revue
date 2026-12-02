@@ -1,82 +1,10 @@
 {
-  "generated_at_utc": "2026-12-02T01:01:01.700784+00:00",
+  "generated_at_utc": "2026-12-02T03:30:23.167132+00:00",
   "mode": "SHADOW_NO_BET",
   "source": "ESPN archived scores",
   "leagues": {
     "NBA": {
       "games": [
-        {
-          "event_id": "401910072",
-          "league": "NBA",
-          "home": "Rockets",
-          "away": "Raptors",
-          "start_utc": "2026-12-02T01:30:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 15,
-            "away": 14
-          },
-          "probabilities": {
-            "home_win": 0.66456,
-            "away_win": 0.33544
-          },
-          "odds": null,
-          "expected_margin_home": 2.695,
-          "components": {
-            "elo_probability": 0.709,
-            "margin_probability": 0.5888,
-            "last_games_form": 5
-          }
-        },
-        {
-          "event_id": "401910073",
-          "league": "NBA",
-          "home": "Suns",
-          "away": "Clippers",
-          "start_utc": "2026-12-02T02:00:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 15,
-            "away": 14
-          },
-          "probabilities": {
-            "home_win": 0.64497,
-            "away_win": 0.35503
-          },
-          "odds": null,
-          "expected_margin_home": 2.466,
-          "components": {
-            "elo_probability": 0.6823,
-            "margin_probability": 0.5814,
-            "last_games_form": 5
-          }
-        },
-        {
-          "event_id": "401910075",
-          "league": "NBA",
-          "home": "Warriors",
-          "away": "Jazz",
-          "start_utc": "2026-12-02T03:00:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 14,
-            "away": 15
-          },
-          "probabilities": {
-            "home_win": 0.62885,
-            "away_win": 0.37115
-          },
-          "odds": null,
-          "expected_margin_home": 1.398,
-          "components": {
-            "elo_probability": 0.6773,
-            "margin_probability": 0.5464,
-            "last_games_form": 5
-          }
-        },
         {
           "event_id": "401910074",
           "league": "NBA",
@@ -460,20 +388,44 @@
             "margin_probability": 0.5967,
             "last_games_form": 5
           }
+        },
+        {
+          "event_id": "401909451",
+          "league": "NBA",
+          "home": "Mavericks",
+          "away": "Spurs",
+          "start_utc": "2026-12-05T02:30:00+00:00",
+          "status": "shadow_non_calibre",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 14,
+            "away": 17
+          },
+          "probabilities": {
+            "home_win": 0.48178,
+            "away_win": 0.51822
+          },
+          "odds": null,
+          "expected_margin_home": -0.999,
+          "components": {
+            "elo_probability": 0.4906,
+            "margin_probability": 0.4668,
+            "last_games_form": 5
+          }
         }
       ],
       "evaluation": {
-        "n": 108,
+        "n": 111,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.23391,
-          "logloss_binary": 0.65989
+          "brier_binary": 0.23438,
+          "logloss_binary": 0.66086
         },
         "baseline": {
-          "brier_binary": 0.23423,
-          "logloss_binary": 0.66029
+          "brier_binary": 0.2344,
+          "logloss_binary": 0.66068
         },
-        "brier_delta_candidate_minus_baseline": -0.00032,
+        "brier_delta_candidate_minus_baseline": -2e-05,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
@@ -486,114 +438,6 @@
     },
     "NCAAB": {
       "games": [
-        {
-          "event_id": "401906870",
-          "league": "NCAAB",
-          "home": "Louisville",
-          "away": "Texas",
-          "start_utc": "2026-12-02T02:00:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 8,
-            "away": 8
-          },
-          "probabilities": {
-            "home_win": 0.52723,
-            "away_win": 0.47277
-          },
-          "odds": null,
-          "expected_margin_home": -0.388,
-          "components": {
-            "elo_probability": 0.5515,
-            "margin_probability": 0.4859,
-            "last_games_form": 5
-          }
-        },
-        {
-          "event_id": "401909731",
-          "league": "NCAAB",
-          "home": "LSU",
-          "away": "Wake Forest",
-          "start_utc": "2026-12-02T02:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 5,
-            "away": 2
-          },
-          "probabilities": null,
-          "odds": null
-        },
-        {
-          "event_id": "401909744",
-          "league": "NCAAB",
-          "home": "Arizona",
-          "away": "LSU N Orleans",
-          "start_utc": "2026-12-02T02:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 8,
-            "away": 1
-          },
-          "probabilities": null,
-          "odds": null
-        },
-        {
-          "event_id": "401920383",
-          "league": "NCAAB",
-          "home": "Virginia Tech",
-          "away": "Ole Miss",
-          "start_utc": "2026-12-02T02:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 0,
-            "away": 2
-          },
-          "probabilities": null,
-          "odds": null
-        },
-        {
-          "event_id": "401906775",
-          "league": "NCAAB",
-          "home": "Florida",
-          "away": "Duke",
-          "start_utc": "2026-12-02T02:30:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 8,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win": 0.56975,
-            "away_win": 0.43025
-          },
-          "odds": null,
-          "expected_margin_home": 0.353,
-          "components": {
-            "elo_probability": 0.6032,
-            "margin_probability": 0.5128,
-            "last_games_form": 5
-          }
-        },
-        {
-          "event_id": "401921875",
-          "league": "NCAAB",
-          "home": "UCLA",
-          "away": "Oregon",
-          "start_utc": "2026-12-02T03:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 8,
-            "away": 2
-          },
-          "probabilities": null,
-          "odds": null
-        },
         {
           "event_id": "401918989",
           "league": "NCAAB",
