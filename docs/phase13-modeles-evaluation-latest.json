@@ -1,6 +1,6 @@
 {
   "version": "revue_phase13_model_evaluation_v1",
-  "generated_at_utc": "2026-12-02T00:12:41.621702+00:00",
+  "generated_at_utc": "2026-12-02T04:32:46.669456+00:00",
   "status": "research_only_awaiting_prospective_evidence",
   "protocol": {
     "prospective_only": true,
@@ -22,9 +22,9 @@
     "no_auto_model_selection": true
   },
   "metrics": {
-    "locked": 968,
-    "settled": 801,
-    "distinct_settled_fixtures": 667,
+    "locked": 975,
+    "settled": 807,
+    "distinct_settled_fixtures": 673,
     "paired_comparisons": 3,
     "paired_observation_overlap_not_independent": 201
   },
@@ -33,7 +33,7 @@
       "league": "BUNDESLIGA",
       "model_id": "revue_football_espn_shots_log_pool_v1",
       "settled": 53,
-      "frozen_locked": 53,
+      "frozen_locked": 54,
       "raw": {
         "n": 53,
         "brier": 0.638337,
@@ -194,7 +194,7 @@
       "league": "LALIGA",
       "model_id": "revue_football_espn_shots_log_pool_v1",
       "settled": 63,
-      "frozen_locked": 65,
+      "frozen_locked": 66,
       "raw": {
         "n": 63,
         "brier": 0.625879,
@@ -355,7 +355,7 @@
       "league": "LIGUE1",
       "model_id": "revue_football_espn_shots_log_pool_v1",
       "settled": 56,
-      "frozen_locked": 57,
+      "frozen_locked": 58,
       "raw": {
         "n": 56,
         "brier": 0.576314,
@@ -676,15 +676,15 @@
     "NBA::revue_nba_espn_previous_standings_prior_v1": {
       "league": "NBA",
       "model_id": "revue_nba_espn_previous_standings_prior_v1",
-      "settled": 342,
-      "frozen_locked": 362,
+      "settled": 348,
+      "frozen_locked": 365,
       "raw": {
-        "n": 342,
-        "brier": 0.439791,
-        "logloss": 0.63007
+        "n": 348,
+        "brier": 0.442832,
+        "logloss": 0.633272
       },
       "uniform_reference_same_matches": {
-        "n": 342,
+        "n": 348,
         "brier": 0.5,
         "logloss": 0.693147
       },
@@ -702,23 +702,23 @@
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 65,
-              "mean_predicted": 0.33419,
-              "observed_rate": 0.29231
+              "n": 66,
+              "mean_predicted": 0.33452,
+              "observed_rate": 0.30303
             },
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 156,
-              "mean_predicted": 0.50601,
-              "observed_rate": 0.48718
+              "n": 158,
+              "mean_predicted": 0.50641,
+              "observed_rate": 0.49367
             },
             {
               "lower": 0.6,
               "upper": 0.8,
-              "n": 120,
-              "mean_predicted": 0.67502,
-              "observed_rate": 0.70833
+              "n": 123,
+              "mean_predicted": 0.67474,
+              "observed_rate": 0.69919
             },
             {
               "lower": 0.8,
@@ -742,23 +742,23 @@
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 120,
-              "mean_predicted": 0.32498,
-              "observed_rate": 0.29167
+              "n": 123,
+              "mean_predicted": 0.32526,
+              "observed_rate": 0.30081
             },
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 156,
-              "mean_predicted": 0.49399,
-              "observed_rate": 0.51282
+              "n": 158,
+              "mean_predicted": 0.49359,
+              "observed_rate": 0.50633
             },
             {
               "lower": 0.6,
               "upper": 0.8,
-              "n": 65,
-              "mean_predicted": 0.66581,
-              "observed_rate": 0.70769
+              "n": 66,
+              "mean_predicted": 0.66548,
+              "observed_rate": 0.69697
             },
             {
               "lower": 0.8,
@@ -774,7 +774,7 @@
         "training_required": 100,
         "holdout_required": 40,
         "training_n": 100,
-        "holdout_n": 235,
+        "holdout_n": 241,
         "training_cutoff_utc": "2026-10-29T06:57:01.290920+00:00",
         "frozen_temperature": 0.65,
         "temperature_candidates": [
@@ -788,24 +788,24 @@
         ],
         "holdout": {
           "raw": {
-            "n": 235,
-            "brier": 0.437318,
-            "logloss": 0.627537
+            "n": 241,
+            "brier": 0.441771,
+            "logloss": 0.632222
           },
           "temperature_scaled": {
-            "n": 235,
-            "brier": 0.437048,
-            "logloss": 0.626724
+            "n": 241,
+            "brier": 0.443406,
+            "logloss": 0.633796
           },
           "uniform_reference": {
-            "n": 235,
+            "n": 241,
             "brier": 0.5,
             "logloss": 0.693147
           },
-          "brier_delta_scaled_minus_raw": -0.00027,
-          "logloss_delta_scaled_minus_raw": -0.000813
+          "brier_delta_scaled_minus_raw": 0.001635,
+          "logloss_delta_scaled_minus_raw": 0.001574
         },
-        "status": "holdout_exploratory_improved"
+        "status": "holdout_exploratory_not_better"
       },
       "preliminary_assessment_at_100": true,
       "independent_holdout_complete": true,
@@ -1219,7 +1219,7 @@
       "league": "SERIEA",
       "model_id": "revue_football_espn_shots_log_pool_v1",
       "settled": 75,
-      "frozen_locked": 75,
+      "frozen_locked": 76,
       "raw": {
         "n": 75,
         "brier": 0.535006,
@@ -1470,30 +1470,30 @@
     }
   ],
   "NHL": {
-    "locked": 375,
-    "settled": 366,
-    "paired_settled": 348,
+    "locked": 390,
+    "settled": 372,
+    "paired_settled": 354,
     "reference_score": {
-      "n": 366,
-      "brier": 0.486531,
-      "logloss": 0.681815
+      "n": 372,
+      "brier": 0.484465,
+      "logloss": 0.679545
     },
     "paired": {
-      "games": 348,
+      "games": 354,
       "reference": {
-        "n": 348,
-        "brier": 0.488653,
-        "logloss": 0.684621
+        "n": 354,
+        "brier": 0.486447,
+        "logloss": 0.682188
       },
       "candidate": {
-        "n": 348,
-        "brier": 0.484589,
-        "logloss": 0.678861
+        "n": 354,
+        "brier": 0.482384,
+        "logloss": 0.676458
       },
       "comparison_validated": true,
-      "delta_brier_candidate_minus_reference": -0.004064
+      "delta_brier_candidate_minus_reference": -0.004062
     },
-    "native_binary_scalar_brier": 0.243266,
+    "native_binary_scalar_brier": 0.242233,
     "separate_official_NHL_source": true,
     "original_sql_parity_proven": false,
     "automatically_deployed": false
