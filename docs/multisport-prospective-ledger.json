@@ -27547,7 +27547,7 @@
       "away": "VGK",
       "kickoff_utc": "2026-12-02T03:00:00+00:00",
       "locked_at_utc": "2026-11-29T23:58:47.218730+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "clairvoyance_nhl_formula_revue_inputs": {
           "p_home": 0.471,
@@ -27562,11 +27562,22 @@
           "source_generated_utc": "2026-11-29T23:09:46.611460+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 1,
+      "score": {
+        "home": 4,
+        "away": 3
+      },
+      "resolved_at_utc": "2026-12-02T08:47:59.158667+00:00",
+      "brier_by_model": {
+        "clairvoyance_nhl_formula_revue_inputs": 0.279841,
+        "revue_multisports_score_model": 0.299975,
+        "revue_nhl_low_sample_shrink_v1": 0.283024
+      },
+      "logloss_by_model": {
+        "clairvoyance_nhl_formula_revue_inputs": 0.752897,
+        "revue_multisports_score_model": 0.79341,
+        "revue_nhl_low_sample_shrink_v1": 0.759287
+      },
       "real_bet": false,
       "staked_units": 0
     },
@@ -27578,7 +27589,7 @@
       "away": "Timberwolves",
       "kickoff_utc": "2026-12-02T04:00:00+00:00",
       "locked_at_utc": "2026-11-29T23:58:47.218730+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "revue_ensemble_mc_bayes_elo": {
           "p_home": 0.51951,
@@ -27589,11 +27600,20 @@
           "source_generated_utc": "2026-11-29T23:27:19.670729+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 0,
+      "score": {
+        "home": 104,
+        "away": 113
+      },
+      "resolved_at_utc": "2026-12-02T08:47:59.158667+00:00",
+      "brier_by_model": {
+        "revue_ensemble_mc_bayes_elo": 0.269891,
+        "revue_multisports_score_model": 0.313264
+      },
+      "logloss_by_model": {
+        "revue_ensemble_mc_bayes_elo": 0.732949,
+        "revue_multisports_score_model": 0.820299
+      },
       "real_bet": false,
       "staked_units": 0
     },
