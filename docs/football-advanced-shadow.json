@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-05T14:08:55.326778+00:00",
+  "generated_at_utc": "2026-12-05T14:39:12.971049+00:00",
   "status": "shadow_experimental_never_auto_bet",
   "licensed_advanced_features": {
     "status": "no_authorized_source",
@@ -296,17 +296,17 @@
       ],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 30,
+        "n": 31,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.60604,
-          "logloss": 1.01479
+          "brier": 0.60739,
+          "logloss": 1.01611
         },
         "baseline": {
-          "brier": 0.61309,
-          "logloss": 1.02632
+          "brier": 0.61355,
+          "logloss": 1.02623
         },
-        "shadow_brier_delta_vs_baseline": -0.00705,
+        "shadow_brier_delta_vs_baseline": -0.00616,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
@@ -849,161 +849,6 @@
     "BUNDESLIGA": {
       "name": "Bundesliga",
       "games": [
-        {
-          "event_id": "401884712",
-          "home": "Union Berlin",
-          "away": "Hamburg",
-          "start_utc": "2026-12-05T14:30:00+00:00",
-          "league": "BUNDESLIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win_90": 0.3523,
-            "draw_90": 0.28949,
-            "away_win_90": 0.35822,
-            "over_2_5": 0.44067
-          },
-          "expected_score": {
-            "home": 1.208,
-            "away": 1.232
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-11-29T09:25:11.916753+00:00",
-            "away": "2026-11-29T09:25:11.916753+00:00"
-          }
-        },
-        {
-          "event_id": "401884713",
-          "home": "Augsburg",
-          "away": "Cologne",
-          "start_utc": "2026-12-05T14:30:00+00:00",
-          "league": "BUNDESLIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win_90": 0.39014,
-            "draw_90": 0.23976,
-            "away_win_90": 0.3701,
-            "over_2_5": 0.65207
-          },
-          "expected_score": {
-            "home": 1.695,
-            "away": 1.663
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-11-30T04:55:59.594287+00:00",
-            "away": "2026-11-29T09:25:11.916753+00:00"
-          }
-        },
-        {
-          "event_id": "401884715",
-          "home": "Freiburg",
-          "away": "Hoffenheim",
-          "start_utc": "2026-12-05T14:30:00+00:00",
-          "league": "BUNDESLIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win_90": 0.48481,
-            "draw_90": 0.2496,
-            "away_win_90": 0.26559,
-            "over_2_5": 0.56384
-          },
-          "expected_score": {
-            "home": 1.737,
-            "away": 1.206
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-11-30T04:55:59.594287+00:00",
-            "away": "2026-11-30T04:55:59.594287+00:00"
-          }
-        },
-        {
-          "event_id": "401884716",
-          "home": "Leverkusen",
-          "away": "Gladbach",
-          "start_utc": "2026-12-05T14:30:00+00:00",
-          "league": "BUNDESLIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win_90": 0.55832,
-            "draw_90": 0.20369,
-            "away_win_90": 0.23799,
-            "over_2_5": 0.73193
-          },
-          "expected_score": {
-            "home": 2.346,
-            "away": 1.459
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-11-30T07:26:18.822547+00:00",
-            "away": "2026-11-28T08:01:30.406643+00:00"
-          }
-        },
-        {
-          "event_id": "401884717",
-          "home": "RB Leipzig",
-          "away": "Mainz",
-          "start_utc": "2026-12-05T14:30:00+00:00",
-          "league": "BUNDESLIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win_90": 0.75393,
-            "draw_90": 0.11375,
-            "away_win_90": 0.13231,
-            "over_2_5": 0.89699
-          },
-          "expected_score": {
-            "home": 3.8,
-            "away": 1.479
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-11-30T04:55:59.594287+00:00",
-            "away": "2026-11-29T09:25:11.916753+00:00"
-          }
-        },
         {
           "event_id": "401884714",
           "home": "Frankfurt",
