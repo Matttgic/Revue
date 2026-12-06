@@ -1,10 +1,65 @@
 {
-  "generated_at_utc": "2026-12-06T23:13:03.946111+00:00",
+  "generated_at_utc": "2026-12-06T23:32:45.003479+00:00",
   "date_paris": "2026-12-07",
   "days": 3,
   "status": "prototype_non_calibre",
   "disclaimer": "Probabilités de recherche non calibrées. Sans cotes françaises ni EV. Aucun conseil de pari.",
   "competitions": {
+    "WNBA": {
+      "name": "WNBA",
+      "sport": "Basket",
+      "model": "points",
+      "status": "ok",
+      "games": []
+    },
+    "NFL": {
+      "name": "NFL",
+      "sport": "Football américain",
+      "model": "points",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401873107",
+          "home": "Steelers",
+          "away": "Texans",
+          "start_utc": "2026-12-07T01:20:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win": 0.5776,
+            "away_win": 0.4224
+          },
+          "expected_score": {
+            "home": 21.5,
+            "away": 22.5
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 7
+          }
+        },
+        {
+          "event_id": "401873108",
+          "home": "Seahawks",
+          "away": "Cowboys",
+          "start_utc": "2026-12-08T01:15:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win": 0.5938,
+            "away_win": 0.4062
+          },
+          "expected_score": {
+            "home": 24.4,
+            "away": 24.2
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 8
+          }
+        }
+      ]
+    },
     "NBA": {
       "name": "NBA",
       "sport": "Basket",
@@ -192,13 +247,6 @@
           }
         }
       ]
-    },
-    "WNBA": {
-      "name": "WNBA",
-      "sport": "Basket",
-      "model": "points",
-      "status": "ok",
-      "games": []
     },
     "NCAAB": {
       "name": "NCAA Basketball",
@@ -397,119 +445,12 @@
         }
       ]
     },
-    "NFL": {
-      "name": "NFL",
-      "sport": "Football américain",
-      "model": "points",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401873107",
-          "home": "Steelers",
-          "away": "Texans",
-          "start_utc": "2026-12-07T01:20:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win": 0.5776,
-            "away_win": 0.4224
-          },
-          "expected_score": {
-            "home": 21.5,
-            "away": 22.5
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 7
-          }
-        },
-        {
-          "event_id": "401873108",
-          "home": "Seahawks",
-          "away": "Cowboys",
-          "start_utc": "2026-12-08T01:15:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win": 0.5938,
-            "away_win": 0.4062
-          },
-          "expected_score": {
-            "home": 24.4,
-            "away": 24.2
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 8
-          }
-        }
-      ]
-    },
     "MLB": {
       "name": "MLB",
       "sport": "Baseball",
       "model": "runs",
       "status": "ok",
       "games": []
-    },
-    "PL": {
-      "name": "Premier League",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": []
-    },
-    "LALIGA": {
-      "name": "La Liga",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401882778",
-          "home": "Sevilla",
-          "away": "Málaga",
-          "start_utc": "2026-12-07T20:00:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.5239,
-            "draw_90": 0.2051,
-            "away_win_90": 0.271,
-            "over_2_5": 0.71
-          },
-          "expected_score": {
-            "home": 2.18,
-            "away": 1.49
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 6
-          }
-        },
-        {
-          "event_id": "401882849",
-          "home": "Rayo",
-          "away": "Athletic",
-          "start_utc": "2026-12-09T19:00:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.3671,
-            "draw_90": 0.2724,
-            "away_win_90": 0.3605,
-            "over_2_5": 0.4468
-          },
-          "expected_score": {
-            "home": 1.23,
-            "away": 1.24
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 8
-          }
-        }
-      ]
     },
     "SERIEA": {
       "name": "Serie A",
@@ -563,8 +504,60 @@
         }
       ]
     },
-    "BUNDESLIGA": {
-      "name": "Bundesliga",
+    "LALIGA": {
+      "name": "La Liga",
+      "sport": "Football",
+      "model": "soccer",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401882778",
+          "home": "Sevilla",
+          "away": "Málaga",
+          "start_utc": "2026-12-07T20:00:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win_90": 0.5239,
+            "draw_90": 0.2051,
+            "away_win_90": 0.271,
+            "over_2_5": 0.71
+          },
+          "expected_score": {
+            "home": 2.18,
+            "away": 1.49
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 6
+          }
+        },
+        {
+          "event_id": "401882849",
+          "home": "Rayo",
+          "away": "Athletic",
+          "start_utc": "2026-12-09T19:00:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win_90": 0.3671,
+            "draw_90": 0.2724,
+            "away_win_90": 0.3605,
+            "over_2_5": 0.4468
+          },
+          "expected_score": {
+            "home": 1.23,
+            "away": 1.24
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 8
+          }
+        }
+      ]
+    },
+    "PL": {
+      "name": "Premier League",
       "sport": "Football",
       "model": "soccer",
       "status": "ok",
@@ -577,35 +570,19 @@
       "status": "ok",
       "games": []
     },
+    "BUNDESLIGA": {
+      "name": "Bundesliga",
+      "sport": "Football",
+      "model": "soccer",
+      "status": "ok",
+      "games": []
+    },
     "MLS": {
       "name": "MLS",
       "sport": "Football",
       "model": "soccer",
       "status": "ok",
-      "games": [
-        {
-          "event_id": "401937447",
-          "home": "Vancouver",
-          "away": "San Jose",
-          "start_utc": "2026-12-06T23:30:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.5885,
-            "draw_90": 0.2074,
-            "away_win_90": 0.2041,
-            "over_2_5": 0.5756
-          },
-          "expected_score": {
-            "home": 2.03,
-            "away": 0.96
-          },
-          "odds": null,
-          "training_games": {
-            "home": 8,
-            "away": 9
-          }
-        }
-      ]
+      "games": []
     },
     "UCL": {
       "name": "Ligue des champions",
@@ -1732,20 +1709,9 @@
     "feeds_ok": 18,
     "feeds_partial": 0,
     "feeds_failed": 0,
-    "fixtures": 76,
-    "predicted": 63,
+    "fixtures": 75,
+    "predicted": 62,
     "league_feed_diagnostics": {
-      "NBA": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 35,
-        "cache_hits": 28,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 235,
-        "range_min": "2026-11-06",
-        "range_max": "2026-12-12"
-      },
       "WNBA": {
         "status": "ok",
         "requests_ok": 7,
@@ -1756,17 +1722,6 @@
         "events": 5,
         "range_min": "2026-10-22",
         "range_max": "2026-11-01"
-      },
-      "NCAAB": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 40,
-        "cache_hits": 33,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 360,
-        "range_min": "2026-11-01",
-        "range_max": "2026-12-12"
       },
       "NFL": {
         "status": "ok",
@@ -1779,6 +1734,28 @@
         "range_min": "2026-10-09",
         "range_max": "2026-12-11"
       },
+      "NBA": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 35,
+        "cache_hits": 28,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 235,
+        "range_min": "2026-11-06",
+        "range_max": "2026-12-12"
+      },
+      "NCAAB": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 40,
+        "cache_hits": 33,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 360,
+        "range_min": "2026-11-01",
+        "range_max": "2026-12-12"
+      },
       "MLB": {
         "status": "ok",
         "requests_ok": 7,
@@ -1789,28 +1766,6 @@
         "events": 0,
         "range_min": null,
         "range_max": null
-      },
-      "PL": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 60,
-        "cache_hits": 53,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 81,
-        "range_min": "2026-10-12",
-        "range_max": "2026-12-06"
-      },
-      "LALIGA": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 60,
-        "cache_hits": 53,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 76,
-        "range_min": "2026-10-12",
-        "range_max": "2026-12-11"
       },
       "SERIEA": {
         "status": "ok",
@@ -1823,7 +1778,29 @@
         "range_min": "2026-10-12",
         "range_max": "2026-12-11"
       },
-      "BUNDESLIGA": {
+      "LALIGA": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 60,
+        "cache_hits": 53,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 76,
+        "range_min": "2026-10-12",
+        "range_max": "2026-12-11"
+      },
+      "PL": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 60,
+        "cache_hits": 53,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 81,
+        "range_min": "2026-10-12",
+        "range_max": "2026-12-06"
+      },
+      "LIGUE1": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
@@ -1834,7 +1811,7 @@
         "range_min": "2026-10-16",
         "range_max": "2026-12-11"
       },
-      "LIGUE1": {
+      "BUNDESLIGA": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
