@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T04:09:49.846047+00:00",
+  "generated_at_utc": "2026-12-06T04:11:01.176776+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -392,17 +392,36 @@
         {
           "event_id": "401937079",
           "league": "NBA",
-          "home": "TBD",
-          "away": "TBD",
+          "home": "Hawks",
+          "away": "Celtics",
           "start_utc": "2026-12-08T05:00:00+00:00",
           "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
+          "status": "shadow_non_calibre",
           "training_games": {
-            "home": 0,
-            "away": 0
+            "home": 14,
+            "away": 15
           },
-          "probabilities": null,
-          "components": null
+          "probabilities": {
+            "home_win": 0.53068,
+            "away_win": 0.46932
+          },
+          "components": {
+            "monte_carlo": 0.47786,
+            "bayes": 0.55955,
+            "elo": 0.61398,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 110.26,
+            "away": 110.73
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         },
         {
           "event_id": "401937080",
