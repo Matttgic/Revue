@@ -29287,18 +29287,25 @@
       "away": "PHI",
       "kickoff_utc": "2026-12-06T01:00:00+00:00",
       "locked_at_utc": "2026-12-04T03:28:58.654539+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "revue_multisports_score_model": {
           "p_home": 0.7389,
           "source_generated_utc": "2026-12-04T03:28:31.093473+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 1,
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "resolved_at_utc": "2026-12-06T04:11:16.595151+00:00",
+      "brier_by_model": {
+        "revue_multisports_score_model": 0.068173
+      },
+      "logloss_by_model": {
+        "revue_multisports_score_model": 0.302593
+      },
       "real_bet": false,
       "staked_units": 0
     },
@@ -30334,6 +30341,33 @@
         "revue_nhl_low_sample_shrink_v1": {
           "p_home": 0.232,
           "source_generated_utc": "2026-12-05T23:16:35.327382+00:00"
+        }
+      },
+      "result": null,
+      "score": null,
+      "resolved_at_utc": null,
+      "brier_by_model": null,
+      "logloss_by_model": null,
+      "real_bet": false,
+      "staked_units": 0
+    },
+    {
+      "key": "NBA:401937079",
+      "league": "NBA",
+      "event_id": "401937079",
+      "home": "Hawks",
+      "away": "Celtics",
+      "kickoff_utc": "2026-12-08T05:00:00+00:00",
+      "locked_at_utc": "2026-12-06T04:11:17.537320+00:00",
+      "status": "pending",
+      "models": {
+        "revue_ensemble_mc_bayes_elo": {
+          "p_home": 0.53068,
+          "source_generated_utc": "2026-12-06T04:11:01.176776+00:00"
+        },
+        "revue_multisports_score_model": {
+          "p_home": 0.5986,
+          "source_generated_utc": "2026-12-06T04:10:57.799412+00:00"
         }
       },
       "result": null,
