@@ -1,8 +1,8 @@
 {
   "version": "revue_phase10_multisport_model_candidates_v1",
   "status": "shadow_research_only_unvalidated",
-  "generated_at_utc": "2026-12-06T23:13:56.693041+00:00",
-  "fixture_inventory_source_at_utc": "2026-12-06T21:56:03.817769+00:00",
+  "generated_at_utc": "2026-12-06T23:24:59.332642+00:00",
+  "fixture_inventory_source_at_utc": "2026-12-06T23:13:56.738943+00:00",
   "models": [
     {
       "event_id": "401937100",
@@ -235,21 +235,91 @@
         "previous_standings": "2026-12-06T23:13:08.346255+00:00"
       },
       "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401937079",
+      "league": "NBA",
+      "home": "Hawks",
+      "away": "Celtics",
+      "start_utc": "2026-12-09T00:00:00+00:00",
+      "model_id": "revue_nba_espn_previous_standings_prior_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win": 0.44214,
+        "away_win": 0.55786
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "previous_standings": "2026-12-06T23:13:08.346255+00:00"
+      },
+      "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401937080",
+      "league": "NBA",
+      "home": "Grizzlies",
+      "away": "Spurs",
+      "start_utc": "2026-12-09T02:30:00+00:00",
+      "model_id": "revue_nba_espn_previous_standings_prior_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win": 0.36367,
+        "away_win": 0.63633
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "previous_standings": "2026-12-06T23:13:08.346255+00:00"
+      },
+      "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401882849",
+      "league": "LALIGA",
+      "home": "Rayo",
+      "away": "Athletic",
+      "start_utc": "2026-12-09T19:00:00+00:00",
+      "model_id": "revue_football_espn_shots_log_pool_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win_90": 0.363824,
+        "draw_90": 0.277475,
+        "away_win_90": 0.358701,
+        "over_2_5": 0.460039
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "multisports": "2026-12-06T23:13:03.946111+00:00",
+        "espn_shots_shadow": "2026-12-06T23:13:08.799674+00:00"
+      },
+      "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
+      "model_disagreement_tv": 0.00927
     }
   ],
   "metrics": {
-    "candidates": 10,
-    "events_covered": 10,
+    "candidates": 13,
+    "events_covered": 13,
     "models_by_league": {
-      "NBA": 7,
+      "NBA": 9,
       "SERIEA": 2,
-      "LALIGA": 1
+      "LALIGA": 2
     },
     "decisions": {
-      "not_pregame_20m": 4,
-      "nba_advanced_prior_mode_unverified": 7,
-      "football_correlated_research_pool": 3,
-      "football_model_inputs_missing": 9
+      "not_pregame_20m": 1,
+      "nba_advanced_prior_mode_unverified": 9,
+      "football_correlated_research_pool": 4,
+      "football_model_inputs_missing": 18
     }
   },
   "calibrated": false,
