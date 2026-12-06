@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-06T04:11:00.811781+00:00",
+  "generated_at_utc": "2026-12-06T06:39:35.677326+00:00",
   "mode": "SHADOW_NO_BET",
   "source": "ESPN archived scores",
   "leagues": {
@@ -274,7 +274,7 @@
           "league": "NBA",
           "home": "Hawks",
           "away": "Celtics",
-          "start_utc": "2026-12-08T05:00:00+00:00",
+          "start_utc": "2026-12-09T00:00:00+00:00",
           "status": "shadow_non_calibre",
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
@@ -296,31 +296,40 @@
         {
           "event_id": "401937080",
           "league": "NBA",
-          "home": "TBD",
+          "home": "Grizzlies",
           "away": "Spurs",
-          "start_utc": "2026-12-08T05:00:00+00:00",
-          "status": "insufficient_history",
+          "start_utc": "2026-12-09T02:30:00+00:00",
+          "status": "shadow_non_calibre",
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
-            "home": 0,
+            "home": 16,
             "away": 17
           },
-          "probabilities": null,
-          "odds": null
+          "probabilities": {
+            "home_win": 0.47802,
+            "away_win": 0.52198
+          },
+          "odds": null,
+          "expected_margin_home": -0.743,
+          "components": {
+            "elo_probability": 0.4796,
+            "margin_probability": 0.4753,
+            "last_games_form": 5
+          }
         }
       ],
       "evaluation": {
-        "n": 108,
+        "n": 109,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.23651,
-          "logloss_binary": 0.66504
+          "brier_binary": 0.23747,
+          "logloss_binary": 0.66698
         },
         "baseline": {
-          "brier_binary": 0.23712,
-          "logloss_binary": 0.66586
+          "brier_binary": 0.23827,
+          "logloss_binary": 0.66821
         },
-        "brier_delta_candidate_minus_baseline": -0.00061,
+        "brier_delta_candidate_minus_baseline": -0.0008,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
@@ -333,30 +342,6 @@
     },
     "NCAAB": {
       "games": [
-        {
-          "event_id": "401926138",
-          "league": "NCAAB",
-          "home": "UCLA",
-          "away": "Gonzaga",
-          "start_utc": "2026-12-06T04:30:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 9,
-            "away": 7
-          },
-          "probabilities": {
-            "home_win": 0.60813,
-            "away_win": 0.39187
-          },
-          "odds": null,
-          "expected_margin_home": 2.758,
-          "components": {
-            "elo_probability": 0.6135,
-            "margin_probability": 0.599,
-            "last_games_form": 5
-          }
-        },
         {
           "event_id": "401906776",
           "league": "NCAAB",
@@ -456,18 +441,18 @@
           "status": "shadow_non_calibre",
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
-            "home": 9,
+            "home": 10,
             "away": 9
           },
           "probabilities": {
-            "home_win": 0.65458,
-            "away_win": 0.34542
+            "home_win": 0.6669,
+            "away_win": 0.3331
           },
           "odds": null,
-          "expected_margin_home": 4.554,
+          "expected_margin_home": 5.087,
           "components": {
-            "elo_probability": 0.6511,
-            "margin_probability": 0.6606,
+            "elo_probability": 0.6603,
+            "margin_probability": 0.6781,
             "last_games_form": 5
           }
         },
@@ -601,7 +586,7 @@
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
             "home": 0,
-            "away": 9
+            "away": 10
           },
           "probabilities": null,
           "odds": null
