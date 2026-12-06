@@ -57441,13 +57441,30 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-06T04:11:16.595151+00:00",
+      "home_score": 103,
+      "away_score": 117,
+      "result": "away",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.68937282,
+          "log_loss": 0.88454985
+        },
+        "own_elo": {
+          "brier": 0.52664684,
+          "log_loss": 0.71980021
+        },
+        "advanced_team": {
+          "brier": 0.64372666,
+          "log_loss": 0.83777997
+        },
+        "montecarlo_bayes": {
+          "brier": 0.54967612,
+          "log_loss": 0.74286277
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -60132,6 +60149,76 @@
           "training_games": {
             "home": 16,
             "away": 13
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401937079": {
+      "event_id": "401937079",
+      "league": "NBA",
+      "home": "Hawks",
+      "away": "Celtics",
+      "start_utc": "2026-12-08T05:00:00+00:00",
+      "locked_at_utc": "2026-12-06T04:11:23.394931+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.5986,
+            0.4014
+          ],
+          "published_at_utc": "2026-12-06T04:10:57.799412+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 16
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.524445461,
+            0.475554539
+          ],
+          "published_at_utc": "2026-12-06T04:11:23.394931+00:00",
+          "training_games": {
+            "home": 25,
+            "away": 25
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.57556,
+            0.42444
+          ],
+          "published_at_utc": "2026-12-06T04:11:00.811781+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 15
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.53068,
+            0.46932
+          ],
+          "published_at_utc": "2026-12-06T04:11:01.176776+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 15
           }
         }
       },
@@ -78914,6 +79001,57 @@
       "home_after": 1461.9,
       "away_after": 1579.14,
       "observed_home_outcome": 0
+    },
+    "NCAAB:401921724": {
+      "key": "NCAAB:401921724",
+      "league": "NCAAB",
+      "event_id": "401921724",
+      "home": "Miami",
+      "away": "Stetson",
+      "start_utc": "2026-12-05T22:00:00+00:00",
+      "observed_at_utc": "2026-12-06T04:11:16.595151+00:00",
+      "home_score": 102,
+      "away_score": 61,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1566.64,
+      "away_before": 1488.37,
+      "home_after": 1575.98,
+      "away_after": 1479.03,
+      "observed_home_outcome": 1
+    },
+    "NCAAB:401925704": {
+      "key": "NCAAB:401925704",
+      "league": "NCAAB",
+      "event_id": "401925704",
+      "home": "Houston",
+      "away": "Texas St",
+      "start_utc": "2026-12-05T22:30:00+00:00",
+      "observed_at_utc": "2026-12-06T04:11:16.595151+00:00",
+      "home_score": 73,
+      "away_score": 51,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1596.74,
+      "away_before": 1500.0,
+      "home_after": 1605.48,
+      "away_after": 1491.26,
+      "observed_home_outcome": 1
+    },
+    "NBA:401909452": {
+      "key": "NBA:401909452",
+      "league": "NBA",
+      "event_id": "401909452",
+      "home": "Pistons",
+      "away": "Celtics",
+      "start_utc": "2026-12-06T00:30:00+00:00",
+      "observed_at_utc": "2026-12-06T04:11:16.595151+00:00",
+      "home_score": 103,
+      "away_score": 117,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1564.18,
+      "away_before": 1555.04,
+      "home_after": 1551.86,
+      "away_after": 1567.36,
+      "observed_home_outcome": 0
     }
   },
   "elo_ratings": {
@@ -78923,10 +79061,10 @@
       "Pacers": 1442.22,
       "Hawks": 1572.04,
       "Wizards": 1421.97,
-      "Pistons": 1564.18,
+      "Pistons": 1551.86,
       "Heat": 1575.77,
       "Timberwolves": 1597.29,
-      "Celtics": 1555.04,
+      "Celtics": 1567.36,
       "76ers": 1583.63,
       "Warriors": 1517.26,
       "Kings": 1343.68,
@@ -79114,7 +79252,7 @@
       "St John's": 1584.94,
       "Monmouth": 1488.0,
       "Florida": 1550.58,
-      "Miami": 1566.64,
+      "Miami": 1575.98,
       "Iowa State": 1480.8,
       "Memphis": 1522.27,
       "Texas Tech": 1563.92,
@@ -79137,7 +79275,7 @@
       "Ohio State": 1483.58,
       "Louisville": 1546.34,
       "Chattanooga": 1488.0,
-      "Houston": 1596.74,
+      "Houston": 1605.48,
       "La Salle": 1488.0,
       "UCLA": 1571.0,
       "Arizona": 1565.81,
@@ -79257,7 +79395,7 @@
       "N Colorado": 1489.58,
       "Fullerton": 1489.55,
       "Southern Utah": 1489.55,
-      "Stetson": 1488.37,
+      "Stetson": 1479.03,
       "Tarleton St": 1478.32,
       "Loyola MD": 1490.28,
       "UCF": 1489.93,
@@ -79296,8 +79434,9 @@
       "W Illinois": 1489.57,
       "Harvard": 1489.66,
       "Hofstra": 1490.27,
-      "Northwestern": 1490.12
+      "Northwestern": 1490.12,
+      "Texas St": 1491.26
     }
   },
-  "updated_at_utc": "2026-12-06T01:38:39.944709+00:00"
+  "updated_at_utc": "2026-12-06T04:11:23.394931+00:00"
 }
