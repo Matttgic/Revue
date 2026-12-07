@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-07T02:11:09.766231+00:00",
+  "generated_at_utc": "2026-12-07T04:41:27.065329+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -44,8 +44,8 @@
             "method": "deterministic_independent_gaussian_points"
           },
           "expected_score": {
-            "home": 113.52,
-            "away": 114.72
+            "home": 113.53,
+            "away": 114.73
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         },
@@ -78,8 +78,8 @@
             "method": "deterministic_independent_gaussian_points"
           },
           "expected_score": {
-            "home": 111.8,
-            "away": 109.93
+            "home": 111.81,
+            "away": 109.94
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         },
@@ -112,8 +112,8 @@
             "method": "deterministic_independent_gaussian_points"
           },
           "expected_score": {
-            "home": 116.8,
-            "away": 113.2
+            "home": 116.81,
+            "away": 113.21
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         },
@@ -146,8 +146,8 @@
             "method": "deterministic_independent_gaussian_points"
           },
           "expected_score": {
-            "home": 111.74,
-            "away": 113.23
+            "home": 111.75,
+            "away": 113.24
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         },
@@ -181,7 +181,7 @@
           },
           "expected_score": {
             "home": 110.07,
-            "away": 110.91
+            "away": 110.92
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         },
@@ -214,31 +214,31 @@
             "method": "deterministic_independent_gaussian_points"
           },
           "expected_score": {
-            "home": 111.66,
-            "away": 112.5
+            "home": 111.67,
+            "away": 112.51
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         }
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 100,
+        "n": 103,
         "scores": {
           "baseline": {
-            "brier_binary": 0.23567,
-            "logloss_binary": 0.66295
+            "brier_binary": 0.23204,
+            "logloss_binary": 0.65531
           },
           "previous_shadow": {
-            "brier_binary": 0.23572,
-            "logloss_binary": 0.66348
+            "brier_binary": 0.23282,
+            "logloss_binary": 0.65749
           },
           "ensemble": {
-            "brier_binary": 0.23445,
-            "logloss_binary": 0.66119
+            "brier_binary": 0.23205,
+            "logloss_binary": 0.65625
           }
         },
-        "delta_brier_vs_baseline": -0.00122,
-        "delta_brier_vs_previous_shadow": -0.00127,
+        "delta_brier_vs_baseline": 1e-05,
+        "delta_brier_vs_previous_shadow": -0.00077,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -479,6 +479,21 @@
           },
           "probabilities": null,
           "components": null
+        },
+        {
+          "event_id": "401921743",
+          "league": "NCAAB",
+          "home": "BYU",
+          "away": "Utah State",
+          "start_utc": "2026-12-10T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "insufficient_history",
+          "training_games": {
+            "home": 9,
+            "away": 1
+          },
+          "probabilities": null,
+          "components": null
         }
       ],
       "evaluation": {
@@ -542,23 +557,23 @@
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 75,
+        "n": 76,
         "scores": {
           "baseline": {
-            "brier_binary": 0.23458,
-            "logloss_binary": 0.66105
+            "brier_binary": 0.23384,
+            "logloss_binary": 0.65958
           },
           "previous_shadow": {
-            "brier_binary": 0.23436,
-            "logloss_binary": 0.66127
+            "brier_binary": 0.23405,
+            "logloss_binary": 0.66065
           },
           "ensemble": {
-            "brier_binary": 0.23302,
-            "logloss_binary": 0.65868
+            "brier_binary": 0.23315,
+            "logloss_binary": 0.65895
           }
         },
-        "delta_brier_vs_baseline": -0.00156,
-        "delta_brier_vs_previous_shadow": -0.00134,
+        "delta_brier_vs_baseline": -0.00069,
+        "delta_brier_vs_previous_shadow": -0.0009,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
