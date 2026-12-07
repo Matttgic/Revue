@@ -30361,7 +30361,7 @@
       "away": "COL",
       "kickoff_utc": "2026-12-07T18:00:00+00:00",
       "locked_at_utc": "2026-12-05T00:59:06.519807+00:00",
-      "status": "pending",
+      "status": "settled",
       "models": {
         "clairvoyance_nhl_formula_revue_inputs": {
           "p_home": 0.398,
@@ -30376,11 +30376,22 @@
           "source_generated_utc": "2026-12-04T23:56:16.423713+00:00"
         }
       },
-      "result": null,
-      "score": null,
-      "resolved_at_utc": null,
-      "brier_by_model": null,
-      "logloss_by_model": null,
+      "result": 0,
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "resolved_at_utc": "2026-12-07T21:44:14.904168+00:00",
+      "brier_by_model": {
+        "clairvoyance_nhl_formula_revue_inputs": 0.158404,
+        "revue_multisports_score_model": 0.144172,
+        "revue_nhl_low_sample_shrink_v1": 0.1521
+      },
+      "logloss_by_model": {
+        "clairvoyance_nhl_formula_revue_inputs": 0.507498,
+        "revue_multisports_score_model": 0.477552,
+        "revue_nhl_low_sample_shrink_v1": 0.494296
+      },
       "real_bet": false,
       "staked_units": 0
     },
