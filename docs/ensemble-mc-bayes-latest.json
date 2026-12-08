@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-08T02:43:42.799212+00:00",
+  "generated_at_utc": "2026-12-08T03:42:34.382092+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -388,27 +388,163 @@
             "away": 112.08
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401937114",
+          "league": "NBA",
+          "home": "Warriors",
+          "away": "Nuggets",
+          "start_utc": "2026-12-11T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "shadow_non_calibre",
+          "training_games": {
+            "home": 12,
+            "away": 14
+          },
+          "probabilities": {
+            "home_win": 0.49406,
+            "away_win": 0.50594
+          },
+          "components": {
+            "monte_carlo": 0.48828,
+            "bayes": 0.48112,
+            "elo": 0.51797,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 111.87,
+            "away": 112.08
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401937115",
+          "league": "NBA",
+          "home": "Lakers",
+          "away": "Jazz",
+          "start_utc": "2026-12-11T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "shadow_non_calibre",
+          "training_games": {
+            "home": 14,
+            "away": 16
+          },
+          "probabilities": {
+            "home_win": 0.6391,
+            "away_win": 0.3609
+          },
+          "components": {
+            "monte_carlo": 0.58594,
+            "bayes": 0.6736,
+            "elo": 0.71794,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 113.62,
+            "away": 110.99
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401937116",
+          "league": "NBA",
+          "home": "Kings",
+          "away": "Timberwolves",
+          "start_utc": "2026-12-11T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "shadow_non_calibre",
+          "training_games": {
+            "home": 14,
+            "away": 15
+          },
+          "probabilities": {
+            "home_win": 0.32478,
+            "away_win": 0.67522
+          },
+          "components": {
+            "monte_carlo": 0.33984,
+            "bayes": 0.30165,
+            "elo": 0.31474,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 108.87,
+            "away": 113.64
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401937117",
+          "league": "NBA",
+          "home": "Clippers",
+          "away": "Rockets",
+          "start_utc": "2026-12-11T03:30:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "shadow_non_calibre",
+          "training_games": {
+            "home": 14,
+            "away": 14
+          },
+          "probabilities": {
+            "home_win": 0.39619,
+            "away_win": 0.60381
+          },
+          "components": {
+            "monte_carlo": 0.40755,
+            "bayes": 0.37433,
+            "elo": 0.39266,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 111.57,
+            "away": 114.41
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         }
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 102,
+        "n": 104,
         "scores": {
           "baseline": {
-            "brier_binary": 0.23456,
-            "logloss_binary": 0.66039
+            "brier_binary": 0.23552,
+            "logloss_binary": 0.66243
           },
           "previous_shadow": {
-            "brier_binary": 0.23497,
-            "logloss_binary": 0.66183
+            "brier_binary": 0.23575,
+            "logloss_binary": 0.66344
           },
           "ensemble": {
-            "brier_binary": 0.23343,
-            "logloss_binary": 0.65902
+            "brier_binary": 0.23422,
+            "logloss_binary": 0.66065
           }
         },
-        "delta_brier_vs_baseline": -0.00113,
-        "delta_brier_vs_previous_shadow": -0.00154,
+        "delta_brier_vs_baseline": -0.0013,
+        "delta_brier_vs_previous_shadow": -0.00153,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -901,6 +1037,21 @@
           "training_games": {
             "home": 1,
             "away": 0
+          },
+          "probabilities": null,
+          "components": null
+        },
+        {
+          "event_id": "401918060",
+          "league": "NCAAB",
+          "home": "California",
+          "away": "SE Louisiana",
+          "start_utc": "2026-12-11T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "insufficient_history",
+          "training_games": {
+            "home": 4,
+            "away": 1
           },
           "probabilities": null,
           "components": null
