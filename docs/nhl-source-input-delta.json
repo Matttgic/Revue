@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-01T03:08:45.821543+00:00",
+  "generated_at_utc": "2026-12-08T02:33:56.875438+00:00",
   "status": "diagnostic_not_original_source_parity",
   "original_source_selector": {
     "money_puck_situation": "all",
@@ -15,21 +15,21 @@
   "same_team_csv_snapshot_for_both_situations": true,
   "nhl_goalies_observed_after_frozen_forecast": true,
   "source_observation_times_utc": {
-    "frozen_forecast": "2026-11-30T20:17:05.285237+00:00",
-    "moneypuck_team_observed": "2026-11-30T19:40:44.235079+00:00",
-    "moneypuck_goalie_observed": "2026-11-30T19:40:44.486162+00:00",
-    "official_goalie_observed": "2026-11-30T21:31:11.575323+00:00",
-    "moneypuck_team_provider": "2026-11-30T11:43:21+00:00",
-    "moneypuck_goalie_provider": "2026-11-30T11:43:21+00:00"
+    "frozen_forecast": "2026-12-07T20:48:44.246366+00:00",
+    "moneypuck_team_observed": "2026-12-07T20:08:31.242313+00:00",
+    "moneypuck_goalie_observed": "2026-12-07T20:08:31.517803+00:00",
+    "official_goalie_observed": "2026-12-07T21:58:22.847836+00:00",
+    "moneypuck_team_provider": "2026-12-07T11:45:26+00:00",
+    "moneypuck_goalie_provider": "2026-12-07T11:45:48+00:00"
   },
-  "num_frozen_shadow_games": 14,
-  "games_comparable": 9,
-  "games_with_unique_nhl_official_goalie": 8,
-  "different_all_vs_5on5_team_rates": 31,
-  "mean_abs_delta_xg_only_pp": 0.8,
+  "num_frozen_shadow_games": 13,
+  "games_comparable": 10,
+  "games_with_unique_nhl_official_goalie": 10,
+  "different_all_vs_5on5_team_rates": 26,
+  "mean_abs_delta_xg_only_pp": 0.84,
   "mean_abs_delta_combined_pp": 0.9,
-  "mean_abs_delta_source_xg_input_scale_pp": 1.79,
-  "mean_abs_delta_source_scale_with_official_goalie_pp": 1.55,
+  "mean_abs_delta_source_xg_input_scale_pp": 1.35,
+  "mean_abs_delta_source_scale_with_official_goalie_pp": 1.37,
   "raw_moneypuck_fraction_scenario": {
     "assumed_raw_input_unit": "fraction_0_to_1",
     "contrasted_input_unit": "percentage_points_0_to_100",
@@ -40,7 +40,7 @@
     "not_source_parity_and_not_a_new_pick": true
   },
   "skipped": {
-    "not_upcoming": 5
+    "not_upcoming": 3
   },
   "real_bets_enabled": false,
   "original_inputs_identical": false,
@@ -48,59 +48,17 @@
   "disclaimer": "Research sensitivity only. Revue Elo is NOT original SQL. The public source config defaults to 2025-26 playoffs; this run uses 2026-27 regular season. Source default does not prove deployment config. MoneyPuck original scraper never rescales xGoalsPercentage; if input is 0..1, source formula divides xG difference by 100 again. Exact original stored values remain unverified. NHL official goalie stats can postdate the frozen forecast.",
   "games": [
     {
-      "event_id": "2026020436",
-      "home": "DET",
-      "away": "CGY",
-      "start_utc": "2026-12-02T00:00:00+00:00",
-      "frozen_published_home_probability": 0.518,
-      "recomputed_frozen_inputs_probability": 0.518,
-      "all_xg_only_home_probability": 0.521,
-      "all_xg_raw_fraction_only_home_probability": 0.506,
-      "official_goalie_only_home_probability": 0.518,
-      "all_xg_and_official_goalie_home_probability": 0.521,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.506,
-      "raw_fraction_vs_pct_points_scale_change_pp": -1.5,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -1.5,
-      "xg_only_change_pp": 0.3,
-      "goalie_only_change_pp": 0.0,
-      "combined_change_pp": 0.3,
-      "official_goalie_selection": {
-        "home": {
-          "status": "unique_most_games",
-          "save_pct": 0.86871,
-          "name": "John Gibson",
-          "games": 16
-        },
-        "away": {
-          "status": "unique_most_games",
-          "save_pct": 0.88356,
-          "name": "Dustin Wolf",
-          "games": 16
-        }
-      },
-      "xg_all_share_pct": {
-        "home": 49.0,
-        "away": 44.0
-      },
-      "xg_5on5_share_pct": {
-        "home": 50.0,
-        "away": 46.0
-      },
-      "new_comparison_uses_original_sql": false,
-      "is_new_frozen_prediction": false
-    },
-    {
-      "event_id": "2026020438",
-      "home": "NYI",
-      "away": "FLA",
-      "start_utc": "2026-12-02T00:00:00+00:00",
-      "frozen_published_home_probability": 0.541,
-      "recomputed_frozen_inputs_probability": 0.541,
-      "all_xg_only_home_probability": 0.529,
-      "all_xg_raw_fraction_only_home_probability": 0.544,
-      "official_goalie_only_home_probability": 0.541,
-      "all_xg_and_official_goalie_home_probability": 0.529,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.544,
+      "event_id": "2026020486",
+      "home": "MTL",
+      "away": "VGK",
+      "start_utc": "2026-12-09T00:00:00+00:00",
+      "frozen_published_home_probability": 0.577,
+      "recomputed_frozen_inputs_probability": 0.577,
+      "all_xg_only_home_probability": 0.565,
+      "all_xg_raw_fraction_only_home_probability": 0.58,
+      "official_goalie_only_home_probability": 0.577,
+      "all_xg_and_official_goalie_home_probability": 0.565,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.58,
       "raw_fraction_vs_pct_points_scale_change_pp": 1.5,
       "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 1.5,
       "xg_only_change_pp": -1.2,
@@ -109,181 +67,99 @@
       "official_goalie_selection": {
         "home": {
           "status": "unique_most_games",
-          "save_pct": 0.9186,
-          "name": "Ilya Sorokin",
-          "games": 18
+          "save_pct": 0.91287,
+          "name": "Jacob Fowler",
+          "games": 19
         },
         "away": {
           "status": "unique_most_games",
-          "save_pct": 0.89606,
-          "name": "Jacob Markstrom",
-          "games": 15
-        }
-      },
-      "xg_all_share_pct": {
-        "home": 46.0,
-        "away": 51.0
-      },
-      "xg_5on5_share_pct": {
-        "home": 49.0,
-        "away": 50.0
-      },
-      "new_comparison_uses_original_sql": false,
-      "is_new_frozen_prediction": false
-    },
-    {
-      "event_id": "2026020439",
-      "home": "WSH",
-      "away": "VAN",
-      "start_utc": "2026-12-02T00:00:00+00:00",
-      "frozen_published_home_probability": 0.794,
-      "recomputed_frozen_inputs_probability": 0.794,
-      "all_xg_only_home_probability": 0.782,
-      "all_xg_raw_fraction_only_home_probability": 0.752,
-      "official_goalie_only_home_probability": 0.793,
-      "all_xg_and_official_goalie_home_probability": 0.781,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.751,
-      "raw_fraction_vs_pct_points_scale_change_pp": -3.0,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -3.0,
-      "xg_only_change_pp": -1.2,
-      "goalie_only_change_pp": -0.1,
-      "combined_change_pp": -1.3,
-      "official_goalie_selection": {
-        "home": {
-          "status": "unique_most_games",
-          "save_pct": 0.87906,
-          "name": "Logan Thompson",
+          "save_pct": 0.88811,
+          "name": "Carter Hart",
           "games": 17
-        },
-        "away": {
-          "status": "unique_most_games",
-          "save_pct": 0.88436,
-          "name": "Leevi Merilainen",
-          "games": 21
         }
       },
       "xg_all_share_pct": {
         "home": 50.0,
-        "away": 40.0
+        "away": 55.00000000000001
       },
       "xg_5on5_share_pct": {
-        "home": 54.0,
-        "away": 40.0
-      },
-      "new_comparison_uses_original_sql": false,
-      "is_new_frozen_prediction": false
-    },
-    {
-      "event_id": "2026020437",
-      "home": "NJD",
-      "away": "SJS",
-      "start_utc": "2026-12-02T00:30:00+00:00",
-      "frozen_published_home_probability": 0.696,
-      "recomputed_frozen_inputs_probability": 0.696,
-      "all_xg_only_home_probability": 0.702,
-      "all_xg_raw_fraction_only_home_probability": 0.666,
-      "official_goalie_only_home_probability": null,
-      "all_xg_and_official_goalie_home_probability": null,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": null,
-      "raw_fraction_vs_pct_points_scale_change_pp": -3.6,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": null,
-      "xg_only_change_pp": 0.6,
-      "goalie_only_change_pp": null,
-      "combined_change_pp": null,
-      "official_goalie_selection": {
-        "home": {
-          "status": "tie_or_zero_games",
-          "games": 12
-        },
-        "away": {
-          "status": "unique_most_games",
-          "save_pct": 0.89285,
-          "name": "Yaroslav Askarov",
-          "games": 18
-        }
-      },
-      "xg_all_share_pct": {
-        "home": 56.99999999999999,
-        "away": 45.0
-      },
-      "xg_5on5_share_pct": {
-        "home": 56.00000000000001,
-        "away": 46.0
-      },
-      "new_comparison_uses_original_sql": false,
-      "is_new_frozen_prediction": false
-    },
-    {
-      "event_id": "2026020440",
-      "home": "BOS",
-      "away": "COL",
-      "start_utc": "2026-12-02T01:00:00+00:00",
-      "frozen_published_home_probability": 0.459,
-      "recomputed_frozen_inputs_probability": 0.459,
-      "all_xg_only_home_probability": 0.444,
-      "all_xg_raw_fraction_only_home_probability": 0.458,
-      "official_goalie_only_home_probability": 0.459,
-      "all_xg_and_official_goalie_home_probability": 0.444,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.458,
-      "raw_fraction_vs_pct_points_scale_change_pp": 1.4,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 1.4,
-      "xg_only_change_pp": -1.5,
-      "goalie_only_change_pp": 0.0,
-      "combined_change_pp": -1.5,
-      "official_goalie_selection": {
-        "home": {
-          "status": "unique_most_games",
-          "save_pct": 0.89919,
-          "name": "Jeremy Swayman",
-          "games": 19
-        },
-        "away": {
-          "status": "unique_most_games",
-          "save_pct": 0.90778,
-          "name": "Mackenzie Blackwood",
-          "games": 19
-        }
-      },
-      "xg_all_share_pct": {
-        "home": 51.0,
-        "away": 56.00000000000001
-      },
-      "xg_5on5_share_pct": {
-        "home": 53.0,
+        "home": 52.0,
         "away": 53.0
       },
       "new_comparison_uses_original_sql": false,
       "is_new_frozen_prediction": false
     },
     {
-      "event_id": "2026020441",
-      "home": "EDM",
-      "away": "BUF",
-      "start_utc": "2026-12-02T01:00:00+00:00",
-      "frozen_published_home_probability": 0.584,
-      "recomputed_frozen_inputs_probability": 0.584,
-      "all_xg_only_home_probability": 0.596,
-      "all_xg_raw_fraction_only_home_probability": 0.593,
-      "official_goalie_only_home_probability": 0.589,
-      "all_xg_and_official_goalie_home_probability": 0.601,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.598,
-      "raw_fraction_vs_pct_points_scale_change_pp": -0.3,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -0.3,
-      "xg_only_change_pp": 1.2,
-      "goalie_only_change_pp": 0.5,
-      "combined_change_pp": 1.7,
+      "event_id": "2026020487",
+      "home": "OTT",
+      "away": "ANA",
+      "start_utc": "2026-12-09T00:00:00+00:00",
+      "frozen_published_home_probability": 0.869,
+      "recomputed_frozen_inputs_probability": 0.869,
+      "all_xg_only_home_probability": 0.854,
+      "all_xg_raw_fraction_only_home_probability": 0.842,
+      "official_goalie_only_home_probability": 0.868,
+      "all_xg_and_official_goalie_home_probability": 0.853,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.841,
+      "raw_fraction_vs_pct_points_scale_change_pp": -1.2,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -1.2,
+      "xg_only_change_pp": -1.5,
+      "goalie_only_change_pp": -0.1,
+      "combined_change_pp": -1.6,
       "official_goalie_selection": {
         "home": {
           "status": "unique_most_games",
-          "save_pct": 0.89312,
-          "name": "Devon Levi",
-          "games": 15
+          "save_pct": 0.93071,
+          "name": "Linus Ullmark",
+          "games": 18
         },
         "away": {
           "status": "unique_most_games",
-          "save_pct": 0.87775,
-          "name": "Ukko-Pekka Luukkonen",
-          "games": 16
+          "save_pct": 0.85323,
+          "name": "Lukas Dostal",
+          "games": 17
+        }
+      },
+      "xg_all_share_pct": {
+        "home": 52.0,
+        "away": 48.0
+      },
+      "xg_5on5_share_pct": {
+        "home": 55.00000000000001,
+        "away": 46.0
+      },
+      "new_comparison_uses_original_sql": false,
+      "is_new_frozen_prediction": false
+    },
+    {
+      "event_id": "2026020488",
+      "home": "FLA",
+      "away": "BOS",
+      "start_utc": "2026-12-09T00:00:00+00:00",
+      "frozen_published_home_probability": 0.521,
+      "recomputed_frozen_inputs_probability": 0.521,
+      "all_xg_only_home_probability": 0.536,
+      "all_xg_raw_fraction_only_home_probability": 0.533,
+      "official_goalie_only_home_probability": 0.521,
+      "all_xg_and_official_goalie_home_probability": 0.536,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.533,
+      "raw_fraction_vs_pct_points_scale_change_pp": -0.3,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -0.3,
+      "xg_only_change_pp": 1.5,
+      "goalie_only_change_pp": 0.0,
+      "combined_change_pp": 1.5,
+      "official_goalie_selection": {
+        "home": {
+          "status": "unique_most_games",
+          "save_pct": 0.9,
+          "name": "Jacob Markstrom",
+          "games": 17
+        },
+        "away": {
+          "status": "unique_most_games",
+          "save_pct": 0.89911,
+          "name": "Jeremy Swayman",
+          "games": 21
         }
       },
       "xg_all_share_pct": {
@@ -291,134 +167,302 @@
         "away": 49.0
       },
       "xg_5on5_share_pct": {
-        "home": 47.0,
-        "away": 50.0
+        "home": 48.0,
+        "away": 52.0
       },
       "new_comparison_uses_original_sql": false,
       "is_new_frozen_prediction": false
     },
     {
-      "event_id": "2026020442",
-      "home": "SEA",
-      "away": "DAL",
-      "start_utc": "2026-12-02T02:40:00+00:00",
-      "frozen_published_home_probability": 0.333,
-      "recomputed_frozen_inputs_probability": 0.333,
-      "all_xg_only_home_probability": 0.333,
-      "all_xg_raw_fraction_only_home_probability": 0.345,
-      "official_goalie_only_home_probability": 0.333,
-      "all_xg_and_official_goalie_home_probability": 0.333,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.345,
-      "raw_fraction_vs_pct_points_scale_change_pp": 1.2,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 1.2,
-      "xg_only_change_pp": 0.0,
+      "event_id": "2026020490",
+      "home": "CAR",
+      "away": "NYR",
+      "start_utc": "2026-12-09T00:00:00+00:00",
+      "frozen_published_home_probability": 0.765,
+      "recomputed_frozen_inputs_probability": 0.765,
+      "all_xg_only_home_probability": 0.771,
+      "all_xg_raw_fraction_only_home_probability": 0.744,
+      "official_goalie_only_home_probability": 0.765,
+      "all_xg_and_official_goalie_home_probability": 0.771,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.744,
+      "raw_fraction_vs_pct_points_scale_change_pp": -2.7,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -2.7,
+      "xg_only_change_pp": 0.6,
       "goalie_only_change_pp": 0.0,
-      "combined_change_pp": 0.0,
+      "combined_change_pp": 0.6,
       "official_goalie_selection": {
         "home": {
           "status": "unique_most_games",
-          "save_pct": 0.89373,
-          "name": "Philipp Grubauer",
-          "games": 15
+          "save_pct": 0.90985,
+          "name": "Pyotr Kochetkov",
+          "games": 17
         },
         "away": {
           "status": "unique_most_games",
-          "save_pct": 0.91041,
-          "name": "Jake Oettinger",
-          "games": 20
+          "save_pct": 0.90487,
+          "name": "Dylan Garand",
+          "games": 18
         }
       },
       "xg_all_share_pct": {
-        "home": 46.0,
-        "away": 50.0
+        "home": 61.0,
+        "away": 52.0
       },
       "xg_5on5_share_pct": {
-        "home": 45.0,
-        "away": 49.0
+        "home": 59.0,
+        "away": 52.0
       },
       "new_comparison_uses_original_sql": false,
       "is_new_frozen_prediction": false
     },
     {
-      "event_id": "2026020443",
-      "home": "ANA",
-      "away": "MIN",
-      "start_utc": "2026-12-02T03:00:00+00:00",
-      "frozen_published_home_probability": 0.246,
-      "recomputed_frozen_inputs_probability": 0.246,
-      "all_xg_only_home_probability": 0.24,
-      "all_xg_raw_fraction_only_home_probability": 0.264,
-      "official_goalie_only_home_probability": 0.246,
-      "all_xg_and_official_goalie_home_probability": 0.24,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.263,
-      "raw_fraction_vs_pct_points_scale_change_pp": 2.4,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 2.3,
-      "xg_only_change_pp": -0.6,
+      "event_id": "2026020492",
+      "home": "WPG",
+      "away": "PHI",
+      "start_utc": "2026-12-09T00:00:00+00:00",
+      "frozen_published_home_probability": 0.562,
+      "recomputed_frozen_inputs_probability": 0.562,
+      "all_xg_only_home_probability": 0.559,
+      "all_xg_raw_fraction_only_home_probability": 0.554,
+      "official_goalie_only_home_probability": 0.562,
+      "all_xg_and_official_goalie_home_probability": 0.559,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.553,
+      "raw_fraction_vs_pct_points_scale_change_pp": -0.5,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -0.6,
+      "xg_only_change_pp": -0.3,
       "goalie_only_change_pp": 0.0,
-      "combined_change_pp": -0.6,
+      "combined_change_pp": -0.3,
       "official_goalie_selection": {
         "home": {
           "status": "unique_most_games",
-          "save_pct": 0.85595,
-          "name": "Lukas Dostal",
-          "games": 15
+          "save_pct": 0.88624,
+          "name": "Stuart Skinner",
+          "games": 22
         },
         "away": {
           "status": "unique_most_games",
-          "save_pct": 0.91904,
-          "name": "Jesper Wallstedt",
+          "save_pct": 0.88865,
+          "name": "Joseph Woll",
+          "games": 17
+        }
+      },
+      "xg_all_share_pct": {
+        "home": 50.0,
+        "away": 48.0
+      },
+      "xg_5on5_share_pct": {
+        "home": 48.0,
+        "away": 45.0
+      },
+      "new_comparison_uses_original_sql": false,
+      "is_new_frozen_prediction": false
+    },
+    {
+      "event_id": "2026020489",
+      "home": "PIT",
+      "away": "CHI",
+      "start_utc": "2026-12-09T00:30:00+00:00",
+      "frozen_published_home_probability": 0.568,
+      "recomputed_frozen_inputs_probability": 0.568,
+      "all_xg_only_home_probability": 0.553,
+      "all_xg_raw_fraction_only_home_probability": 0.535,
+      "official_goalie_only_home_probability": 0.567,
+      "all_xg_and_official_goalie_home_probability": 0.552,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.534,
+      "raw_fraction_vs_pct_points_scale_change_pp": -1.8,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -1.8,
+      "xg_only_change_pp": -1.5,
+      "goalie_only_change_pp": -0.1,
+      "combined_change_pp": -1.6,
+      "official_goalie_selection": {
+        "home": {
+          "status": "unique_most_games",
+          "save_pct": 0.87366,
+          "name": "Arturs Silovs",
+          "games": 18
+        },
+        "away": {
+          "status": "unique_most_games",
+          "save_pct": 0.89204,
+          "name": "Spencer Knight",
           "games": 24
         }
       },
       "xg_all_share_pct": {
-        "home": 48.0,
-        "away": 56.00000000000001
+        "home": 49.0,
+        "away": 43.0
       },
       "xg_5on5_share_pct": {
-        "home": 46.0,
-        "away": 52.0
+        "home": 53.0,
+        "away": 42.0
       },
       "new_comparison_uses_original_sql": false,
       "is_new_frozen_prediction": false
     },
     {
-      "event_id": "2026020444",
-      "home": "LAK",
-      "away": "VGK",
-      "start_utc": "2026-12-02T03:00:00+00:00",
-      "frozen_published_home_probability": 0.471,
-      "recomputed_frozen_inputs_probability": 0.471,
-      "all_xg_only_home_probability": 0.465,
-      "all_xg_raw_fraction_only_home_probability": 0.477,
-      "official_goalie_only_home_probability": 0.471,
-      "all_xg_and_official_goalie_home_probability": 0.465,
-      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.477,
-      "raw_fraction_vs_pct_points_scale_change_pp": 1.2,
-      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 1.2,
+      "event_id": "2026020491",
+      "home": "STL",
+      "away": "COL",
+      "start_utc": "2026-12-09T01:00:00+00:00",
+      "frozen_published_home_probability": 0.439,
+      "recomputed_frozen_inputs_probability": 0.439,
+      "all_xg_only_home_probability": 0.433,
+      "all_xg_raw_fraction_only_home_probability": 0.457,
+      "official_goalie_only_home_probability": 0.439,
+      "all_xg_and_official_goalie_home_probability": 0.433,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.457,
+      "raw_fraction_vs_pct_points_scale_change_pp": 2.4,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 2.4,
       "xg_only_change_pp": -0.6,
       "goalie_only_change_pp": 0.0,
       "combined_change_pp": -0.6,
       "official_goalie_selection": {
         "home": {
           "status": "unique_most_games",
-          "save_pct": 0.89135,
-          "name": "Darcy Kuemper",
-          "games": 15
+          "save_pct": 0.92,
+          "name": "Joel Hofer",
+          "games": 21
         },
         "away": {
           "status": "unique_most_games",
-          "save_pct": 0.88684,
-          "name": "Carter Hart",
-          "games": 15
+          "save_pct": 0.90625,
+          "name": "Mackenzie Blackwood",
+          "games": 20
         }
       },
       "xg_all_share_pct": {
-        "home": 51.0,
-        "away": 55.00000000000001
+        "home": 49.0,
+        "away": 56.99999999999999
       },
       "xg_5on5_share_pct": {
-        "home": 50.0,
-        "away": 52.0
+        "home": 49.0,
+        "away": 55.00000000000001
+      },
+      "new_comparison_uses_original_sql": false,
+      "is_new_frozen_prediction": false
+    },
+    {
+      "event_id": "2026020493",
+      "home": "CGY",
+      "away": "NSH",
+      "start_utc": "2026-12-09T01:00:00+00:00",
+      "frozen_published_home_probability": 0.345,
+      "recomputed_frozen_inputs_probability": 0.345,
+      "all_xg_only_home_probability": 0.336,
+      "all_xg_raw_fraction_only_home_probability": 0.353,
+      "official_goalie_only_home_probability": 0.345,
+      "all_xg_and_official_goalie_home_probability": 0.336,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.353,
+      "raw_fraction_vs_pct_points_scale_change_pp": 1.7,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 1.7,
+      "xg_only_change_pp": -0.9,
+      "goalie_only_change_pp": 0.0,
+      "combined_change_pp": -0.9,
+      "official_goalie_selection": {
+        "home": {
+          "status": "unique_most_games",
+          "save_pct": 0.87265,
+          "name": "Dustin Wolf",
+          "games": 18
+        },
+        "away": {
+          "status": "unique_most_games",
+          "save_pct": 0.9152,
+          "name": "Juuse Saros",
+          "games": 22
+        }
+      },
+      "xg_all_share_pct": {
+        "home": 45.0,
+        "away": 51.0
+      },
+      "xg_5on5_share_pct": {
+        "home": 46.0,
+        "away": 49.0
+      },
+      "new_comparison_uses_original_sql": false,
+      "is_new_frozen_prediction": false
+    },
+    {
+      "event_id": "2026020494",
+      "home": "MIN",
+      "away": "EDM",
+      "start_utc": "2026-12-09T01:00:00+00:00",
+      "frozen_published_home_probability": 0.612,
+      "recomputed_frozen_inputs_probability": 0.612,
+      "all_xg_only_home_probability": 0.612,
+      "all_xg_raw_fraction_only_home_probability": 0.598,
+      "official_goalie_only_home_probability": 0.609,
+      "all_xg_and_official_goalie_home_probability": 0.609,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.594,
+      "raw_fraction_vs_pct_points_scale_change_pp": -1.4,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": -1.5,
+      "xg_only_change_pp": 0.0,
+      "goalie_only_change_pp": -0.3,
+      "combined_change_pp": -0.3,
+      "official_goalie_selection": {
+        "home": {
+          "status": "unique_most_games",
+          "save_pct": 0.91458,
+          "name": "Jesper Wallstedt",
+          "games": 26
+        },
+        "away": {
+          "status": "unique_most_games",
+          "save_pct": 0.90082,
+          "name": "Devon Levi",
+          "games": 18
+        }
+      },
+      "xg_all_share_pct": {
+        "home": 56.00000000000001,
+        "away": 51.0
+      },
+      "xg_5on5_share_pct": {
+        "home": 53.0,
+        "away": 48.0
+      },
+      "new_comparison_uses_original_sql": false,
+      "is_new_frozen_prediction": false
+    },
+    {
+      "event_id": "2026020495",
+      "home": "SJS",
+      "away": "SEA",
+      "start_utc": "2026-12-09T03:00:00+00:00",
+      "frozen_published_home_probability": 0.545,
+      "recomputed_frozen_inputs_probability": 0.545,
+      "all_xg_only_home_probability": 0.542,
+      "all_xg_raw_fraction_only_home_probability": 0.542,
+      "official_goalie_only_home_probability": 0.544,
+      "all_xg_and_official_goalie_home_probability": 0.541,
+      "all_xg_raw_fraction_and_official_goalie_home_probability": 0.541,
+      "raw_fraction_vs_pct_points_scale_change_pp": 0.0,
+      "raw_fraction_vs_pct_points_scale_change_with_official_goalie_pp": 0.0,
+      "xg_only_change_pp": -0.3,
+      "goalie_only_change_pp": -0.1,
+      "combined_change_pp": -0.4,
+      "official_goalie_selection": {
+        "home": {
+          "status": "unique_most_games",
+          "save_pct": 0.89116,
+          "name": "Yaroslav Askarov",
+          "games": 22
+        },
+        "away": {
+          "status": "unique_most_games",
+          "save_pct": 0.87657,
+          "name": "Joey Daccord",
+          "games": 17
+        }
+      },
+      "xg_all_share_pct": {
+        "home": 45.0,
+        "away": 45.0
+      },
+      "xg_5on5_share_pct": {
+        "home": 46.0,
+        "away": 45.0
       },
       "new_comparison_uses_original_sql": false,
       "is_new_frozen_prediction": false
