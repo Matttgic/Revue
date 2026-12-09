@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T02:51:57.920821+00:00",
+  "generated_at_utc": "2026-12-09T03:46:35.492164+00:00",
   "date_paris": "2026-12-09",
   "days": 3,
   "status": "prototype_non_calibre",
@@ -276,6 +276,34 @@
           "training_games": {
             "home": 14,
             "away": 14
+          }
+        }
+      ]
+    },
+    "NFL": {
+      "name": "NFL",
+      "sport": "Football américain",
+      "model": "points",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401873109",
+          "home": "Patriots",
+          "away": "Vikings",
+          "start_utc": "2026-12-11T01:15:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win": 0.5726,
+            "away_win": 0.4274
+          },
+          "expected_score": {
+            "home": 22.1,
+            "away": 22.2
+          },
+          "odds": null,
+          "training_games": {
+            "home": 8,
+            "away": 8
           }
         }
       ]
@@ -574,25 +602,34 @@
         }
       ]
     },
-    "NFL": {
-      "name": "NFL",
-      "sport": "Football américain",
-      "model": "points",
+    "MLB": {
+      "name": "MLB",
+      "sport": "Baseball",
+      "model": "runs",
+      "status": "ok",
+      "games": []
+    },
+    "SERIEA": {
+      "name": "Serie A",
+      "sport": "Football",
+      "model": "soccer",
       "status": "ok",
       "games": [
         {
-          "event_id": "401873109",
-          "home": "Patriots",
-          "away": "Vikings",
-          "start_utc": "2026-12-11T01:15:00+00:00",
+          "event_id": "401874775",
+          "home": "Udinese",
+          "away": "Frosinone",
+          "start_utc": "2026-12-11T19:45:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.5726,
-            "away_win": 0.4274
+            "home_win_90": 0.2442,
+            "draw_90": 0.1845,
+            "away_win_90": 0.5713,
+            "over_2_5": 0.7366
           },
           "expected_score": {
-            "home": 22.1,
-            "away": 22.2
+            "home": 1.37,
+            "away": 2.47
           },
           "odds": null,
           "training_games": {
@@ -602,12 +639,42 @@
         }
       ]
     },
-    "MLB": {
-      "name": "MLB",
-      "sport": "Baseball",
-      "model": "runs",
+    "PL": {
+      "name": "Premier League",
+      "sport": "Football",
+      "model": "soccer",
       "status": "ok",
       "games": []
+    },
+    "BUNDESLIGA": {
+      "name": "Bundesliga",
+      "sport": "Football",
+      "model": "soccer",
+      "status": "ok",
+      "games": [
+        {
+          "event_id": "401884704",
+          "home": "Hamburg",
+          "away": "Schalke",
+          "start_utc": "2026-12-11T19:30:00+00:00",
+          "status": "prototype_non_calibre",
+          "probabilities": {
+            "home_win_90": 0.5168,
+            "draw_90": 0.2556,
+            "away_win_90": 0.2276,
+            "over_2_5": 0.4337
+          },
+          "expected_score": {
+            "home": 1.55,
+            "away": 0.86
+          },
+          "odds": null,
+          "training_games": {
+            "home": 7,
+            "away": 7
+          }
+        }
+      ]
     },
     "LALIGA": {
       "name": "La Liga",
@@ -661,80 +728,6 @@
         }
       ]
     },
-    "PL": {
-      "name": "Premier League",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": []
-    },
-    "BUNDESLIGA": {
-      "name": "Bundesliga",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401884704",
-          "home": "Hamburg",
-          "away": "Schalke",
-          "start_utc": "2026-12-11T19:30:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.5168,
-            "draw_90": 0.2556,
-            "away_win_90": 0.2276,
-            "over_2_5": 0.4337
-          },
-          "expected_score": {
-            "home": 1.55,
-            "away": 0.86
-          },
-          "odds": null,
-          "training_games": {
-            "home": 7,
-            "away": 7
-          }
-        }
-      ]
-    },
-    "SERIEA": {
-      "name": "Serie A",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": [
-        {
-          "event_id": "401874775",
-          "home": "Udinese",
-          "away": "Frosinone",
-          "start_utc": "2026-12-11T19:45:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win_90": 0.2442,
-            "draw_90": 0.1845,
-            "away_win_90": 0.5713,
-            "over_2_5": 0.7366
-          },
-          "expected_score": {
-            "home": 1.37,
-            "away": 2.47
-          },
-          "odds": null,
-          "training_games": {
-            "home": 8,
-            "away": 8
-          }
-        }
-      ]
-    },
-    "MLS": {
-      "name": "MLS",
-      "sport": "Football",
-      "model": "soccer",
-      "status": "ok",
-      "games": []
-    },
     "LIGUE1": {
       "name": "Ligue 1",
       "sport": "Football",
@@ -764,6 +757,13 @@
           }
         }
       ]
+    },
+    "MLS": {
+      "name": "MLS",
+      "sport": "Football",
+      "model": "soccer",
+      "status": "ok",
+      "games": []
     },
     "UCL": {
       "name": "Ligue des champions",
@@ -978,30 +978,6 @@
       "status": "ok",
       "games": [
         {
-          "event_id": "2026020495",
-          "home": "SJS",
-          "away": "SEA",
-          "start_utc": "2026-12-09T03:00:00+00:00",
-          "status": "prototype_non_calibre",
-          "probabilities": {
-            "home_win": 0.4807,
-            "away_win": 0.5193,
-            "regulation_draw": 0.1559,
-            "over_4_5": 0.7904,
-            "over_5_5": 0.6495,
-            "over_6_5": 0.4937
-          },
-          "expected_score": {
-            "home": 3.087,
-            "away": 3.542
-          },
-          "odds": null,
-          "training_games": {
-            "previous_season": 1312,
-            "current_season": 490
-          }
-        },
-        {
           "event_id": "2026020496",
           "home": "NJD",
           "away": "DET",
@@ -1010,19 +986,19 @@
           "probabilities": {
             "home_win": 0.7645,
             "away_win": 0.2355,
-            "regulation_draw": 0.1434,
-            "over_4_5": 0.7255,
-            "over_5_5": 0.5671,
-            "over_6_5": 0.4066
+            "regulation_draw": 0.1435,
+            "over_4_5": 0.7251,
+            "over_5_5": 0.5666,
+            "over_6_5": 0.406
           },
           "expected_score": {
-            "home": 3.726,
-            "away": 2.354
+            "home": 3.724,
+            "away": 2.353
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1034,19 +1010,19 @@
           "probabilities": {
             "home_win": 0.7304,
             "away_win": 0.2696,
-            "regulation_draw": 0.1536,
-            "over_4_5": 0.7063,
-            "over_5_5": 0.5441,
-            "over_6_5": 0.3835
+            "regulation_draw": 0.1537,
+            "over_4_5": 0.7059,
+            "over_5_5": 0.5435,
+            "over_6_5": 0.3829
           },
           "expected_score": {
-            "home": 3.499,
-            "away": 2.437
+            "home": 3.497,
+            "away": 2.436
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1059,18 +1035,18 @@
             "home_win": 0.6309,
             "away_win": 0.3691,
             "regulation_draw": 0.1521,
-            "over_4_5": 0.7408,
-            "over_5_5": 0.5859,
-            "over_6_5": 0.4258
+            "over_4_5": 0.7403,
+            "over_5_5": 0.5853,
+            "over_6_5": 0.4252
           },
           "expected_score": {
-            "home": 3.601,
-            "away": 2.599
+            "home": 3.599,
+            "away": 2.598
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1080,21 +1056,21 @@
           "start_utc": "2026-12-11T00:00:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.4647,
-            "away_win": 0.5353,
-            "regulation_draw": 0.1544,
-            "over_4_5": 0.8125,
-            "over_5_5": 0.6792,
-            "over_6_5": 0.5272
+            "home_win": 0.4502,
+            "away_win": 0.5498,
+            "regulation_draw": 0.154,
+            "over_4_5": 0.8104,
+            "over_5_5": 0.6764,
+            "over_6_5": 0.5239
           },
           "expected_score": {
-            "home": 3.256,
-            "away": 3.591
+            "home": 3.206,
+            "away": 3.619
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1107,18 +1083,18 @@
             "home_win": 0.5929,
             "away_win": 0.4071,
             "regulation_draw": 0.1523,
-            "over_4_5": 0.8306,
-            "over_5_5": 0.7043,
-            "over_6_5": 0.5561
+            "over_4_5": 0.8302,
+            "over_5_5": 0.7038,
+            "over_6_5": 0.5555
           },
           "expected_score": {
-            "home": 3.679,
-            "away": 3.36
+            "home": 3.677,
+            "away": 3.358
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1131,18 +1107,18 @@
             "home_win": 0.582,
             "away_win": 0.418,
             "regulation_draw": 0.1652,
-            "over_4_5": 0.7252,
-            "over_5_5": 0.5667,
-            "over_6_5": 0.4061
+            "over_4_5": 0.7247,
+            "over_5_5": 0.5661,
+            "over_6_5": 0.4056
           },
           "expected_score": {
-            "home": 3.125,
-            "away": 2.952
+            "home": 3.123,
+            "away": 2.95
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1155,18 +1131,18 @@
             "home_win": 0.5746,
             "away_win": 0.4254,
             "regulation_draw": 0.1606,
-            "over_4_5": 0.7597,
-            "over_5_5": 0.6096,
-            "over_6_5": 0.4506
+            "over_4_5": 0.7593,
+            "over_5_5": 0.609,
+            "over_6_5": 0.45
           },
           "expected_score": {
-            "home": 3.333,
-            "away": 3.022
+            "home": 3.331,
+            "away": 3.021
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1176,21 +1152,21 @@
           "start_utc": "2026-12-11T00:00:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.6522,
-            "away_win": 0.3478,
-            "regulation_draw": 0.1508,
-            "over_4_5": 0.7927,
-            "over_5_5": 0.6525,
-            "over_6_5": 0.4971
+            "home_win": 0.6428,
+            "away_win": 0.3572,
+            "regulation_draw": 0.1514,
+            "over_4_5": 0.7953,
+            "over_5_5": 0.6559,
+            "over_6_5": 0.5009
           },
           "expected_score": {
-            "home": 3.732,
-            "away": 2.919
+            "home": 3.718,
+            "away": 2.957
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1200,21 +1176,21 @@
           "start_utc": "2026-12-11T00:00:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.6557,
-            "away_win": 0.3443,
-            "regulation_draw": 0.157,
-            "over_4_5": 0.6312,
-            "over_5_5": 0.4587,
-            "over_6_5": 0.3027
+            "home_win": 0.6444,
+            "away_win": 0.3556,
+            "regulation_draw": 0.1569,
+            "over_4_5": 0.6469,
+            "over_5_5": 0.4759,
+            "over_6_5": 0.3184
           },
           "expected_score": {
-            "home": 3.292,
-            "away": 2.136
+            "home": 3.325,
+            "away": 2.204
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1224,21 +1200,21 @@
           "start_utc": "2026-12-11T00:00:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.3791,
-            "away_win": 0.6209,
-            "regulation_draw": 0.1602,
-            "over_4_5": 0.6292,
-            "over_5_5": 0.4566,
-            "over_6_5": 0.3008
+            "home_win": 0.3955,
+            "away_win": 0.6045,
+            "regulation_draw": 0.1631,
+            "over_4_5": 0.6283,
+            "over_5_5": 0.4556,
+            "over_6_5": 0.2999
           },
           "expected_score": {
-            "home": 2.181,
-            "away": 3.235
+            "home": 2.229,
+            "away": 3.182
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1248,21 +1224,21 @@
           "start_utc": "2026-12-11T00:00:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.6532,
-            "away_win": 0.3468,
-            "regulation_draw": 0.1492,
-            "over_4_5": 0.7268,
-            "over_5_5": 0.5686,
-            "over_6_5": 0.4081
+            "home_win": 0.6602,
+            "away_win": 0.3398,
+            "regulation_draw": 0.1483,
+            "over_4_5": 0.732,
+            "over_5_5": 0.575,
+            "over_6_5": 0.4146
           },
           "expected_score": {
-            "home": 3.627,
-            "away": 2.463
+            "home": 3.658,
+            "away": 2.472
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1274,19 +1250,19 @@
           "probabilities": {
             "home_win": 0.521,
             "away_win": 0.479,
-            "regulation_draw": 0.1579,
-            "over_4_5": 0.7909,
-            "over_5_5": 0.6501,
-            "over_6_5": 0.4944
+            "regulation_draw": 0.158,
+            "over_4_5": 0.7905,
+            "over_5_5": 0.6495,
+            "over_6_5": 0.4938
           },
           "expected_score": {
-            "home": 3.38,
-            "away": 3.254
+            "home": 3.378,
+            "away": 3.252
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1296,21 +1272,21 @@
           "start_utc": "2026-12-11T02:00:00+00:00",
           "status": "prototype_non_calibre",
           "probabilities": {
-            "home_win": 0.2809,
-            "away_win": 0.7191,
-            "regulation_draw": 0.1371,
-            "over_4_5": 0.7881,
-            "over_5_5": 0.6464,
-            "over_6_5": 0.4904
+            "home_win": 0.2889,
+            "away_win": 0.7111,
+            "regulation_draw": 0.1362,
+            "over_4_5": 0.8005,
+            "over_5_5": 0.663,
+            "over_6_5": 0.5088
           },
           "expected_score": {
-            "home": 2.587,
-            "away": 4.021
+            "home": 2.648,
+            "away": 4.078
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         },
         {
@@ -1323,18 +1299,18 @@
             "home_win": 0.4589,
             "away_win": 0.5411,
             "regulation_draw": 0.1511,
-            "over_4_5": 0.8429,
-            "over_5_5": 0.7218,
-            "over_6_5": 0.5769
+            "over_4_5": 0.8425,
+            "over_5_5": 0.7213,
+            "over_6_5": 0.5763
           },
           "expected_score": {
-            "home": 3.465,
-            "away": 3.716
+            "home": 3.463,
+            "away": 3.714
           },
           "odds": null,
           "training_games": {
             "previous_season": 1312,
-            "current_season": 490
+            "current_season": 493
           }
         }
       ]
@@ -1833,8 +1809,8 @@
     "feeds_ok": 18,
     "feeds_partial": 0,
     "feeds_failed": 0,
-    "fixtures": 89,
-    "predicted": 55,
+    "fixtures": 88,
+    "predicted": 54,
     "league_feed_diagnostics": {
       "WNBA": {
         "status": "ok",
@@ -1858,17 +1834,6 @@
         "range_min": "2026-11-08",
         "range_max": "2026-12-14"
       },
-      "NCAAB": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 40,
-        "cache_hits": 33,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 376,
-        "range_min": "2026-11-03",
-        "range_max": "2026-12-14"
-      },
       "NFL": {
         "status": "ok",
         "requests_ok": 7,
@@ -1878,6 +1843,17 @@
         "errors": [],
         "events": 143,
         "range_min": "2026-10-09",
+        "range_max": "2026-12-14"
+      },
+      "NCAAB": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 40,
+        "cache_hits": 33,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 376,
+        "range_min": "2026-11-03",
         "range_max": "2026-12-14"
       },
       "MLB": {
@@ -1891,14 +1867,14 @@
         "range_min": null,
         "range_max": null
       },
-      "LALIGA": {
+      "SERIEA": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
         "cache_hits": 53,
         "requests_failed": 0,
         "errors": [],
-        "events": 83,
+        "events": 88,
         "range_min": "2026-10-16",
         "range_max": "2026-12-13"
       },
@@ -1924,14 +1900,25 @@
         "range_min": "2026-10-16",
         "range_max": "2026-12-13"
       },
-      "SERIEA": {
+      "LALIGA": {
         "status": "ok",
         "requests_ok": 7,
         "requests_total": 60,
         "cache_hits": 53,
         "requests_failed": 0,
         "errors": [],
-        "events": 88,
+        "events": 83,
+        "range_min": "2026-10-16",
+        "range_max": "2026-12-13"
+      },
+      "LIGUE1": {
+        "status": "ok",
+        "requests_ok": 7,
+        "requests_total": 60,
+        "cache_hits": 53,
+        "requests_failed": 0,
+        "errors": [],
+        "events": 72,
         "range_min": "2026-10-16",
         "range_max": "2026-12-13"
       },
@@ -1944,17 +1931,6 @@
         "errors": [],
         "events": 122,
         "range_min": "2026-10-15",
-        "range_max": "2026-12-13"
-      },
-      "LIGUE1": {
-        "status": "ok",
-        "requests_ok": 7,
-        "requests_total": 60,
-        "cache_hits": 53,
-        "requests_failed": 0,
-        "errors": [],
-        "events": 72,
-        "range_min": "2026-10-16",
         "range_max": "2026-12-13"
       },
       "UCL": {
@@ -1970,7 +1946,7 @@
       },
       "NHL": {
         "status": "ok",
-        "events": 15,
+        "events": 14,
         "source": "Revue NHL independent (API NHL)"
       },
       "ATP": {
