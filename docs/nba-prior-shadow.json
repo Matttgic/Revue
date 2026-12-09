@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T03:46:38.441132+00:00",
+  "generated_at_utc": "2026-12-09T06:15:45.173550+00:00",
   "status": "shadow_nba_prior_only",
   "source": "ESPN public previous-season NBA standings",
   "previous_season_end_year": 2026,
@@ -385,14 +385,33 @@
     {
       "event_id": "401909456",
       "league": "NBA",
-      "home": "TBD",
-      "away": "TBD",
+      "home": "Celtics",
+      "away": "Spurs",
       "start_utc": "2026-12-12T01:00:00+00:00",
       "model": "independent_nba_prior_strength_v1",
-      "status": "no_authorized_prior",
-      "probabilities": null
+      "status": "shadow_prior_not_calibrated",
+      "probabilities": {
+        "home_win": 0.49981,
+        "away_win": 0.50019
+      },
+      "components": {
+        "elo": 0.48893,
+        "margin": 0.51428,
+        "prior_wins": 0.49384
+      },
+      "strength": {
+        "home": 6.095,
+        "away": 8.035
+      },
+      "current_games": {
+        "home": 14,
+        "away": 15
+      },
+      "previous_season": 2026,
+      "data_observed_at": "2026-12-09T00:46:56.646903+00:00",
+      "warning": "Prior is pre-2026-27 regular season stats. Preseason lineup effects not modeled."
     }
   ],
-  "ready": 13,
+  "ready": 14,
   "disclaimer": "Prior-season standings are NOT the current lineups. No historical look-ahead backtest from a newly collected snapshot."
 }
