@@ -1,31 +1,9 @@
 {
   "version": "revue_phase10_multisport_model_candidates_v1",
   "status": "shadow_research_only_unvalidated",
-  "generated_at_utc": "2026-12-08T20:15:29.200802+00:00",
-  "fixture_inventory_source_at_utc": "2026-12-08T19:34:21.168493+00:00",
+  "generated_at_utc": "2026-12-09T00:18:44.449801+00:00",
+  "fixture_inventory_source_at_utc": "2026-12-08T20:49:23.315416+00:00",
   "models": [
-    {
-      "event_id": "401937079",
-      "league": "NBA",
-      "home": "Hawks",
-      "away": "Celtics",
-      "start_utc": "2026-12-09T00:00:00+00:00",
-      "model_id": "revue_nba_espn_previous_standings_prior_v1",
-      "status": "shadow_research_only_unvalidated",
-      "probabilities": {
-        "home_win": 0.44214,
-        "away_win": 0.55786
-      },
-      "calibrated": false,
-      "source_sql_parity": false,
-      "bookable_price_verified": false,
-      "EV": null,
-      "betting_recommendation": null,
-      "inputs_observed_utc": {
-        "previous_standings": "2026-12-08T19:14:51.958838+00:00"
-      },
-      "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
-    },
     {
       "event_id": "401937080",
       "league": "NBA",
@@ -44,7 +22,7 @@
       "EV": null,
       "betting_recommendation": null,
       "inputs_observed_utc": {
-        "previous_standings": "2026-12-08T19:14:51.958838+00:00"
+        "previous_standings": "2026-12-08T22:15:45.051207+00:00"
       },
       "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
     },
@@ -68,23 +46,23 @@
       "EV": null,
       "betting_recommendation": null,
       "inputs_observed_utc": {
-        "multisports": "2026-12-08T19:14:49.526153+00:00",
-        "espn_shots_shadow": "2026-12-08T19:14:52.420060+00:00"
+        "multisports": "2026-12-08T22:15:42.073960+00:00",
+        "espn_shots_shadow": "2026-12-08T22:15:45.525184+00:00"
       },
       "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
       "model_disagreement_tv": 0.01435
     }
   ],
   "metrics": {
-    "candidates": 3,
-    "events_covered": 3,
+    "candidates": 2,
+    "events_covered": 2,
     "models_by_league": {
-      "NBA": 2,
+      "NBA": 1,
       "LALIGA": 1
     },
     "decisions": {
-      "not_pregame_20m": 7,
-      "nba_advanced_prior_mode_unverified": 2,
+      "not_pregame_20m": 1,
+      "nba_advanced_prior_mode_unverified": 1,
       "football_model_inputs_missing": 9,
       "football_correlated_research_pool": 1
     }
