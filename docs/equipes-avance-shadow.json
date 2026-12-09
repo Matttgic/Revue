@@ -1,34 +1,10 @@
 {
-  "generated_at_utc": "2026-12-09T00:46:57.672280+00:00",
+  "generated_at_utc": "2026-12-09T02:52:01.273833+00:00",
   "mode": "SHADOW_NO_BET",
   "source": "ESPN archived scores",
   "leagues": {
     "NBA": {
       "games": [
-        {
-          "event_id": "401937080",
-          "league": "NBA",
-          "home": "Grizzlies",
-          "away": "Spurs",
-          "start_utc": "2026-12-09T02:30:00+00:00",
-          "status": "shadow_non_calibre",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 15,
-            "away": 15
-          },
-          "probabilities": {
-            "home_win": 0.52242,
-            "away_win": 0.47758
-          },
-          "odds": null,
-          "expected_margin_home": -0.105,
-          "components": {
-            "elo_probability": 0.5376,
-            "margin_probability": 0.4965,
-            "last_games_form": 5
-          }
-        },
         {
           "event_id": "401937107",
           "league": "NBA",
@@ -340,20 +316,35 @@
             "margin_probability": 0.4301,
             "last_games_form": 5
           }
+        },
+        {
+          "event_id": "401909456",
+          "league": "NBA",
+          "home": "TBD",
+          "away": "TBD",
+          "start_utc": "2026-12-12T01:00:00+00:00",
+          "status": "insufficient_history",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 0,
+            "away": 0
+          },
+          "probabilities": null,
+          "odds": null
         }
       ],
       "evaluation": {
-        "n": 96,
+        "n": 97,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.23889,
-          "logloss_binary": 0.66994
+          "brier_binary": 0.23971,
+          "logloss_binary": 0.6716
         },
         "baseline": {
-          "brier_binary": 0.23963,
-          "logloss_binary": 0.67099
+          "brier_binary": 0.24083,
+          "logloss_binary": 0.67341
         },
-        "brier_delta_candidate_minus_baseline": -0.00074,
+        "brier_delta_candidate_minus_baseline": -0.00112,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
@@ -366,66 +357,6 @@
     },
     "NCAAB": {
       "games": [
-        {
-          "event_id": "401906871",
-          "league": "NCAAB",
-          "home": "Texas",
-          "away": "Jackson St",
-          "start_utc": "2026-12-09T01:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 9,
-            "away": 1
-          },
-          "probabilities": null,
-          "odds": null
-        },
-        {
-          "event_id": "401921884",
-          "league": "NCAAB",
-          "home": "Penn State",
-          "away": "Nebraska",
-          "start_utc": "2026-12-09T01:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 1,
-            "away": 7
-          },
-          "probabilities": null,
-          "odds": null
-        },
-        {
-          "event_id": "401906786",
-          "league": "NCAAB",
-          "home": "Duke",
-          "away": "Georgia",
-          "start_utc": "2026-12-09T02:00:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 9,
-            "away": 0
-          },
-          "probabilities": null,
-          "odds": null
-        },
-        {
-          "event_id": "401917563",
-          "league": "NCAAB",
-          "home": "San Diego",
-          "away": "USC",
-          "start_utc": "2026-12-09T02:30:00+00:00",
-          "status": "insufficient_history",
-          "model": "elo_recent_margin_shadow_v1",
-          "training_games": {
-            "home": 0,
-            "away": 10
-          },
-          "probabilities": null,
-          "odds": null
-        },
         {
           "event_id": "401909712",
           "league": "NCAAB",
@@ -752,6 +683,21 @@
           "training_games": {
             "home": 4,
             "away": 1
+          },
+          "probabilities": null,
+          "odds": null
+        },
+        {
+          "event_id": "401906856",
+          "league": "NCAAB",
+          "home": "Purdue",
+          "away": "Tennessee",
+          "start_utc": "2026-12-12T01:00:00+00:00",
+          "status": "insufficient_history",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 1,
+            "away": 10
           },
           "probabilities": null,
           "odds": null

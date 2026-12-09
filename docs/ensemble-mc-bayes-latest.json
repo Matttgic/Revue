@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-09T00:46:57.987237+00:00",
+  "generated_at_utc": "2026-12-09T02:52:01.584102+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -15,40 +15,6 @@
   "leagues": {
     "NBA": {
       "games": [
-        {
-          "event_id": "401937080",
-          "league": "NBA",
-          "home": "Grizzlies",
-          "away": "Spurs",
-          "start_utc": "2026-12-09T02:30:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "shadow_non_calibre",
-          "training_games": {
-            "home": 15,
-            "away": 15
-          },
-          "probabilities": {
-            "home_win": 0.51319,
-            "away_win": 0.48681
-          },
-          "components": {
-            "monte_carlo": 0.51432,
-            "bayes": 0.48406,
-            "elo": 0.53763,
-            "weights": {
-              "monte_carlo": 0.52,
-              "bayes": 0.23,
-              "elo": 0.25
-            },
-            "iterations": 768,
-            "method": "deterministic_independent_gaussian_points"
-          },
-          "expected_score": {
-            "home": 111.98,
-            "away": 112.02
-          },
-          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
-        },
         {
           "event_id": "401937107",
           "league": "NBA",
@@ -490,27 +456,42 @@
             "away": 114.41
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401909456",
+          "league": "NBA",
+          "home": "TBD",
+          "away": "TBD",
+          "start_utc": "2026-12-12T01:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "insufficient_history",
+          "training_games": {
+            "home": 0,
+            "away": 0
+          },
+          "probabilities": null,
+          "components": null
         }
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 96,
+        "n": 97,
         "scores": {
           "baseline": {
-            "brier_binary": 0.23963,
-            "logloss_binary": 0.67099
+            "brier_binary": 0.24083,
+            "logloss_binary": 0.67341
           },
           "previous_shadow": {
-            "brier_binary": 0.23889,
-            "logloss_binary": 0.66994
+            "brier_binary": 0.23971,
+            "logloss_binary": 0.6716
           },
           "ensemble": {
-            "brier_binary": 0.23666,
-            "logloss_binary": 0.66564
+            "brier_binary": 0.23718,
+            "logloss_binary": 0.66669
           }
         },
-        "delta_brier_vs_baseline": -0.00297,
-        "delta_brier_vs_previous_shadow": -0.00223,
+        "delta_brier_vs_baseline": -0.00365,
+        "delta_brier_vs_previous_shadow": -0.00253,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -523,66 +504,6 @@
     },
     "NCAAB": {
       "games": [
-        {
-          "event_id": "401906871",
-          "league": "NCAAB",
-          "home": "Texas",
-          "away": "Jackson St",
-          "start_utc": "2026-12-09T01:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 9,
-            "away": 1
-          },
-          "probabilities": null,
-          "components": null
-        },
-        {
-          "event_id": "401921884",
-          "league": "NCAAB",
-          "home": "Penn State",
-          "away": "Nebraska",
-          "start_utc": "2026-12-09T01:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 1,
-            "away": 7
-          },
-          "probabilities": null,
-          "components": null
-        },
-        {
-          "event_id": "401906786",
-          "league": "NCAAB",
-          "home": "Duke",
-          "away": "Georgia",
-          "start_utc": "2026-12-09T02:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 9,
-            "away": 0
-          },
-          "probabilities": null,
-          "components": null
-        },
-        {
-          "event_id": "401917563",
-          "league": "NCAAB",
-          "home": "San Diego",
-          "away": "USC",
-          "start_utc": "2026-12-09T02:30:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 0,
-            "away": 10
-          },
-          "probabilities": null,
-          "components": null
-        },
         {
           "event_id": "401909712",
           "league": "NCAAB",
@@ -909,6 +830,21 @@
           "training_games": {
             "home": 4,
             "away": 1
+          },
+          "probabilities": null,
+          "components": null
+        },
+        {
+          "event_id": "401906856",
+          "league": "NCAAB",
+          "home": "Purdue",
+          "away": "Tennessee",
+          "start_utc": "2026-12-12T01:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "insufficient_history",
+          "training_games": {
+            "home": 1,
+            "away": 10
           },
           "probabilities": null,
           "components": null
