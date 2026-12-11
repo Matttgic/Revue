@@ -1,6 +1,6 @@
 {
   "version": "revue_phase13_model_evaluation_v1",
-  "generated_at_utc": "2026-12-11T04:38:39.063338+00:00",
+  "generated_at_utc": "2026-12-11T05:53:36.995494+00:00",
   "status": "research_only_awaiting_prospective_evidence",
   "protocol": {
     "prospective_only": true,
@@ -23,8 +23,8 @@
   },
   "metrics": {
     "locked": 1112,
-    "settled": 908,
-    "distinct_settled_fixtures": 774,
+    "settled": 911,
+    "distinct_settled_fixtures": 777,
     "paired_comparisons": 3,
     "paired_observation_overlap_not_independent": 201
   },
@@ -676,15 +676,15 @@
     "NBA::revue_nba_espn_previous_standings_prior_v1": {
       "league": "NBA",
       "model_id": "revue_nba_espn_previous_standings_prior_v1",
-      "settled": 390,
+      "settled": 393,
       "frozen_locked": 407,
       "raw": {
-        "n": 390,
-        "brier": 0.447251,
-        "logloss": 0.63829
+        "n": 393,
+        "brier": 0.450316,
+        "logloss": 0.64154
       },
       "uniform_reference_same_matches": {
-        "n": 390,
+        "n": 393,
         "brier": 0.5,
         "logloss": 0.693147
       },
@@ -702,23 +702,23 @@
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 72,
-              "mean_predicted": 0.33543,
-              "observed_rate": 0.30556
+              "n": 73,
+              "mean_predicted": 0.33467,
+              "observed_rate": 0.31507
             },
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 176,
-              "mean_predicted": 0.50467,
-              "observed_rate": 0.47727
+              "n": 177,
+              "mean_predicted": 0.50444,
+              "observed_rate": 0.48023
             },
             {
               "lower": 0.6,
               "upper": 0.8,
-              "n": 141,
-              "mean_predicted": 0.67607,
-              "observed_rate": 0.68794
+              "n": 142,
+              "mean_predicted": 0.67612,
+              "observed_rate": 0.6831
             },
             {
               "lower": 0.8,
@@ -742,23 +742,23 @@
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 141,
-              "mean_predicted": 0.32393,
-              "observed_rate": 0.31206
+              "n": 142,
+              "mean_predicted": 0.32388,
+              "observed_rate": 0.3169
             },
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 176,
-              "mean_predicted": 0.49533,
-              "observed_rate": 0.52273
+              "n": 177,
+              "mean_predicted": 0.49556,
+              "observed_rate": 0.51977
             },
             {
               "lower": 0.6,
               "upper": 0.8,
-              "n": 72,
-              "mean_predicted": 0.66457,
-              "observed_rate": 0.69444
+              "n": 73,
+              "mean_predicted": 0.66533,
+              "observed_rate": 0.68493
             },
             {
               "lower": 0.8,
@@ -774,7 +774,7 @@
         "training_required": 100,
         "holdout_required": 40,
         "training_n": 100,
-        "holdout_n": 283,
+        "holdout_n": 286,
         "training_cutoff_utc": "2026-10-29T06:57:01.290920+00:00",
         "frozen_temperature": 0.65,
         "temperature_candidates": [
@@ -788,22 +788,22 @@
         ],
         "holdout": {
           "raw": {
-            "n": 283,
-            "brier": 0.448018,
-            "logloss": 0.639294
+            "n": 286,
+            "brier": 0.452222,
+            "logloss": 0.643749
           },
           "temperature_scaled": {
-            "n": 283,
-            "brier": 0.451642,
-            "logloss": 0.644565
+            "n": 286,
+            "brier": 0.457757,
+            "logloss": 0.651533
           },
           "uniform_reference": {
-            "n": 283,
+            "n": 286,
             "brier": 0.5,
             "logloss": 0.693147
           },
-          "brier_delta_scaled_minus_raw": 0.003624,
-          "logloss_delta_scaled_minus_raw": 0.005271
+          "brier_delta_scaled_minus_raw": 0.005535,
+          "logloss_delta_scaled_minus_raw": 0.007784
         },
         "status": "holdout_exploratory_not_better"
       },
