@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T00:23:02.528438+00:00",
+  "generated_at_utc": "2026-12-12T03:22:49.594163+00:00",
   "status": "prospective_football_score_audit_only",
   "source": "ESPN final scores; only verified pre-match frozen predictions",
   "prediction_source": "Revue independent baseline and shadow model",
@@ -20,6 +20,40 @@
         }
       },
       "brier_delta_candidate_minus_baseline": -0.002751
+    },
+    "SERIEA": {
+      "n_recorded": 100,
+      "n_settled": 91,
+      "n_pending": 9,
+      "n_invalid": 0,
+      "scores": {
+        "baseline_metrics": {
+          "brier": 0.556707,
+          "logloss": 0.945918
+        },
+        "shadow_metrics": {
+          "brier": 0.552332,
+          "logloss": 0.939231
+        }
+      },
+      "brier_delta_candidate_minus_baseline": -0.004375
+    },
+    "LALIGA": {
+      "n_recorded": 92,
+      "n_settled": 82,
+      "n_pending": 10,
+      "n_invalid": 0,
+      "scores": {
+        "baseline_metrics": {
+          "brier": 0.614459,
+          "logloss": 1.025468
+        },
+        "shadow_metrics": {
+          "brier": 0.608705,
+          "logloss": 1.017444
+        }
+      },
+      "brier_delta_candidate_minus_baseline": -0.005754
     },
     "BUNDESLIGA": {
       "n_recorded": 72,
@@ -71,40 +105,6 @@
         }
       },
       "brier_delta_candidate_minus_baseline": -0.00152
-    },
-    "LALIGA": {
-      "n_recorded": 92,
-      "n_settled": 82,
-      "n_pending": 10,
-      "n_invalid": 0,
-      "scores": {
-        "baseline_metrics": {
-          "brier": 0.614459,
-          "logloss": 1.025468
-        },
-        "shadow_metrics": {
-          "brier": 0.608705,
-          "logloss": 1.017444
-        }
-      },
-      "brier_delta_candidate_minus_baseline": -0.005754
-    },
-    "SERIEA": {
-      "n_recorded": 100,
-      "n_settled": 91,
-      "n_pending": 9,
-      "n_invalid": 0,
-      "scores": {
-        "baseline_metrics": {
-          "brier": 0.556707,
-          "logloss": 0.945918
-        },
-        "shadow_metrics": {
-          "brier": 0.552332,
-          "logloss": 0.939231
-        }
-      },
-      "brier_delta_candidate_minus_baseline": -0.004375
     },
     "WITH_ESPN_SHOTS": {
       "n_recorded": 410,
