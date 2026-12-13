@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-12T23:59:38.031385+00:00",
+  "generated_at_utc": "2026-12-13T13:16:11.015972+00:00",
   "status": "prospective_research_only",
   "data_source": "docs/nhl-shadow-ledger.json (locked forecasts + official settled results)",
   "outcomes_are_real": true,
@@ -20,12 +20,12 @@
   "models": {
     "clairvoyance_formula": {
       "model": "clairvoyance_formula",
-      "settled_samples": 448,
+      "settled_samples": 457,
       "training_required": 100,
       "holdout_required": 40,
       "training_remaining": 0,
-      "raw_brier": 0.237007,
-      "raw_logloss": 0.667652,
+      "raw_brier": 0.238154,
+      "raw_logloss": 0.670273,
       "reliability_bins": [
         {
           "from": 0.0,
@@ -37,30 +37,30 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 78,
-          "predicted_mean": 0.3236,
-          "observed_rate": 0.3205
+          "count": 81,
+          "predicted_mean": 0.3241,
+          "observed_rate": 0.321
         },
         {
           "from": 0.4,
           "to": 0.6,
-          "count": 205,
+          "count": 207,
           "predicted_mean": 0.4965,
-          "observed_rate": 0.5122
+          "observed_rate": 0.5121
         },
         {
           "from": 0.6,
           "to": 0.8,
-          "count": 134,
-          "predicted_mean": 0.6792,
-          "observed_rate": 0.6045
+          "count": 137,
+          "predicted_mean": 0.679,
+          "observed_rate": 0.5985
         },
         {
           "from": 0.8,
           "to": 1.0,
-          "count": 26,
-          "predicted_mean": 0.8557,
-          "observed_rate": 0.6923
+          "count": 27,
+          "predicted_mean": 0.8538,
+          "observed_rate": 0.6667
         }
       ],
       "calibration_status": "experimental_holdout_not_better",
@@ -72,27 +72,27 @@
       },
       "training_cutoff_utc": "2026-10-24T22:26:52.254583+00:00",
       "training_samples": 100,
-      "holdout_samples": 348,
+      "holdout_samples": 357,
       "holdout_metrics": {
-        "raw_brier": 0.235502,
-        "calibrated_brier": 0.246743,
-        "raw_logloss": 0.665218,
-        "calibrated_logloss": 0.686596,
+        "raw_brier": 0.23701,
+        "calibrated_brier": 0.248096,
+        "raw_logloss": 0.668634,
+        "calibrated_logloss": 0.689493,
         "train_only_base_rate": 0.6,
-        "train_only_baseline_brier": 0.262299,
-        "brier_improvement": -0.011241,
-        "logloss_improvement": -0.021378
+        "train_only_baseline_brier": 0.263081,
+        "brier_improvement": -0.011086,
+        "logloss_improvement": -0.020859
       },
       "approved_for_betting": false
     },
     "revue_prudent": {
       "model": "revue_nhl_low_sample_shrink_v1",
-      "settled_samples": 430,
+      "settled_samples": 439,
       "training_required": 100,
       "holdout_required": 40,
       "training_remaining": 0,
-      "raw_brier": 0.235638,
-      "raw_logloss": 0.664158,
+      "raw_brier": 0.236845,
+      "raw_logloss": 0.666909,
       "reliability_bins": [
         {
           "from": 0.0,
@@ -104,23 +104,23 @@
         {
           "from": 0.2,
           "to": 0.4,
-          "count": 64,
-          "predicted_mean": 0.3372,
-          "observed_rate": 0.3125
+          "count": 66,
+          "predicted_mean": 0.3368,
+          "observed_rate": 0.3182
         },
         {
           "from": 0.4,
           "to": 0.6,
-          "count": 225,
-          "predicted_mean": 0.5025,
-          "observed_rate": 0.5022
+          "count": 228,
+          "predicted_mean": 0.5021,
+          "observed_rate": 0.5
         },
         {
           "from": 0.6,
           "to": 0.8,
-          "count": 125,
-          "predicted_mean": 0.6775,
-          "observed_rate": 0.616
+          "count": 129,
+          "predicted_mean": 0.6778,
+          "observed_rate": 0.6047
         },
         {
           "from": 0.8,
@@ -139,16 +139,16 @@
       },
       "training_cutoff_utc": "2026-10-27T04:56:45.312217+00:00",
       "training_samples": 100,
-      "holdout_samples": 330,
+      "holdout_samples": 339,
       "holdout_metrics": {
-        "raw_brier": 0.234438,
-        "calibrated_brier": 0.250837,
-        "raw_logloss": 0.66231,
-        "calibrated_logloss": 0.695634,
+        "raw_brier": 0.236032,
+        "calibrated_brier": 0.252578,
+        "raw_logloss": 0.665921,
+        "calibrated_logloss": 0.699513,
         "train_only_base_rate": 0.61,
-        "train_only_baseline_brier": 0.265433,
-        "brier_improvement": -0.016399,
-        "logloss_improvement": -0.033324
+        "train_only_baseline_brier": 0.266318,
+        "brier_improvement": -0.016546,
+        "logloss_improvement": -0.033592
       },
       "approved_for_betting": false
     }
