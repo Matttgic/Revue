@@ -65507,13 +65507,30 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-13T06:31:19.771909+00:00",
+      "home_score": 114,
+      "away_score": 121,
+      "result": "away",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.69242912,
+          "log_loss": 0.88770328
+        },
+        "own_elo": {
+          "brier": 0.51776806,
+          "log_loss": 0.71091709
+        },
+        "advanced_team": {
+          "brier": 0.6547799,
+          "log_loss": 0.84905273
+        },
+        "montecarlo_bayes": {
+          "brier": 0.63319506,
+          "log_loss": 0.82706722
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -89468,6 +89485,23 @@
       "home_after": 1539.19,
       "away_after": 1478.89,
       "observed_home_outcome": 1
+    },
+    "NBA:401910097": {
+      "key": "NBA:401910097",
+      "league": "NBA",
+      "event_id": "401910097",
+      "home": "Trail Blazers",
+      "away": "Hawks",
+      "start_utc": "2026-12-13T03:00:00+00:00",
+      "observed_at_utc": "2026-12-13T06:31:19.771909+00:00",
+      "home_score": 114,
+      "away_score": 121,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1552.09,
+      "away_before": 1559.88,
+      "home_after": 1540.36,
+      "away_after": 1571.61,
+      "observed_home_outcome": 0
     }
   },
   "elo_ratings": {
@@ -89475,7 +89509,7 @@
       "Raptors": 1472.08,
       "Clippers": 1395.02,
       "Pacers": 1445.86,
-      "Hawks": 1559.88,
+      "Hawks": 1571.61,
       "Wizards": 1435.12,
       "Pistons": 1564.95,
       "Heat": 1577.69,
@@ -89494,7 +89528,7 @@
       "Bucks": 1382.87,
       "Nuggets": 1523.57,
       "Bulls": 1476.8,
-      "Trail Blazers": 1552.09,
+      "Trail Blazers": 1540.36,
       "Lions": 1488.0,
       "Thunder": 1470.51,
       "Nets": 1448.51,
@@ -89881,5 +89915,5 @@
       "West Georgia": 1491.43
     }
   },
-  "updated_at_utc": "2026-12-13T05:42:10.490104+00:00"
+  "updated_at_utc": "2026-12-13T13:15:11.020399+00:00"
 }
