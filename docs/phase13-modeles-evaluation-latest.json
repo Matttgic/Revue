@@ -1,6 +1,6 @@
 {
   "version": "revue_phase13_model_evaluation_v1",
-  "generated_at_utc": "2026-12-13T05:22:37.905556+00:00",
+  "generated_at_utc": "2026-12-13T05:42:15.575668+00:00",
   "status": "research_only_awaiting_prospective_evidence",
   "protocol": {
     "prospective_only": true,
@@ -23,8 +23,8 @@
   },
   "metrics": {
     "locked": 1130,
-    "settled": 945,
-    "distinct_settled_fixtures": 811,
+    "settled": 946,
+    "distinct_settled_fixtures": 812,
     "paired_comparisons": 3,
     "paired_observation_overlap_not_independent": 201
   },
@@ -676,15 +676,15 @@
     "NBA::revue_nba_espn_previous_standings_prior_v1": {
       "league": "NBA",
       "model_id": "revue_nba_espn_previous_standings_prior_v1",
-      "settled": 402,
+      "settled": 403,
       "frozen_locked": 421,
       "raw": {
-        "n": 402,
-        "brier": 0.449525,
-        "logloss": 0.640748
+        "n": 403,
+        "brier": 0.44992,
+        "logloss": 0.641149
       },
       "uniform_reference_same_matches": {
-        "n": 402,
+        "n": 403,
         "brier": 0.5,
         "logloss": 0.693147
       },
@@ -709,9 +709,9 @@
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 182,
-              "mean_predicted": 0.504,
-              "observed_rate": 0.47802
+              "n": 183,
+              "mean_predicted": 0.50426,
+              "observed_rate": 0.47541
             },
             {
               "lower": 0.6,
@@ -749,9 +749,9 @@
             {
               "lower": 0.4,
               "upper": 0.6,
-              "n": 182,
-              "mean_predicted": 0.496,
-              "observed_rate": 0.52198
+              "n": 183,
+              "mean_predicted": 0.49574,
+              "observed_rate": 0.52459
             },
             {
               "lower": 0.6,
@@ -774,7 +774,7 @@
         "training_required": 100,
         "holdout_required": 40,
         "training_n": 100,
-        "holdout_n": 295,
+        "holdout_n": 296,
         "training_cutoff_utc": "2026-10-29T06:57:01.290920+00:00",
         "frozen_temperature": 0.65,
         "temperature_candidates": [
@@ -788,22 +788,22 @@
         ],
         "holdout": {
           "raw": {
-            "n": 295,
-            "brier": 0.451085,
-            "logloss": 0.642603
+            "n": 296,
+            "brier": 0.451618,
+            "logloss": 0.643142
           },
           "temperature_scaled": {
-            "n": 295,
-            "brier": 0.455582,
-            "logloss": 0.649171
+            "n": 296,
+            "brier": 0.45631,
+            "logloss": 0.649902
           },
           "uniform_reference": {
-            "n": 295,
+            "n": 296,
             "brier": 0.5,
             "logloss": 0.693147
           },
-          "brier_delta_scaled_minus_raw": 0.004497,
-          "logloss_delta_scaled_minus_raw": 0.006568
+          "brier_delta_scaled_minus_raw": 0.004692,
+          "logloss_delta_scaled_minus_raw": 0.00676
         },
         "status": "holdout_exploratory_not_better"
       },
