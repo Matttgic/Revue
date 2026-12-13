@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T22:53:49.933773+00:00",
+  "generated_at_utc": "2026-12-13T23:51:47.903361+00:00",
   "status": "experimental_revue_match_center",
   "source": "Revue first-party independently generated fixture/model/quote snapshots",
   "timezone": "Europe/Paris",
@@ -9,13 +9,13 @@
   "validated_value_bets": 0,
   "real_bets_enabled": false,
   "metrics": {
-    "upcoming_matches": 48,
+    "upcoming_matches": 68,
     "with_observed_bookmaker_quotes": 0,
     "with_observed_totals": 0,
-    "with_nhl_player_profiles": 8,
+    "with_nhl_player_profiles": 18,
     "with_comparable_market_prices": 0,
-    "with_research_model": 31,
-    "with_phase10_research": 17,
+    "with_research_model": 45,
+    "with_phase10_research": 16,
     "with_verified_espn_goalie_observation": 7,
     "with_official_mlb_probable_pitchers": 0,
     "leagues": 8
@@ -32,268 +32,6 @@
   ],
   "events": [
     {
-      "key": "NBA:401910101",
-      "league": "NBA",
-      "sport": "Basket",
-      "event_id": "401910101",
-      "home": "Bulls",
-      "away": "Rockets",
-      "start_utc": "2026-12-13T23:00:00+00:00",
-      "start_paris": "2026-12-14T00:00:00+01:00",
-      "local_day": "2026-12-14",
-      "research": [
-        {
-          "id": "revue_ensemble_mc_bayes_elo",
-          "label": "Revue Monte-Carlo / Bayes / Elo",
-          "probabilities": {
-            "home_win": 0.48309,
-            "away_win": 0.51691
-          },
-          "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
-        },
-        {
-          "id": "revue_multisports_score_model",
-          "label": "Revue multisports",
-          "probabilities": {
-            "home_win": 0.4736,
-            "away_win": 0.5264
-          },
-          "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
-        }
-      ],
-      "quotes": [],
-      "totals_quotes": [],
-      "player_profiles": [],
-      "market_status": "no_verified_quote",
-      "status": "upcoming",
-      "model_status": "prototype_non_calibre",
-      "price_comparison": null,
-      "recommendation": null,
-      "ev": null,
-      "qualified_for_real_betting": false
-    },
-    {
-      "key": "NHL:2026020528",
-      "league": "NHL",
-      "sport": "Hockey",
-      "event_id": "2026020528",
-      "home": "NYR",
-      "away": "CBJ",
-      "start_utc": "2026-12-13T23:00:00+00:00",
-      "start_paris": "2026-12-14T00:00:00+01:00",
-      "local_day": "2026-12-14",
-      "research": [
-        {
-          "id": "clairvoyance_nhl_formula_revue_inputs",
-          "label": "Clairvoyance / formule NHL",
-          "probabilities": {
-            "home_win": 0.509,
-            "away_win": 0.491
-          },
-          "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:21.601476+00:00"
-        },
-        {
-          "id": "revue_multisports_score_model",
-          "label": "Revue multisports",
-          "probabilities": {
-            "home_win": 0.5451,
-            "away_win": 0.4549,
-            "regulation_draw": 0.1715,
-            "over_4_5": 0.6516,
-            "over_5_5": 0.4812,
-            "over_6_5": 0.3233
-          },
-          "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
-        },
-        {
-          "id": "revue_nhl_low_sample_shrink_v1",
-          "label": "Revue NHL prudent",
-          "probabilities": {
-            "home_win": 0.505,
-            "away_win": 0.495
-          },
-          "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:21.601476+00:00"
-        }
-      ],
-      "quotes": [],
-      "totals_quotes": [],
-      "player_profiles": [
-        {
-          "player_id": "2562637",
-          "name": "Mika Zibanejad",
-          "team": "NYR",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 31,
-          "season_games_previous": 81,
-          "probabilities": {
-            "but": 0.2993,
-            "passe": 0.4211,
-            "point": 0.5944,
-            "tir_cadre_2_plus": 0.6246,
-            "tir_cadre_3_plus": 0.3548
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "4697468",
-          "name": "Will Cuylle",
-          "team": "NYR",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 32,
-          "season_games_previous": 82,
-          "probabilities": {
-            "but": 0.282,
-            "passe": 0.1967,
-            "point": 0.4232,
-            "tir_cadre_2_plus": 0.6195,
-            "tir_cadre_3_plus": 0.3494
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "4697382",
-          "name": "Alexis Lafreniere",
-          "team": "NYR",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 32,
-          "season_games_previous": 82,
-          "probabilities": {
-            "but": 0.2787,
-            "passe": 0.399,
-            "point": 0.5665,
-            "tir_cadre_2_plus": 0.632,
-            "tir_cadre_3_plus": 0.3627
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "5149204",
-          "name": "Gabe Perreault",
-          "team": "NYR",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 24,
-          "season_games_previous": 49,
-          "probabilities": {
-            "but": 0.2389,
-            "passe": 0.1994,
-            "point": 0.3907,
-            "tir_cadre_2_plus": 0.5209,
-            "tir_cadre_3_plus": 0.2549
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "2590852",
-          "name": "J.T. Miller",
-          "team": "NYR",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 32,
-          "season_games_previous": 68,
-          "probabilities": {
-            "but": 0.2373,
-            "passe": 0.4588,
-            "point": 0.5872,
-            "tir_cadre_2_plus": 0.5989,
-            "tir_cadre_3_plus": 0.3283
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "5136617",
-          "name": "Adam Fantilli",
-          "team": "CBJ",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 30,
-          "season_games_previous": 82,
-          "probabilities": {
-            "but": 0.2573,
-            "passe": 0.2434,
-            "point": 0.4381,
-            "tir_cadre_2_plus": 0.7612,
-            "tir_cadre_3_plus": 0.5199
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "4874919",
-          "name": "Matthew Knies",
-          "team": "CBJ",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 30,
-          "season_games_previous": 79,
-          "probabilities": {
-            "but": 0.2569,
-            "passe": 0.3342,
-            "point": 0.5052,
-            "tir_cadre_2_plus": 0.5598,
-            "tir_cadre_3_plus": 0.2901
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "2555315",
-          "name": "Charlie Coyle",
-          "team": "CBJ",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 30,
-          "season_games_previous": 82,
-          "probabilities": {
-            "but": 0.2446,
-            "passe": 0.3443,
-            "point": 0.5047,
-            "tir_cadre_2_plus": 0.6004,
-            "tir_cadre_3_plus": 0.3298
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "3899972",
-          "name": "Zach Werenski",
-          "team": "CBJ",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 30,
-          "season_games_previous": 75,
-          "probabilities": {
-            "but": 0.2411,
-            "passe": 0.5076,
-            "point": 0.6263,
-            "tir_cadre_2_plus": 0.8378,
-            "tir_cadre_3_plus": 0.6347
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "4781553",
-          "name": "Kent Johnson",
-          "team": "CBJ",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 30,
-          "season_games_previous": 76,
-          "probabilities": {
-            "but": 0.2208,
-            "passe": 0.3548,
-            "point": 0.4972,
-            "tir_cadre_2_plus": 0.5761,
-            "tir_cadre_3_plus": 0.3057
-          },
-          "research_only": true
-        }
-      ],
-      "market_status": "no_verified_quote",
-      "status": "upcoming",
-      "model_status": "prototype_non_calibre",
-      "observed_nhl_goalies": null,
-      "price_comparison": null,
-      "recommendation": null,
-      "ev": null,
-      "qualified_for_real_betting": false
-    },
-    {
       "key": "NBA:401910102",
       "league": "NBA",
       "sport": "Basket",
@@ -308,31 +46,21 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.68564,
-            "away_win": 0.31436
+            "home_win": 0.68135,
+            "away_win": 0.31865
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.7293,
-            "away_win": 0.2707
+            "home_win": 0.7204,
+            "away_win": 0.2796
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
-        },
-        {
-          "id": "revue_nba_espn_previous_standings_prior_v1",
-          "label": "Revue ESPN · NBA · recherche",
-          "probabilities": {
-            "home_win": 0.72185,
-            "away_win": 0.27815
-          },
-          "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -374,12 +102,12 @@
             "home_win": 0.4959,
             "away_win": 0.5041,
             "regulation_draw": 0.1488,
-            "over_4_5": 0.864,
-            "over_5_5": 0.7527,
-            "over_6_5": 0.6145
+            "over_4_5": 0.8641,
+            "over_5_5": 0.7528,
+            "over_6_5": 0.6147
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -560,7 +288,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Sergei Bobrovsky",
           "status": "confirmed"
@@ -629,11 +357,11 @@
             "away_win": 0.4832,
             "regulation_draw": 0.1642,
             "over_4_5": 0.7371,
-            "over_5_5": 0.5812,
-            "over_6_5": 0.421
+            "over_5_5": 0.5813,
+            "over_6_5": 0.4211
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -734,7 +462,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Jordan Binnington",
           "status": "projected"
@@ -767,21 +495,21 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.47697,
-            "away_win": 0.52303
+            "home_win": 0.48302,
+            "away_win": 0.51698
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.5054,
-            "away_win": 0.4946
+            "home_win": 0.5196,
+            "away_win": 0.4804
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -810,31 +538,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.49766,
-            "away_win": 0.50234
+            "home_win": 0.48255,
+            "away_win": 0.51745
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.5721,
-            "away_win": 0.4279
+            "home_win": 0.5605,
+            "away_win": 0.4395
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.47628,
-            "away_win": 0.52372
+            "home_win": 0.45683,
+            "away_win": 0.54317
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -891,7 +619,7 @@
             "over_5_5": 0.3915
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -964,37 +692,37 @@
           "id": "football_espn_advanced_shadow",
           "label": "Football avancé ESPN",
           "probabilities": {
-            "home_win_90": 0.4135,
-            "draw_90": 0.22836,
-            "away_win_90": 0.35814,
-            "over_2_5": 0.70232
+            "home_win_90": 0.42268,
+            "draw_90": 0.23075,
+            "away_win_90": 0.34657,
+            "over_2_5": 0.68912
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:09.663473+00:00"
+          "source_generated_utc": "2026-12-13T23:26:21.724608+00:00"
         },
         {
           "id": "revue_football_espn_shots_log_pool_v1",
           "label": "Revue ESPN · SERIEA · recherche",
           "probabilities": {
-            "home_win_90": 0.406122,
-            "draw_90": 0.224769,
-            "away_win_90": 0.369109,
-            "over_2_5": 0.697766
+            "home_win_90": 0.415182,
+            "draw_90": 0.227213,
+            "away_win_90": 0.357605,
+            "over_2_5": 0.684341
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win_90": 0.397,
-            "draw_90": 0.2203,
-            "away_win_90": 0.3827,
-            "over_2_5": 0.6922
+            "home_win_90": 0.4059,
+            "draw_90": 0.2228,
+            "away_win_90": 0.3713,
+            "over_2_5": 0.6785
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -1036,12 +764,12 @@
             "home_win": 0.6422,
             "away_win": 0.3578,
             "regulation_draw": 0.1576,
-            "over_4_5": 0.7372,
-            "over_5_5": 0.5815,
-            "over_6_5": 0.4212
+            "over_4_5": 0.7373,
+            "over_5_5": 0.5816,
+            "over_6_5": 0.4213
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -1222,7 +950,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Linus Ullmark",
           "status": "projected"
@@ -1255,37 +983,37 @@
           "id": "football_espn_advanced_shadow",
           "label": "Football avancé ESPN",
           "probabilities": {
-            "home_win_90": 0.51655,
-            "draw_90": 0.22883,
-            "away_win_90": 0.25462,
-            "over_2_5": 0.63868
+            "home_win_90": 0.5604,
+            "draw_90": 0.21797,
+            "away_win_90": 0.22162,
+            "over_2_5": 0.6429
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:09.663473+00:00"
+          "source_generated_utc": "2026-12-13T23:26:21.724608+00:00"
         },
         {
           "id": "revue_football_espn_shots_log_pool_v1",
           "label": "Revue ESPN · SERIEA · recherche",
           "probabilities": {
-            "home_win_90": 0.502593,
-            "draw_90": 0.227685,
-            "away_win_90": 0.269722,
-            "over_2_5": 0.631309
+            "home_win_90": 0.545727,
+            "draw_90": 0.217631,
+            "away_win_90": 0.236642,
+            "over_2_5": 0.63552
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win_90": 0.4852,
-            "draw_90": 0.2259,
-            "away_win_90": 0.2889,
-            "over_2_5": 0.6223
+            "home_win_90": 0.5273,
+            "draw_90": 0.2168,
+            "away_win_90": 0.2559,
+            "over_2_5": 0.6265
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -1314,37 +1042,37 @@
           "id": "football_espn_advanced_shadow",
           "label": "Football avancé ESPN",
           "probabilities": {
-            "home_win_90": 0.48101,
-            "draw_90": 0.299,
-            "away_win_90": 0.21999,
-            "over_2_5": 0.35102
+            "home_win_90": 0.50055,
+            "draw_90": 0.29502,
+            "away_win_90": 0.20443,
+            "over_2_5": 0.34797
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:09.663473+00:00"
+          "source_generated_utc": "2026-12-13T23:26:21.724608+00:00"
         },
         {
           "id": "revue_football_espn_shots_log_pool_v1",
           "label": "Revue ESPN · LALIGA · recherche",
           "probabilities": {
-            "home_win_90": 0.48291,
-            "draw_90": 0.289292,
-            "away_win_90": 0.227798,
-            "over_2_5": 0.360686
+            "home_win_90": 0.502334,
+            "draw_90": 0.285429,
+            "away_win_90": 0.212237,
+            "over_2_5": 0.357523
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win_90": 0.4848,
-            "draw_90": 0.2776,
-            "away_win_90": 0.2375,
-            "over_2_5": 0.3725
+            "home_win_90": 0.5041,
+            "draw_90": 0.2739,
+            "away_win_90": 0.222,
+            "over_2_5": 0.3692
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -1373,37 +1101,37 @@
           "id": "football_espn_advanced_shadow",
           "label": "Football avancé ESPN",
           "probabilities": {
-            "home_win_90": 0.31591,
-            "draw_90": 0.29977,
-            "away_win_90": 0.38432,
-            "over_2_5": 0.39791
+            "home_win_90": 0.31628,
+            "draw_90": 0.2996,
+            "away_win_90": 0.38412,
+            "over_2_5": 0.39859
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:09.663473+00:00"
+          "source_generated_utc": "2026-12-13T23:26:21.724608+00:00"
         },
         {
           "id": "revue_football_espn_shots_log_pool_v1",
           "label": "Revue ESPN · PL · recherche",
           "probabilities": {
-            "home_win_90": 0.323124,
-            "draw_90": 0.291984,
-            "away_win_90": 0.384892,
-            "over_2_5": 0.400336
+            "home_win_90": 0.323331,
+            "draw_90": 0.291845,
+            "away_win_90": 0.384824,
+            "over_2_5": 0.4008
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
             "home_win_90": 0.332,
-            "draw_90": 0.2826,
-            "away_win_90": 0.3854,
-            "over_2_5": 0.4033
+            "draw_90": 0.2825,
+            "away_win_90": 0.3855,
+            "over_2_5": 0.4035
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -1432,31 +1160,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.50524,
-            "away_win": 0.49476
+            "home_win": 0.49778,
+            "away_win": 0.50222
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.5044,
-            "away_win": 0.4956
+            "home_win": 0.5085,
+            "away_win": 0.4915
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.52593,
-            "away_win": 0.47407
+            "home_win": 0.52165,
+            "away_win": 0.47835
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -1485,31 +1213,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.58598,
-            "away_win": 0.41402
+            "home_win": 0.6039,
+            "away_win": 0.3961
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.6234,
-            "away_win": 0.3766
+            "home_win": 0.6463,
+            "away_win": 0.3537
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.74467,
-            "away_win": 0.25533
+            "home_win": 0.76322,
+            "away_win": 0.23678
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -1538,31 +1266,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.56108,
-            "away_win": 0.43892
+            "home_win": 0.55493,
+            "away_win": 0.44507
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.6015,
-            "away_win": 0.3985
+            "home_win": 0.592,
+            "away_win": 0.408
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.59353,
-            "away_win": 0.40647
+            "home_win": 0.58495,
+            "away_win": 0.41505
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -1670,12 +1398,12 @@
             "home_win": 0.414,
             "away_win": 0.586,
             "regulation_draw": 0.1674,
-            "over_4_5": 0.6841,
-            "over_5_5": 0.518,
-            "over_6_5": 0.3581
+            "over_4_5": 0.6842,
+            "over_5_5": 0.5181,
+            "over_6_5": 0.3582
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -1856,7 +1584,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Joseph Woll",
           "status": "projected"
@@ -1889,31 +1617,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.63119,
-            "away_win": 0.36881
+            "home_win": 0.6149,
+            "away_win": 0.3851
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.6631,
-            "away_win": 0.3369
+            "home_win": 0.6578,
+            "away_win": 0.3422
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.7872,
-            "away_win": 0.2128
+            "home_win": 0.78512,
+            "away_win": 0.21488
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -1999,12 +1727,12 @@
             "home_win": 0.4215,
             "away_win": 0.5785,
             "regulation_draw": 0.1608,
-            "over_4_5": 0.7337,
-            "over_5_5": 0.5771,
-            "over_6_5": 0.4168
+            "over_4_5": 0.7338,
+            "over_5_5": 0.5772,
+            "over_6_5": 0.4169
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -2053,6 +1781,22 @@
           "research_only": true
         },
         {
+          "player_id": "3114755",
+          "name": "Dylan Larkin",
+          "team": "MTL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 20,
+          "season_games_previous": 74,
+          "probabilities": {
+            "but": 0.2904,
+            "passe": 0.3057,
+            "point": 0.5074,
+            "tir_cadre_2_plus": 0.8226,
+            "tir_cadre_3_plus": 0.6102
+          },
+          "research_only": true
+        },
+        {
           "player_id": "3069687",
           "name": "Josh Anderson",
           "team": "MTL",
@@ -2081,22 +1825,6 @@
             "point": 0.329,
             "tir_cadre_2_plus": 0.4361,
             "tir_cadre_3_plus": 0.1866
-          },
-          "research_only": true
-        },
-        {
-          "player_id": "4565237",
-          "name": "Alex Newhook",
-          "team": "MTL",
-          "lineup_status": "not_confirmed",
-          "season_games_current": 34,
-          "season_games_previous": 42,
-          "probabilities": {
-            "but": 0.2126,
-            "passe": 0.2066,
-            "point": 0.3753,
-            "tir_cadre_2_plus": 0.3819,
-            "tir_cadre_3_plus": 0.1486
           },
           "research_only": true
         },
@@ -2185,7 +1913,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Jacob Fowler",
           "status": "projected"
@@ -2218,31 +1946,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.47761,
-            "away_win": 0.52239
+            "home_win": 0.48352,
+            "away_win": 0.51648
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.4806,
-            "away_win": 0.5194
+            "home_win": 0.4899,
+            "away_win": 0.5101
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.41677,
-            "away_win": 0.58323
+            "home_win": 0.419,
+            "away_win": 0.581
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2271,31 +1999,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.59572,
-            "away_win": 0.40428
+            "home_win": 0.58917,
+            "away_win": 0.41083
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.6582,
-            "away_win": 0.3418
+            "home_win": 0.6458,
+            "away_win": 0.3542
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.58489,
-            "away_win": 0.41511
+            "home_win": 0.58143,
+            "away_win": 0.41857
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2324,31 +2052,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.62861,
-            "away_win": 0.37139
+            "home_win": 0.62855,
+            "away_win": 0.37145
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.6236,
-            "away_win": 0.3764
+            "home_win": 0.6244,
+            "away_win": 0.3756
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.62291,
-            "away_win": 0.37709
+            "home_win": 0.62401,
+            "away_win": 0.37599
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2425,17 +2153,17 @@
             "away_win": 0.44678
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.5387,
-            "away_win": 0.4613
+            "home_win": 0.5386,
+            "away_win": 0.4614
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -2464,31 +2192,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.65342,
-            "away_win": 0.34658
+            "home_win": 0.64318,
+            "away_win": 0.35682
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.7006,
-            "away_win": 0.2994
+            "home_win": 0.6822,
+            "away_win": 0.3178
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.62526,
-            "away_win": 0.37474
+            "home_win": 0.61873,
+            "away_win": 0.38127
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2539,21 +2267,21 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.47943,
-            "away_win": 0.52057
+            "home_win": 0.47939,
+            "away_win": 0.52061
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.4719,
-            "away_win": 0.5281
+            "home_win": 0.4718,
+            "away_win": 0.5282
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
@@ -2563,7 +2291,7 @@
             "away_win": 0.50456
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2592,31 +2320,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.44375,
-            "away_win": 0.55625
+            "home_win": 0.45299,
+            "away_win": 0.54701
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.4637,
-            "away_win": 0.5363
+            "home_win": 0.4722,
+            "away_win": 0.5278
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.36388,
-            "away_win": 0.63612
+            "home_win": 0.3706,
+            "away_win": 0.6294
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2724,12 +2452,12 @@
             "home_win": 0.6835,
             "away_win": 0.3165,
             "regulation_draw": 0.1347,
-            "over_4_5": 0.8106,
-            "over_5_5": 0.6767,
-            "over_6_5": 0.5242
+            "over_4_5": 0.8107,
+            "over_5_5": 0.6768,
+            "over_6_5": 0.5243
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -2830,7 +2558,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Scott Wedgewood",
           "status": "projected"
@@ -2863,31 +2591,31 @@
           "id": "revue_ensemble_mc_bayes_elo",
           "label": "Revue Monte-Carlo / Bayes / Elo",
           "probabilities": {
-            "home_win": 0.66545,
-            "away_win": 0.33455
+            "home_win": 0.64148,
+            "away_win": 0.35852
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:10.655523+00:00"
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
         },
         {
           "id": "revue_multisports_score_model",
           "label": "Revue multisports",
           "probabilities": {
-            "home_win": 0.7127,
-            "away_win": 0.2873
+            "home_win": 0.6944,
+            "away_win": 0.3056
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nba_espn_previous_standings_prior_v1",
           "label": "Revue ESPN · NBA · recherche",
           "probabilities": {
-            "home_win": 0.69257,
-            "away_win": 0.30743
+            "home_win": 0.6707,
+            "away_win": 0.3293
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T22:53:49.887767+00:00"
+          "source_generated_utc": "2026-12-13T23:51:47.855959+00:00"
         }
       ],
       "quotes": [],
@@ -2973,12 +2701,12 @@
             "home_win": 0.6977,
             "away_win": 0.3023,
             "regulation_draw": 0.1439,
-            "over_4_5": 0.8269,
-            "over_5_5": 0.6991,
-            "over_6_5": 0.5501
+            "over_4_5": 0.827,
+            "over_5_5": 0.6992,
+            "over_6_5": 0.5502
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         },
         {
           "id": "revue_nhl_low_sample_shrink_v1",
@@ -3079,7 +2807,7 @@
       "status": "upcoming",
       "model_status": "prototype_non_calibre",
       "observed_nhl_goalies": {
-        "observed_at_utc": "2026-12-13T22:47:43.150153+00:00",
+        "observed_at_utc": "2026-12-13T22:53:54.332101+00:00",
         "home": {
           "name": "Yaroslav Askarov",
           "status": "projected"
@@ -3118,7 +2846,7 @@
             "over_5_5": 0.3365
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -3153,7 +2881,2199 @@
             "over_5_5": 0.5236
           },
           "calibrated": false,
-          "source_generated_utc": "2026-12-13T20:26:03.897919+00:00"
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NCAAB:401909570",
+      "league": "NCAAB",
+      "sport": "Basket",
+      "event_id": "401909570",
+      "home": "Duke",
+      "away": "Campbell",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "historique_insuffisant",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NCAAB:401909713",
+      "league": "NCAAB",
+      "sport": "Basket",
+      "event_id": "401909713",
+      "home": "Pitt",
+      "away": "Drexel",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "historique_insuffisant",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NCAAB:401920689",
+      "league": "NCAAB",
+      "sport": "Basket",
+      "event_id": "401920689",
+      "home": "UConn",
+      "away": "Delaware St",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "historique_insuffisant",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NCAAB:401920754",
+      "league": "NCAAB",
+      "sport": "Basket",
+      "event_id": "401920754",
+      "home": "Ole Miss",
+      "away": "Youngstown St",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "historique_insuffisant",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020536",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020536",
+      "home": "BOS",
+      "away": "FLA",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.536,
+            "away_win": 0.464,
+            "regulation_draw": 0.1597,
+            "over_4_5": 0.7611,
+            "over_5_5": 0.6114,
+            "over_6_5": 0.4525
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "4268466",
+          "name": "Morgan Geekie",
+          "team": "BOS",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.3283,
+            "passe": 0.4216,
+            "point": 0.6115,
+            "tir_cadre_2_plus": 0.5926,
+            "tir_cadre_3_plus": 0.3219
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114778",
+          "name": "David Pastrnak",
+          "team": "BOS",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 27,
+          "season_games_previous": 77,
+          "probabilities": {
+            "but": 0.327,
+            "passe": 0.5746,
+            "point": 0.7137,
+            "tir_cadre_2_plus": 0.8451,
+            "tir_cadre_3_plus": 0.6468
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3041994",
+          "name": "Elias Lindholm",
+          "team": "BOS",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 26,
+          "season_games_previous": 69,
+          "probabilities": {
+            "but": 0.2994,
+            "passe": 0.3515,
+            "point": 0.5456,
+            "tir_cadre_2_plus": 0.5569,
+            "tir_cadre_3_plus": 0.2875
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4233575",
+          "name": "Casey Mittelstadt",
+          "team": "BOS",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 71,
+          "probabilities": {
+            "but": 0.2791,
+            "passe": 0.2267,
+            "point": 0.4425,
+            "tir_cadre_2_plus": 0.3575,
+            "tir_cadre_3_plus": 0.1329
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5080207",
+          "name": "Fraser Minten",
+          "team": "BOS",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2626,
+            "passe": 0.2337,
+            "point": 0.4349,
+            "tir_cadre_2_plus": 0.5181,
+            "tir_cadre_3_plus": 0.2525
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4319858",
+          "name": "Brady Tkachuk",
+          "team": "FLA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 60,
+          "probabilities": {
+            "but": 0.36,
+            "passe": 0.398,
+            "point": 0.6147,
+            "tir_cadre_2_plus": 0.8539,
+            "tir_cadre_3_plus": 0.6616
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114722",
+          "name": "Sam Reinhart",
+          "team": "FLA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 64,
+          "probabilities": {
+            "but": 0.3519,
+            "passe": 0.3996,
+            "point": 0.6109,
+            "tir_cadre_2_plus": 0.7665,
+            "tir_cadre_3_plus": 0.5271
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3852",
+          "name": "Brad Marchand",
+          "team": "FLA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 11,
+          "season_games_previous": 52,
+          "probabilities": {
+            "but": 0.3173,
+            "passe": 0.4327,
+            "point": 0.6128,
+            "tir_cadre_2_plus": 0.7124,
+            "tir_cadre_3_plus": 0.4558
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114732",
+          "name": "Sam Bennett",
+          "team": "FLA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 76,
+          "probabilities": {
+            "but": 0.3141,
+            "passe": 0.2747,
+            "point": 0.5025,
+            "tir_cadre_2_plus": 0.7034,
+            "tir_cadre_3_plus": 0.4447
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3042088",
+          "name": "Carter Verhaeghe",
+          "team": "FLA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 77,
+          "probabilities": {
+            "but": 0.3102,
+            "passe": 0.3383,
+            "point": 0.5435,
+            "tir_cadre_2_plus": 0.6652,
+            "tir_cadre_3_plus": 0.3994
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020537",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020537",
+      "home": "BUF",
+      "away": "CGY",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.6706,
+            "away_win": 0.3294,
+            "regulation_draw": 0.1453,
+            "over_4_5": 0.7405,
+            "over_5_5": 0.5855,
+            "over_6_5": 0.4254
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "4024988",
+          "name": "Tage Thompson",
+          "team": "BUF",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.429,
+            "passe": 0.3947,
+            "point": 0.6544,
+            "tir_cadre_2_plus": 0.8567,
+            "tir_cadre_3_plus": 0.6664
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4697389",
+          "name": "Jack Quinn",
+          "team": "BUF",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.3394,
+            "passe": 0.3414,
+            "point": 0.565,
+            "tir_cadre_2_plus": 0.7755,
+            "tir_cadre_3_plus": 0.5398
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4233627",
+          "name": "Josh Norris",
+          "team": "BUF",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 44,
+          "probabilities": {
+            "but": 0.2372,
+            "passe": 0.2193,
+            "point": 0.4045,
+            "tir_cadre_2_plus": 0.335,
+            "tir_cadre_3_plus": 0.1191
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4294163",
+          "name": "Rasmus Dahlin",
+          "team": "BUF",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 29,
+          "season_games_previous": 77,
+          "probabilities": {
+            "but": 0.216,
+            "passe": 0.4564,
+            "point": 0.5738,
+            "tir_cadre_2_plus": 0.7164,
+            "tir_cadre_3_plus": 0.4608
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5149186",
+          "name": "Zach Benson",
+          "team": "BUF",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 65,
+          "probabilities": {
+            "but": 0.2161,
+            "passe": 0.4721,
+            "point": 0.5862,
+            "tir_cadre_2_plus": 0.6629,
+            "tir_cadre_3_plus": 0.3968
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4352750",
+          "name": "Joel Farabee",
+          "team": "CGY",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 34,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2577,
+            "passe": 0.3231,
+            "point": 0.4976,
+            "tir_cadre_2_plus": 0.6903,
+            "tir_cadre_3_plus": 0.4288
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4874730",
+          "name": "Matt Coronato",
+          "team": "CGY",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 34,
+          "season_games_previous": 80,
+          "probabilities": {
+            "but": 0.2071,
+            "passe": 0.3079,
+            "point": 0.4512,
+            "tir_cadre_2_plus": 0.6976,
+            "tir_cadre_3_plus": 0.4376
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4233685",
+          "name": "Morgan Frost",
+          "team": "CGY",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.1895,
+            "passe": 0.25,
+            "point": 0.3921,
+            "tir_cadre_2_plus": 0.4811,
+            "tir_cadre_3_plus": 0.2215
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4587843",
+          "name": "Yegor Sharangovich",
+          "team": "CGY",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 34,
+          "season_games_previous": 78,
+          "probabilities": {
+            "but": 0.1825,
+            "passe": 0.1954,
+            "point": 0.3423,
+            "tir_cadre_2_plus": 0.4887,
+            "tir_cadre_3_plus": 0.2277
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5216897",
+          "name": "Matvei Gridin",
+          "team": "CGY",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 34,
+          "season_games_previous": 37,
+          "probabilities": {
+            "but": 0.1579,
+            "passe": 0.289,
+            "point": 0.4013,
+            "tir_cadre_2_plus": 0.579,
+            "tir_cadre_3_plus": 0.3086
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020539",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020539",
+      "home": "NJD",
+      "away": "NYR",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.7345,
+            "away_win": 0.2655,
+            "regulation_draw": 0.1383,
+            "over_4_5": 0.7829,
+            "over_5_5": 0.6395,
+            "over_6_5": 0.4828
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "2562637",
+          "name": "Mika Zibanejad",
+          "team": "NYR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.2993,
+            "passe": 0.4211,
+            "point": 0.5944,
+            "tir_cadre_2_plus": 0.6246,
+            "tir_cadre_3_plus": 0.3548
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4697468",
+          "name": "Will Cuylle",
+          "team": "NYR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.282,
+            "passe": 0.1967,
+            "point": 0.4232,
+            "tir_cadre_2_plus": 0.6195,
+            "tir_cadre_3_plus": 0.3494
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4697382",
+          "name": "Alexis Lafreniere",
+          "team": "NYR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2787,
+            "passe": 0.399,
+            "point": 0.5665,
+            "tir_cadre_2_plus": 0.632,
+            "tir_cadre_3_plus": 0.3627
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5149204",
+          "name": "Gabe Perreault",
+          "team": "NYR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 24,
+          "season_games_previous": 49,
+          "probabilities": {
+            "but": 0.2389,
+            "passe": 0.1994,
+            "point": 0.3907,
+            "tir_cadre_2_plus": 0.5209,
+            "tir_cadre_3_plus": 0.2549
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2590852",
+          "name": "J.T. Miller",
+          "team": "NYR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 68,
+          "probabilities": {
+            "but": 0.2373,
+            "passe": 0.4588,
+            "point": 0.5872,
+            "tir_cadre_2_plus": 0.5989,
+            "tir_cadre_3_plus": 0.3283
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020540",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020540",
+      "home": "PIT",
+      "away": "TBL",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.4579,
+            "away_win": 0.5421,
+            "regulation_draw": 0.1618,
+            "over_4_5": 0.7491,
+            "over_5_5": 0.5961,
+            "over_6_5": 0.4364
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "3124",
+          "name": "Evgeni Malkin",
+          "team": "PIT",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 29,
+          "season_games_previous": 56,
+          "probabilities": {
+            "but": 0.3059,
+            "passe": 0.4866,
+            "point": 0.6436,
+            "tir_cadre_2_plus": 0.6832,
+            "tir_cadre_3_plus": 0.4203
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114",
+          "name": "Sidney Crosby",
+          "team": "PIT",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 68,
+          "probabilities": {
+            "but": 0.2906,
+            "passe": 0.3693,
+            "point": 0.5526,
+            "tir_cadre_2_plus": 0.6346,
+            "tir_cadre_3_plus": 0.3655
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2562629",
+          "name": "Rickard Rakell",
+          "team": "PIT",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 60,
+          "probabilities": {
+            "but": 0.2894,
+            "passe": 0.2436,
+            "point": 0.4625,
+            "tir_cadre_2_plus": 0.7223,
+            "tir_cadre_3_plus": 0.4682
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2591155",
+          "name": "Bryan Rust",
+          "team": "PIT",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 14,
+          "season_games_previous": 72,
+          "probabilities": {
+            "but": 0.2701,
+            "passe": 0.3297,
+            "point": 0.5107,
+            "tir_cadre_2_plus": 0.6175,
+            "tir_cadre_3_plus": 0.3474
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3942061",
+          "name": "Tommy Novak",
+          "team": "PIT",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2504,
+            "passe": 0.2648,
+            "point": 0.4489,
+            "tir_cadre_2_plus": 0.5072,
+            "tir_cadre_3_plus": 0.2431
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020541",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020541",
+      "home": "CBJ",
+      "away": "CAR",
+      "start_utc": "2026-12-16T00:00:00+00:00",
+      "start_paris": "2026-12-16T01:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.2854,
+            "away_win": 0.7146,
+            "regulation_draw": 0.1373,
+            "over_4_5": 0.6843,
+            "over_5_5": 0.5182,
+            "over_6_5": 0.3582
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "5136617",
+          "name": "Adam Fantilli",
+          "team": "CBJ",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2573,
+            "passe": 0.2434,
+            "point": 0.4381,
+            "tir_cadre_2_plus": 0.7612,
+            "tir_cadre_3_plus": 0.5199
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4874919",
+          "name": "Matthew Knies",
+          "team": "CBJ",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 79,
+          "probabilities": {
+            "but": 0.2569,
+            "passe": 0.3342,
+            "point": 0.5052,
+            "tir_cadre_2_plus": 0.5598,
+            "tir_cadre_3_plus": 0.2901
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2555315",
+          "name": "Charlie Coyle",
+          "team": "CBJ",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2446,
+            "passe": 0.3443,
+            "point": 0.5047,
+            "tir_cadre_2_plus": 0.6004,
+            "tir_cadre_3_plus": 0.3298
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3899972",
+          "name": "Zach Werenski",
+          "team": "CBJ",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 75,
+          "probabilities": {
+            "but": 0.2411,
+            "passe": 0.5076,
+            "point": 0.6263,
+            "tir_cadre_2_plus": 0.8378,
+            "tir_cadre_3_plus": 0.6347
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4781553",
+          "name": "Kent Johnson",
+          "team": "CBJ",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 76,
+          "probabilities": {
+            "but": 0.2208,
+            "passe": 0.3548,
+            "point": 0.4972,
+            "tir_cadre_2_plus": 0.5761,
+            "tir_cadre_3_plus": 0.3057
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3904173",
+          "name": "Sebastian Aho",
+          "team": "CAR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 79,
+          "probabilities": {
+            "but": 0.38,
+            "passe": 0.5423,
+            "point": 0.7162,
+            "tir_cadre_2_plus": 0.7379,
+            "tir_cadre_3_plus": 0.4885
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4352683",
+          "name": "Andrei Svechnikov",
+          "team": "CAR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 29,
+          "season_games_previous": 79,
+          "probabilities": {
+            "but": 0.3768,
+            "passe": 0.3429,
+            "point": 0.5905,
+            "tir_cadre_2_plus": 0.7655,
+            "tir_cadre_3_plus": 0.5258
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4874899",
+          "name": "Logan Stankoven",
+          "team": "CAR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.2806,
+            "passe": 0.3171,
+            "point": 0.5087,
+            "tir_cadre_2_plus": 0.7537,
+            "tir_cadre_3_plus": 0.5095
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5103645",
+          "name": "Jackson Blake",
+          "team": "CAR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.2786,
+            "passe": 0.4264,
+            "point": 0.5862,
+            "tir_cadre_2_plus": 0.6988,
+            "tir_cadre_3_plus": 0.439
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2976849",
+          "name": "Mark Jankowski",
+          "team": "CAR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 27,
+          "season_games_previous": 68,
+          "probabilities": {
+            "but": 0.2709,
+            "passe": 0.1171,
+            "point": 0.3563,
+            "tir_cadre_2_plus": 0.429,
+            "tir_cadre_3_plus": 0.1814
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NCAAB:401921137",
+      "league": "NCAAB",
+      "sport": "Basket",
+      "event_id": "401921137",
+      "home": "Texas Tech",
+      "away": "Incarnate Word",
+      "start_utc": "2026-12-16T00:30:00+00:00",
+      "start_paris": "2026-12-16T01:30:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "historique_insuffisant",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020538",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020538",
+      "home": "DET",
+      "away": "LAK",
+      "start_utc": "2026-12-16T00:30:00+00:00",
+      "start_paris": "2026-12-16T01:30:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.4765,
+            "away_win": 0.5235,
+            "regulation_draw": 0.1728,
+            "over_4_5": 0.6579,
+            "over_5_5": 0.4882,
+            "over_6_5": 0.3298
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "4063433",
+          "name": "Alex DeBrincat",
+          "team": "DET",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.3269,
+            "passe": 0.335,
+            "point": 0.5524,
+            "tir_cadre_2_plus": 0.8727,
+            "tir_cadre_3_plus": 0.6943
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4697385",
+          "name": "Lucas Raymond",
+          "team": "DET",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 80,
+          "probabilities": {
+            "but": 0.2982,
+            "passe": 0.4443,
+            "point": 0.61,
+            "tir_cadre_2_plus": 0.7023,
+            "tir_cadre_3_plus": 0.4433
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3120307",
+          "name": "Viktor Arvidsson",
+          "team": "DET",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 69,
+          "probabilities": {
+            "but": 0.2653,
+            "passe": 0.337,
+            "point": 0.5129,
+            "tir_cadre_2_plus": 0.7357,
+            "tir_cadre_3_plus": 0.4856
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5188599",
+          "name": "Emmitt Finnie",
+          "team": "DET",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2457,
+            "passe": 0.1934,
+            "point": 0.3916,
+            "tir_cadre_2_plus": 0.531,
+            "tir_cadre_3_plus": 0.2639
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3041995",
+          "name": "J.T. Compher",
+          "team": "DET",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 25,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.1802,
+            "passe": 0.1836,
+            "point": 0.3307,
+            "tir_cadre_2_plus": 0.3666,
+            "tir_cadre_3_plus": 0.1386
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NBA:401910115",
+      "league": "NBA",
+      "sport": "Basket",
+      "event_id": "401910115",
+      "home": "Cavaliers",
+      "away": "Spurs",
+      "start_utc": "2026-12-16T01:00:00+00:00",
+      "start_paris": "2026-12-16T02:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_ensemble_mc_bayes_elo",
+          "label": "Revue Monte-Carlo / Bayes / Elo",
+          "probabilities": {
+            "home_win": 0.41284,
+            "away_win": 0.58716
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
+        },
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.4319,
+            "away_win": 0.5681
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020542",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020542",
+      "home": "STL",
+      "away": "WPG",
+      "start_utc": "2026-12-16T01:00:00+00:00",
+      "start_paris": "2026-12-16T02:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.5946,
+            "away_win": 0.4054,
+            "regulation_draw": 0.1605,
+            "over_4_5": 0.7539,
+            "over_5_5": 0.6022,
+            "over_6_5": 0.4428
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "5080171",
+          "name": "Jimmy Snuggerud",
+          "team": "STL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 70,
+          "probabilities": {
+            "but": 0.4039,
+            "passe": 0.3068,
+            "point": 0.5868,
+            "tir_cadre_2_plus": 0.6782,
+            "tir_cadre_3_plus": 0.4145
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4697397",
+          "name": "Dylan Holloway",
+          "team": "STL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 59,
+          "probabilities": {
+            "but": 0.2781,
+            "passe": 0.36,
+            "point": 0.5379,
+            "tir_cadre_2_plus": 0.7103,
+            "tir_cadre_3_plus": 0.4532
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4874718",
+          "name": "Mason McTavish",
+          "team": "STL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 75,
+          "probabilities": {
+            "but": 0.2428,
+            "passe": 0.2191,
+            "point": 0.4087,
+            "tir_cadre_2_plus": 0.632,
+            "tir_cadre_3_plus": 0.3627
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4233637",
+          "name": "Robert Thomas",
+          "team": "STL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 64,
+          "probabilities": {
+            "but": 0.2252,
+            "passe": 0.5539,
+            "point": 0.6544,
+            "tir_cadre_2_plus": 0.4103,
+            "tir_cadre_3_plus": 0.168
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3042081",
+          "name": "Pavel Buchnevich",
+          "team": "STL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 29,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.216,
+            "passe": 0.2919,
+            "point": 0.4448,
+            "tir_cadre_2_plus": 0.4536,
+            "tir_cadre_3_plus": 0.1998
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3899952",
+          "name": "Kyle Connor",
+          "team": "WPG",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.4724,
+            "passe": 0.4375,
+            "point": 0.7032,
+            "tir_cadre_2_plus": 0.8954,
+            "tir_cadre_3_plus": 0.7363
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2562632",
+          "name": "Mark Scheifele",
+          "team": "WPG",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.3247,
+            "passe": 0.5531,
+            "point": 0.6982,
+            "tir_cadre_2_plus": 0.6306,
+            "tir_cadre_3_plus": 0.3612
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4697392",
+          "name": "Cole Perfetti",
+          "team": "WPG",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 68,
+          "probabilities": {
+            "but": 0.2374,
+            "passe": 0.3337,
+            "point": 0.4919,
+            "tir_cadre_2_plus": 0.6723,
+            "tir_cadre_3_plus": 0.4076
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4233583",
+          "name": "Gabriel Vilardi",
+          "team": "WPG",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2228,
+            "passe": 0.3948,
+            "point": 0.5296,
+            "tir_cadre_2_plus": 0.5571,
+            "tir_cadre_3_plus": 0.2877
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4316970",
+          "name": "Morgan Barron",
+          "team": "WPG",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 65,
+          "probabilities": {
+            "but": 0.2051,
+            "passe": 0.1933,
+            "point": 0.3588,
+            "tir_cadre_2_plus": 0.4895,
+            "tir_cadre_3_plus": 0.2283
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020543",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020543",
+      "home": "NSH",
+      "away": "SEA",
+      "start_utc": "2026-12-16T01:00:00+00:00",
+      "start_paris": "2026-12-16T02:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.6534,
+            "away_win": 0.3466,
+            "regulation_draw": 0.151,
+            "over_4_5": 0.7718,
+            "over_5_5": 0.6251,
+            "over_6_5": 0.4672
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "5037",
+          "name": "Steven Stamkos",
+          "team": "NSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.4141,
+            "passe": 0.3957,
+            "point": 0.646,
+            "tir_cadre_2_plus": 0.6986,
+            "tir_cadre_3_plus": 0.4388
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2968772",
+          "name": "Filip Forsberg",
+          "team": "NSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.3325,
+            "passe": 0.4777,
+            "point": 0.6514,
+            "tir_cadre_2_plus": 0.7785,
+            "tir_cadre_3_plus": 0.5441
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5208",
+          "name": "Ryan O'Reilly",
+          "team": "NSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.2777,
+            "passe": 0.4761,
+            "point": 0.6216,
+            "tir_cadre_2_plus": 0.5324,
+            "tir_cadre_3_plus": 0.2651
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2967072",
+          "name": "Jonathan Marchessault",
+          "team": "NSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 26,
+          "season_games_previous": 62,
+          "probabilities": {
+            "but": 0.2503,
+            "passe": 0.191,
+            "point": 0.3935,
+            "tir_cadre_2_plus": 0.6825,
+            "tir_cadre_3_plus": 0.4195
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5436",
+          "name": "Roman Josi",
+          "team": "NSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 68,
+          "probabilities": {
+            "but": 0.202,
+            "passe": 0.5289,
+            "point": 0.6241,
+            "tir_cadre_2_plus": 0.7668,
+            "tir_cadre_3_plus": 0.5276
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114777",
+          "name": "Jared McCann",
+          "team": "SEA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 11,
+          "season_games_previous": 52,
+          "probabilities": {
+            "but": 0.2875,
+            "passe": 0.3384,
+            "point": 0.5286,
+            "tir_cadre_2_plus": 0.6851,
+            "tir_cadre_3_plus": 0.4225
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5032",
+          "name": "Jordan Eberle",
+          "team": "SEA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 80,
+          "probabilities": {
+            "but": 0.2763,
+            "passe": 0.3005,
+            "point": 0.4938,
+            "tir_cadre_2_plus": 0.58,
+            "tir_cadre_3_plus": 0.3095
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4781552",
+          "name": "Matty Beniers",
+          "team": "SEA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2401,
+            "passe": 0.3013,
+            "point": 0.4691,
+            "tir_cadre_2_plus": 0.5526,
+            "tir_cadre_3_plus": 0.2835
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5216877",
+          "name": "Berkly Catton",
+          "team": "SEA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 24,
+          "season_games_previous": 66,
+          "probabilities": {
+            "but": 0.2153,
+            "passe": 0.2851,
+            "point": 0.439,
+            "tir_cadre_2_plus": 0.3724,
+            "tir_cadre_3_plus": 0.1424
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3115032",
+          "name": "Brandon Montour",
+          "team": "SEA",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 64,
+          "probabilities": {
+            "but": 0.2084,
+            "passe": 0.3835,
+            "point": 0.512,
+            "tir_cadre_2_plus": 0.6363,
+            "tir_cadre_3_plus": 0.3674
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020544",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020544",
+      "home": "MIN",
+      "away": "TOR",
+      "start_utc": "2026-12-16T01:00:00+00:00",
+      "start_paris": "2026-12-16T02:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.7481,
+            "away_win": 0.2519,
+            "regulation_draw": 0.1373,
+            "over_4_5": 0.755,
+            "over_5_5": 0.6037,
+            "over_6_5": 0.4444
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "3942335",
+          "name": "Kirill Kaprizov",
+          "team": "MIN",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 34,
+          "season_games_previous": 78,
+          "probabilities": {
+            "but": 0.4537,
+            "passe": 0.5509,
+            "point": 0.7547,
+            "tir_cadre_2_plus": 0.786,
+            "tir_cadre_3_plus": 0.5549
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4565233",
+          "name": "Matt Boldy",
+          "team": "MIN",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 76,
+          "probabilities": {
+            "but": 0.3856,
+            "passe": 0.456,
+            "point": 0.6658,
+            "tir_cadre_2_plus": 0.8661,
+            "tir_cadre_3_plus": 0.6827
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2563026",
+          "name": "Blake Coleman",
+          "team": "MIN",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 69,
+          "probabilities": {
+            "but": 0.2924,
+            "passe": 0.2322,
+            "point": 0.4567,
+            "tir_cadre_2_plus": 0.6483,
+            "tir_cadre_3_plus": 0.3805
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3904091",
+          "name": "Joel Eriksson Ek",
+          "team": "MIN",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 35,
+          "season_games_previous": 70,
+          "probabilities": {
+            "but": 0.2883,
+            "passe": 0.3792,
+            "point": 0.5582,
+            "tir_cadre_2_plus": 0.8048,
+            "tir_cadre_3_plus": 0.5827
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5302535",
+          "name": "Maxim Shabanov",
+          "team": "MIN",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 34,
+          "season_games_previous": 44,
+          "probabilities": {
+            "but": 0.2415,
+            "passe": 0.2091,
+            "point": 0.4001,
+            "tir_cadre_2_plus": 0.4244,
+            "tir_cadre_3_plus": 0.178
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4024123",
+          "name": "Auston Matthews",
+          "team": "TOR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 60,
+          "probabilities": {
+            "but": 0.3643,
+            "passe": 0.4459,
+            "point": 0.6478,
+            "tir_cadre_2_plus": 0.8459,
+            "tir_cadre_3_plus": 0.648
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114736",
+          "name": "William Nylander",
+          "team": "TOR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 33,
+          "season_games_previous": 65,
+          "probabilities": {
+            "but": 0.3267,
+            "passe": 0.4125,
+            "point": 0.6044,
+            "tir_cadre_2_plus": 0.6862,
+            "tir_cadre_3_plus": 0.4239
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3904098",
+          "name": "Jack Roslovic",
+          "team": "TOR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 69,
+          "probabilities": {
+            "but": 0.2762,
+            "passe": 0.3161,
+            "point": 0.505,
+            "tir_cadre_2_plus": 0.6636,
+            "tir_cadre_3_plus": 0.3976
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4587996",
+          "name": "Kirill Marchenko",
+          "team": "TOR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 21,
+          "season_games_previous": 76,
+          "probabilities": {
+            "but": 0.2708,
+            "passe": 0.4084,
+            "point": 0.5686,
+            "tir_cadre_2_plus": 0.7362,
+            "tir_cadre_3_plus": 0.4863
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5160",
+          "name": "John Tavares",
+          "team": "TOR",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 23,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.2658,
+            "passe": 0.3332,
+            "point": 0.5104,
+            "tir_cadre_2_plus": 0.6677,
+            "tir_cadre_3_plus": 0.4024
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NCAAB:401921744",
+      "league": "NCAAB",
+      "sport": "Basket",
+      "event_id": "401921744",
+      "home": "BYU",
+      "away": "Weber St",
+      "start_utc": "2026-12-16T02:00:00+00:00",
+      "start_paris": "2026-12-16T03:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "historique_insuffisant",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020545",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020545",
+      "home": "UTA",
+      "away": "NYI",
+      "start_utc": "2026-12-16T02:00:00+00:00",
+      "start_paris": "2026-12-16T03:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.6006,
+            "away_win": 0.3994,
+            "regulation_draw": 0.1661,
+            "over_4_5": 0.7092,
+            "over_5_5": 0.5474,
+            "over_6_5": 0.3868
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "3042002",
+          "name": "Bo Horvat",
+          "team": "NYI",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 68,
+          "probabilities": {
+            "but": 0.3169,
+            "passe": 0.3692,
+            "point": 0.5691,
+            "tir_cadre_2_plus": 0.8164,
+            "tir_cadre_3_plus": 0.6005
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4565244",
+          "name": "Simon Holmstrom",
+          "team": "NYI",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 79,
+          "probabilities": {
+            "but": 0.2661,
+            "passe": 0.2753,
+            "point": 0.4681,
+            "tir_cadre_2_plus": 0.4509,
+            "tir_cadre_3_plus": 0.1977
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5291933",
+          "name": "Matthew Schaefer",
+          "team": "NYI",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 32,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.245,
+            "passe": 0.3938,
+            "point": 0.5423,
+            "tir_cadre_2_plus": 0.828,
+            "tir_cadre_3_plus": 0.6189
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3042086",
+          "name": "Anthony Duclair",
+          "team": "NYI",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 26,
+          "season_games_previous": 62,
+          "probabilities": {
+            "but": 0.2137,
+            "passe": 0.1709,
+            "point": 0.3481,
+            "tir_cadre_2_plus": 0.3434,
+            "tir_cadre_3_plus": 0.1241
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3899946",
+          "name": "Mathew Barzal",
+          "team": "NYI",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 14,
+          "season_games_previous": 81,
+          "probabilities": {
+            "but": 0.2016,
+            "passe": 0.4225,
+            "point": 0.5389,
+            "tir_cadre_2_plus": 0.7012,
+            "tir_cadre_3_plus": 0.442
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NHL:2026020546",
+      "league": "NHL",
+      "sport": "Hockey",
+      "event_id": "2026020546",
+      "home": "DAL",
+      "away": "WSH",
+      "start_utc": "2026-12-16T02:30:00+00:00",
+      "start_paris": "2026-12-16T03:30:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.6087,
+            "away_win": 0.3913,
+            "regulation_draw": 0.1569,
+            "over_4_5": 0.7569,
+            "over_5_5": 0.606,
+            "over_6_5": 0.4468
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [
+        {
+          "player_id": "4233875",
+          "name": "Jason Robertson",
+          "team": "DAL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.4222,
+            "passe": 0.504,
+            "point": 0.7134,
+            "tir_cadre_2_plus": 0.8545,
+            "tir_cadre_3_plus": 0.6626
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4874740",
+          "name": "Wyatt Johnston",
+          "team": "DAL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 29,
+          "season_games_previous": 82,
+          "probabilities": {
+            "but": 0.3837,
+            "passe": 0.475,
+            "point": 0.6765,
+            "tir_cadre_2_plus": 0.7807,
+            "tir_cadre_3_plus": 0.5473
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3899938",
+          "name": "Mikko Rantanen",
+          "team": "DAL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 64,
+          "probabilities": {
+            "but": 0.3671,
+            "passe": 0.5615,
+            "point": 0.7225,
+            "tir_cadre_2_plus": 0.6368,
+            "tir_cadre_3_plus": 0.3679
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3904183",
+          "name": "Roope Hintz",
+          "team": "DAL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 53,
+          "probabilities": {
+            "but": 0.2659,
+            "passe": 0.4219,
+            "point": 0.5756,
+            "tir_cadre_2_plus": 0.5826,
+            "tir_cadre_3_plus": 0.312
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3998",
+          "name": "Jamie Benn",
+          "team": "DAL",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 31,
+          "season_games_previous": 60,
+          "probabilities": {
+            "but": 0.1917,
+            "passe": 0.2187,
+            "point": 0.3684,
+            "tir_cadre_2_plus": 0.3588,
+            "tir_cadre_3_plus": 0.1337
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "3114766",
+          "name": "Alex Tuch",
+          "team": "WSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 79,
+          "probabilities": {
+            "but": 0.3893,
+            "passe": 0.2889,
+            "point": 0.5657,
+            "tir_cadre_2_plus": 0.7104,
+            "tir_cadre_3_plus": 0.4534
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "2563054",
+          "name": "Boone Jenner",
+          "team": "WSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 67,
+          "probabilities": {
+            "but": 0.3254,
+            "passe": 0.2122,
+            "point": 0.4685,
+            "tir_cadre_2_plus": 0.6471,
+            "tir_cadre_3_plus": 0.3792
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5149172",
+          "name": "Ryan Leonard",
+          "team": "WSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 75,
+          "probabilities": {
+            "but": 0.2979,
+            "passe": 0.3711,
+            "point": 0.5584,
+            "tir_cadre_2_plus": 0.7243,
+            "tir_cadre_3_plus": 0.4708
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "5216918",
+          "name": "Cole Hutson",
+          "team": "WSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 30,
+          "season_games_previous": 14,
+          "probabilities": {
+            "but": 0.2745,
+            "passe": 0.3626,
+            "point": 0.5376,
+            "tir_cadre_2_plus": 0.6259,
+            "tir_cadre_3_plus": 0.3562
+          },
+          "research_only": true
+        },
+        {
+          "player_id": "4024833",
+          "name": "Pierre-Luc Dubois",
+          "team": "WSH",
+          "lineup_status": "not_confirmed",
+          "season_games_current": 25,
+          "season_games_previous": 29,
+          "probabilities": {
+            "but": 0.2308,
+            "passe": 0.3185,
+            "point": 0.4758,
+            "tir_cadre_2_plus": 0.4557,
+            "tir_cadre_3_plus": 0.2015
+          },
+          "research_only": true
+        }
+      ],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "observed_nhl_goalies": null,
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "NBA:401910116",
+      "league": "NBA",
+      "sport": "Basket",
+      "event_id": "401910116",
+      "home": "Trail Blazers",
+      "away": "Nuggets",
+      "start_utc": "2026-12-16T04:00:00+00:00",
+      "start_paris": "2026-12-16T05:00:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_ensemble_mc_bayes_elo",
+          "label": "Revue Monte-Carlo / Bayes / Elo",
+          "probabilities": {
+            "home_win": 0.54215,
+            "away_win": 0.45785
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:22.510928+00:00"
+        },
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.5585,
+            "away_win": 0.4415
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "LIIGA:2701543",
+      "league": "LIIGA",
+      "sport": "Hockey",
+      "event_id": "2701543",
+      "home": "Sport",
+      "away": "JYP",
+      "start_utc": "2026-12-16T16:30:00+00:00",
+      "start_paris": "2026-12-16T17:30:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.3959,
+            "away_win": 0.6041,
+            "over_4_5": 0.5779,
+            "over_5_5": 0.4026
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "LIIGA:2701544",
+      "league": "LIIGA",
+      "sport": "Hockey",
+      "event_id": "2701544",
+      "home": "HIFK",
+      "away": "Pelicans",
+      "start_utc": "2026-12-16T16:30:00+00:00",
+      "start_paris": "2026-12-16T17:30:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.612,
+            "away_win": 0.388,
+            "over_4_5": 0.5901,
+            "over_5_5": 0.4152
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
+        }
+      ],
+      "quotes": [],
+      "totals_quotes": [],
+      "player_profiles": [],
+      "market_status": "no_verified_quote",
+      "status": "upcoming",
+      "model_status": "prototype_non_calibre",
+      "price_comparison": null,
+      "recommendation": null,
+      "ev": null,
+      "qualified_for_real_betting": false
+    },
+    {
+      "key": "LIIGA:2701545",
+      "league": "LIIGA",
+      "sport": "Hockey",
+      "event_id": "2701545",
+      "home": "Jokerit",
+      "away": "Lukko",
+      "start_utc": "2026-12-16T16:30:00+00:00",
+      "start_paris": "2026-12-16T17:30:00+01:00",
+      "local_day": "2026-12-16",
+      "research": [
+        {
+          "id": "revue_multisports_score_model",
+          "label": "Revue multisports",
+          "probabilities": {
+            "home_win": 0.3259,
+            "away_win": 0.6741,
+            "over_4_5": 0.6296,
+            "over_5_5": 0.457
+          },
+          "calibrated": false,
+          "source_generated_utc": "2026-12-13T23:26:18.620578+00:00"
         }
       ],
       "quotes": [],
@@ -3578,15 +5498,39 @@
   "official_results_count": 25,
   "scoreboard_observed": [
     {
+      "league": "NHL",
+      "event_id": "2026020528",
+      "home": "NYR",
+      "away": "CBJ",
+      "kickoff_utc": "2026-12-13T23:00:00+00:00",
+      "state": "in_progress",
+      "home_score": 0,
+      "away_score": 1,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
+      "source": "NHL official scoreboard"
+    },
+    {
+      "league": "NBA",
+      "event_id": "401910101",
+      "home": "Bulls",
+      "away": "Rockets",
+      "kickoff_utc": "2026-12-13T23:00:00+00:00",
+      "state": "in_progress",
+      "home_score": 39,
+      "away_score": 39,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
+      "source": "ESPN scoreboard"
+    },
+    {
       "league": "NBA",
       "event_id": "401910100",
       "home": "Pacers",
       "away": "Pistons",
       "kickoff_utc": "2026-12-13T22:00:00+00:00",
       "state": "in_progress",
-      "home_score": 44,
-      "away_score": 38,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "home_score": 91,
+      "away_score": 81,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3596,9 +5540,9 @@
       "away": "Giants",
       "kickoff_utc": "2026-12-13T21:25:00+00:00",
       "state": "in_progress",
-      "home_score": 17,
-      "away_score": 7,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "home_score": 31,
+      "away_score": 10,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3608,9 +5552,9 @@
       "away": "Rams",
       "kickoff_utc": "2026-12-13T21:25:00+00:00",
       "state": "in_progress",
-      "home_score": 17,
-      "away_score": 6,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "home_score": 27,
+      "away_score": 9,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3620,9 +5564,21 @@
       "away": "Chargers",
       "kickoff_utc": "2026-12-13T21:05:00+00:00",
       "state": "in_progress",
-      "home_score": 6,
-      "away_score": 21,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "home_score": 12,
+      "away_score": 34,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
+      "source": "ESPN scoreboard"
+    },
+    {
+      "league": "NCAAB",
+      "event_id": "401921705",
+      "home": "Houston",
+      "away": "LSU",
+      "kickoff_utc": "2026-12-13T20:30:00+00:00",
+      "state": "final",
+      "home_score": 63,
+      "away_score": 76,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3631,10 +5587,10 @@
       "home": "Thunder",
       "away": "Raptors",
       "kickoff_utc": "2026-12-13T20:30:00+00:00",
-      "state": "in_progress",
-      "home_score": 105,
-      "away_score": 101,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "state": "final",
+      "home_score": 116,
+      "away_score": 110,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3646,7 +5602,7 @@
       "state": "final",
       "home_score": 105,
       "away_score": 115,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3658,7 +5614,7 @@
       "state": "final",
       "home_score": 5,
       "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3670,7 +5626,7 @@
       "state": "final",
       "home_score": 1,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3682,7 +5638,7 @@
       "state": "final",
       "home_score": 1,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3694,7 +5650,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3703,10 +5659,10 @@
       "home": "Texas Tech",
       "away": "USC",
       "kickoff_utc": "2026-12-13T19:00:00+00:00",
-      "state": "in_progress",
-      "home_score": 45,
-      "away_score": 42,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "state": "final",
+      "home_score": 63,
+      "away_score": 69,
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3718,7 +5674,7 @@
       "state": "final",
       "home_score": 0,
       "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3730,7 +5686,7 @@
       "state": "final",
       "home_score": 4,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -3742,7 +5698,7 @@
       "state": "final",
       "home_score": 30,
       "away_score": 20,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3754,7 +5710,7 @@
       "state": "final",
       "home_score": 31,
       "away_score": 24,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3766,7 +5722,7 @@
       "state": "final",
       "home_score": 32,
       "away_score": 33,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3778,7 +5734,7 @@
       "state": "final",
       "home_score": 52,
       "away_score": 35,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3790,7 +5746,7 @@
       "state": "final",
       "home_score": 0,
       "away_score": 27,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3802,7 +5758,7 @@
       "state": "final",
       "home_score": 22,
       "away_score": 19,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3814,7 +5770,7 @@
       "state": "final",
       "home_score": 22,
       "away_score": 24,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3826,7 +5782,7 @@
       "state": "final",
       "home_score": 23,
       "away_score": 29,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3838,7 +5794,7 @@
       "state": "final",
       "home_score": 27,
       "away_score": 13,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3850,7 +5806,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3862,7 +5818,7 @@
       "state": "final",
       "home_score": 1,
       "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3874,7 +5830,7 @@
       "state": "final",
       "home_score": 92,
       "away_score": 54,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3886,7 +5842,7 @@
       "state": "final",
       "home_score": 0,
       "away_score": 6,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3898,7 +5854,7 @@
       "state": "final",
       "home_score": 3,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3910,7 +5866,7 @@
       "state": "final",
       "home_score": 4,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3922,7 +5878,7 @@
       "state": "final",
       "home_score": 1,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3934,7 +5890,7 @@
       "state": "final",
       "home_score": 1,
       "away_score": 4,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3946,7 +5902,7 @@
       "state": "final",
       "home_score": 3,
       "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3958,7 +5914,7 @@
       "state": "final",
       "home_score": 4,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3970,7 +5926,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3982,7 +5938,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -3994,7 +5950,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -4006,7 +5962,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -4018,7 +5974,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "ESPN scoreboard"
     },
     {
@@ -4030,7 +5986,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4042,44 +5998,8 @@
       "state": "final",
       "home_score": 2,
       "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401925714",
-      "home": "Utah State",
-      "away": "Winthrop",
-      "kickoff_utc": "2026-12-13T03:00:00+00:00",
-      "state": "final",
-      "home_score": 127,
-      "away_score": 72,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910097",
-      "home": "Trail Blazers",
-      "away": "Hawks",
-      "kickoff_utc": "2026-12-13T03:00:00+00:00",
-      "state": "final",
-      "home_score": 114,
-      "away_score": 121,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910096",
-      "home": "Jazz",
-      "away": "Nuggets",
-      "kickoff_utc": "2026-12-13T02:30:00+00:00",
-      "state": "final",
-      "home_score": 123,
-      "away_score": 137,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
     },
     {
       "league": "NHL",
@@ -4090,44 +6010,8 @@
       "state": "final",
       "home_score": 0,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910095",
-      "home": "Suns",
-      "away": "Timberwolves",
-      "kickoff_utc": "2026-12-13T02:00:00+00:00",
-      "state": "final",
-      "home_score": 119,
-      "away_score": 131,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "MLS",
-      "event_id": "401938810",
-      "home": "Vancouver",
-      "away": "St. Louis",
-      "kickoff_utc": "2026-12-13T02:00:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910094",
-      "home": "Heat",
-      "away": "Knicks",
-      "kickoff_utc": "2026-12-13T01:30:00+00:00",
-      "state": "final",
-      "home_score": 104,
-      "away_score": 98,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
     },
     {
       "league": "NHL",
@@ -4138,44 +6022,8 @@
       "state": "final",
       "home_score": 8,
       "away_score": 4,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401909792",
-      "home": "UConn",
-      "away": "Kansas",
-      "kickoff_utc": "2026-12-13T01:00:00+00:00",
-      "state": "final",
-      "home_score": 84,
-      "away_score": 77,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910093",
-      "home": "Cavaliers",
-      "away": "Warriors",
-      "kickoff_utc": "2026-12-13T01:00:00+00:00",
-      "state": "final",
-      "home_score": 106,
-      "away_score": 116,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910092",
-      "home": "76ers",
-      "away": "Magic",
-      "kickoff_utc": "2026-12-13T00:30:00+00:00",
-      "state": "final",
-      "home_score": 100,
-      "away_score": 118,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
     },
     {
       "league": "NHL",
@@ -4186,7 +6034,7 @@
       "state": "final",
       "home_score": 1,
       "away_score": 7,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4198,7 +6046,7 @@
       "state": "final",
       "home_score": 4,
       "away_score": 5,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4210,7 +6058,7 @@
       "state": "final",
       "home_score": 0,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4222,7 +6070,7 @@
       "state": "final",
       "home_score": 4,
       "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4234,92 +6082,8 @@
       "state": "final",
       "home_score": 3,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401921690",
-      "home": "Nebraska",
-      "away": "Missouri",
-      "kickoff_utc": "2026-12-13T00:00:00+00:00",
-      "state": "final",
-      "home_score": 83,
-      "away_score": 75,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910091",
-      "home": "Wizards",
-      "away": "Hornets",
-      "kickoff_utc": "2026-12-13T00:00:00+00:00",
-      "state": "final",
-      "home_score": 90,
-      "away_score": 96,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "MLS",
-      "event_id": "401938766",
-      "home": "New England",
-      "away": "Charlotte",
-      "kickoff_utc": "2026-12-12T23:30:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401906872",
-      "home": "Texas",
-      "away": "Miami",
-      "kickoff_utc": "2026-12-12T22:50:00+00:00",
-      "state": "final",
-      "home_score": 85,
-      "away_score": 80,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NBA",
-      "event_id": "401910090",
-      "home": "Grizzlies",
-      "away": "Bucks",
-      "kickoff_utc": "2026-12-12T22:00:00+00:00",
-      "state": "final",
-      "home_score": 136,
-      "away_score": 103,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401920162",
-      "home": "BYU",
-      "away": "Fullerton",
-      "kickoff_utc": "2026-12-12T21:30:00+00:00",
-      "state": "final",
-      "home_score": 98,
-      "away_score": 57,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401918952",
-      "home": "Kentucky",
-      "away": "Louisville",
-      "kickoff_utc": "2026-12-12T21:00:00+00:00",
-      "state": "final",
-      "home_score": 68,
-      "away_score": 66,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
     },
     {
       "league": "NHL",
@@ -4330,7 +6094,7 @@
       "state": "final",
       "home_score": 3,
       "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4342,152 +6106,8 @@
       "state": "final",
       "home_score": 1,
       "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401906765",
-      "home": "Alabama",
-      "away": "St John's",
-      "kickoff_utc": "2026-12-12T20:30:00+00:00",
-      "state": "final",
-      "home_score": 90,
-      "away_score": 83,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LALIGA",
-      "event_id": "401882775",
-      "home": "Betis",
-      "away": "Racing",
-      "kickoff_utc": "2026-12-12T20:00:00+00:00",
-      "state": "final",
-      "home_score": 1,
-      "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "SERIEA",
-      "event_id": "401874821",
-      "home": "Como",
-      "away": "Bologna",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LIGUE1",
-      "event_id": "401876376",
-      "home": "Angers",
-      "away": "Strasbourg",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "state": "final",
-      "home_score": 1,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LIGUE1",
-      "event_id": "401876374",
-      "home": "Brest",
-      "away": "Troyes",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LIGUE1",
-      "event_id": "401876373",
-      "home": "Le Havre AC",
-      "away": "Le Mans",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LIGUE1",
-      "event_id": "401876371",
-      "home": "Nice",
-      "away": "Lens",
-      "kickoff_utc": "2026-12-12T19:45:00+00:00",
-      "state": "final",
-      "home_score": 1,
-      "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401909746",
-      "home": "Arizona",
-      "away": "Tennessee Tech",
-      "kickoff_utc": "2026-12-12T19:30:00+00:00",
-      "state": "final",
-      "home_score": 132,
-      "away_score": 101,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401924813",
-      "home": "Michigan St",
-      "away": "Merrimack",
-      "kickoff_utc": "2026-12-12T19:00:00+00:00",
-      "state": "final",
-      "home_score": 83,
-      "away_score": 55,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401921888",
-      "home": "Illinois",
-      "away": "Penn State",
-      "kickoff_utc": "2026-12-12T19:00:00+00:00",
-      "state": "final",
-      "home_score": 115,
-      "away_score": 63,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401917986",
-      "home": "Ole Miss",
-      "away": "UL Monroe",
-      "kickoff_utc": "2026-12-12T19:00:00+00:00",
-      "state": "final",
-      "home_score": 85,
-      "away_score": 58,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401917908",
-      "home": "Vanderbilt",
-      "away": "West Georgia",
-      "kickoff_utc": "2026-12-12T19:00:00+00:00",
-      "state": "final",
-      "home_score": 109,
-      "away_score": 59,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
     },
     {
       "league": "NHL",
@@ -4498,7 +6118,7 @@
       "state": "final",
       "home_score": 2,
       "away_score": 5,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
     },
     {
@@ -4510,215 +6130,11 @@
       "state": "final",
       "home_score": 3,
       "away_score": 5,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
+      "observed_at_utc": "2026-12-13T23:51:46.861231+00:00",
       "source": "NHL official scoreboard"
-    },
-    {
-      "league": "PL",
-      "event_id": "401878742",
-      "home": "Man City",
-      "away": "Chelsea",
-      "kickoff_utc": "2026-12-12T17:30:00+00:00",
-      "state": "final",
-      "home_score": 3,
-      "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LALIGA",
-      "event_id": "401882770",
-      "home": "Málaga",
-      "away": "Barcelona",
-      "kickoff_utc": "2026-12-12T17:30:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 6,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "BUNDESLIGA",
-      "event_id": "401884705",
-      "home": "Gladbach",
-      "away": "Frankfurt",
-      "kickoff_utc": "2026-12-12T17:30:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "SERIEA",
-      "event_id": "401874982",
-      "home": "Lecce",
-      "away": "Sassuolo",
-      "kickoff_utc": "2026-12-12T17:00:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401920313",
-      "home": "Florida",
-      "away": "Georgia Tech",
-      "kickoff_utc": "2026-12-12T17:00:00+00:00",
-      "state": "final",
-      "home_score": 92,
-      "away_score": 77,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "NCAAB",
-      "event_id": "401916293",
-      "home": "Indiana",
-      "away": "UCF",
-      "kickoff_utc": "2026-12-12T17:00:00+00:00",
-      "state": "final",
-      "home_score": 82,
-      "away_score": 80,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LIGUE1",
-      "event_id": "401876370",
-      "home": "PSG",
-      "away": "Paris FC",
-      "kickoff_utc": "2026-12-12T16:15:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LALIGA",
-      "event_id": "401882767",
-      "home": "Villarreal",
-      "away": "Rayo",
-      "kickoff_utc": "2026-12-12T15:15:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "PL",
-      "event_id": "401879206",
-      "home": "Fulham",
-      "away": "Brentford",
-      "kickoff_utc": "2026-12-12T15:00:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "PL",
-      "event_id": "401878744",
-      "home": "Ipswich",
-      "away": "Newcastle",
-      "kickoff_utc": "2026-12-12T15:00:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "PL",
-      "event_id": "401878743",
-      "home": "Liverpool",
-      "away": "Leeds",
-      "kickoff_utc": "2026-12-12T15:00:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "BUNDESLIGA",
-      "event_id": "401884709",
-      "home": "Dortmund",
-      "away": "Augsburg",
-      "kickoff_utc": "2026-12-12T14:30:00+00:00",
-      "state": "final",
-      "home_score": 4,
-      "away_score": 2,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "BUNDESLIGA",
-      "event_id": "401884708",
-      "home": "Stuttgart",
-      "away": "Union Berlin",
-      "kickoff_utc": "2026-12-12T14:30:00+00:00",
-      "state": "final",
-      "home_score": 2,
-      "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "BUNDESLIGA",
-      "event_id": "401884703",
-      "home": "Cologne",
-      "away": "RB Leipzig",
-      "kickoff_utc": "2026-12-12T14:30:00+00:00",
-      "state": "final",
-      "home_score": 4,
-      "away_score": 1,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "BUNDESLIGA",
-      "event_id": "401884701",
-      "home": "Paderborn",
-      "away": "Elversberg",
-      "kickoff_utc": "2026-12-12T14:30:00+00:00",
-      "state": "final",
-      "home_score": 1,
-      "away_score": 4,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "SERIEA",
-      "event_id": "401874820",
-      "home": "Cagliari",
-      "away": "Venezia",
-      "kickoff_utc": "2026-12-12T14:00:00+00:00",
-      "state": "final",
-      "home_score": 0,
-      "away_score": 0,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
-    },
-    {
-      "league": "LALIGA",
-      "event_id": "401882771",
-      "home": "Levante",
-      "away": "Alavés",
-      "kickoff_utc": "2026-12-12T13:00:00+00:00",
-      "state": "final",
-      "home_score": 3,
-      "away_score": 3,
-      "observed_at_utc": "2026-12-13T22:53:49.267994+00:00",
-      "source": "ESPN scoreboard"
     }
   ],
-  "scoreboard_finals": 89,
+  "scoreboard_finals": 47,
   "scoreboard_in_progress": 6,
   "prospective_nhl_pending": 8,
   "note": "All research probabilities uncalibrated. Market prices are historic observations, not live/bookable. NHL OT rules may be unverified. Do not compute EV, recommend bets or claim profitability."
