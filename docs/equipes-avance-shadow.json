@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-13T03:54:08.881503+00:00",
+  "generated_at_utc": "2026-12-13T05:41:52.431594+00:00",
   "mode": "SHADOW_NO_BET",
   "source": "ESPN archived scores",
   "leagues": {
@@ -436,20 +436,44 @@
             "margin_probability": 0.4145,
             "last_games_form": 5
           }
+        },
+        {
+          "event_id": "401910116",
+          "league": "NBA",
+          "home": "Trail Blazers",
+          "away": "Nuggets",
+          "start_utc": "2026-12-16T04:00:00+00:00",
+          "status": "shadow_non_calibre",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 14,
+            "away": 13
+          },
+          "probabilities": {
+            "home_win": 0.57822,
+            "away_win": 0.42178
+          },
+          "odds": null,
+          "expected_margin_home": 1.836,
+          "components": {
+            "elo_probability": 0.5885,
+            "margin_probability": 0.5608,
+            "last_games_form": 5
+          }
         }
       ],
       "evaluation": {
-        "n": 86,
+        "n": 92,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.24795,
-          "logloss_binary": 0.68862
+          "brier_binary": 0.24832,
+          "logloss_binary": 0.68931
         },
         "baseline": {
-          "brier_binary": 0.25174,
-          "logloss_binary": 0.69624
+          "brier_binary": 0.25254,
+          "logloss_binary": 0.69778
         },
-        "brier_delta_candidate_minus_baseline": -0.00379,
+        "brier_delta_candidate_minus_baseline": -0.00422,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
@@ -864,7 +888,7 @@
           "status": "insufficient_history",
           "model": "elo_recent_margin_shadow_v1",
           "training_games": {
-            "home": 9,
+            "home": 10,
             "away": 0
           },
           "probabilities": null,
@@ -872,17 +896,17 @@
         }
       ],
       "evaluation": {
-        "n": 12,
+        "n": 13,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.22306,
-          "logloss_binary": 0.6378
+          "brier_binary": 0.22584,
+          "logloss_binary": 0.64348
         },
         "baseline": {
-          "brier_binary": 0.22429,
-          "logloss_binary": 0.64043
+          "brier_binary": 0.22618,
+          "logloss_binary": 0.64431
         },
-        "brier_delta_candidate_minus_baseline": -0.00123,
+        "brier_delta_candidate_minus_baseline": -0.00034,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
