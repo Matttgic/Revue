@@ -1,6 +1,6 @@
 {
   "status": "public_original_source_fixture_and_nhl_output_diagnostic",
-  "generated_at_utc": "2026-12-07T17:29:53.150338+00:00",
+  "generated_at_utc": "2026-12-14T23:20:30.131391+00:00",
   "reference_repository": "Purple-Wraith/clairvoyance-backend",
   "target_repository": "Matttgic/Revue",
   "real_bets_enabled": false,
@@ -10,51 +10,52 @@
   "source_inputs": {
     "data": {
       "status": "fresh",
-      "observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "age_hours": 0.53,
-      "events": 14
+      "observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "age_hours": 0.8,
+      "events": 16
     },
     "soccer": {
       "status": "fresh",
-      "observed_at_utc": "2026-12-07T10:30:00+00:00",
-      "age_hours": 7.0,
-      "events": 3
+      "observed_at_utc": "2026-12-14T09:13:00+00:00",
+      "age_hours": 14.13,
+      "events": 4
     },
     "nfl": {
       "status": "fresh",
-      "observed_at_utc": "2026-12-07T17:17:00+00:00",
-      "age_hours": 0.21,
+      "observed_at_utc": "2026-12-14T22:59:00+00:00",
+      "age_hours": 0.36,
       "events": 305
     },
     "nba": {
       "status": "fresh",
-      "observed_at_utc": "2026-12-07T17:17:00+00:00",
-      "age_hours": 0.21,
-      "events": 398
+      "observed_at_utc": "2026-12-14T22:59:00+00:00",
+      "age_hours": 0.36,
+      "events": 453
     }
   },
-  "source_fixture_total": 720,
-  "revue_fixture_total": 69,
-  "strict_event_matches": 24,
+  "source_fixture_total": 778,
+  "revue_fixture_total": 57,
+  "strict_event_matches": 33,
   "source_ambiguous_event_ids": [],
   "revue_ambiguous_event_ids": [],
   "identity_rejections": {},
   "reference_unmatched_by_league": {
-    "NBA": 392,
-    "NFL": 304
+    "NBA": 440,
+    "NFL": 304,
+    "SERIEA": 1
   },
   "by_league": {
     "NHL": {
-      "source_fixtures": 14,
-      "identical_id_and_kickoff": 14,
+      "source_fixtures": 16,
+      "identical_id_and_kickoff": 16,
       "unmatched": 0,
       "identity_match_percent": 100.0
     },
     "NBA": {
-      "source_fixtures": 398,
-      "identical_id_and_kickoff": 6,
-      "unmatched": 392,
-      "identity_match_percent": 1.5
+      "source_fixtures": 453,
+      "identical_id_and_kickoff": 13,
+      "unmatched": 440,
+      "identity_match_percent": 2.9
     },
     "MLB": {
       "source_fixtures": 0,
@@ -69,10 +70,10 @@
       "identity_match_percent": 0.3
     },
     "PL": {
-      "source_fixtures": 0,
-      "identical_id_and_kickoff": 0,
+      "source_fixtures": 1,
+      "identical_id_and_kickoff": 1,
       "unmatched": 0,
-      "identity_match_percent": null
+      "identity_match_percent": 100.0
     },
     "LALIGA": {
       "source_fixtures": 1,
@@ -94,26 +95,26 @@
     },
     "SERIEA": {
       "source_fixtures": 2,
-      "identical_id_and_kickoff": 2,
-      "unmatched": 0,
-      "identity_match_percent": 100.0
+      "identical_id_and_kickoff": 1,
+      "unmatched": 1,
+      "identity_match_percent": 50.0
     }
   },
   "matched_fixtures": [
     {
-      "key": "LALIGA:401882778",
+      "key": "LALIGA:401882772",
       "league": "LALIGA",
-      "event_id": "401882778",
-      "kickoff_utc": "2026-12-07T20:00:00+00:00",
+      "event_id": "401882772",
+      "kickoff_utc": "2026-12-14T20:00:00+00:00",
       "original": {
-        "home": "Sevilla",
-        "away": "Málaga",
+        "home": "Espanyol",
+        "away": "Celta Vigo",
         "source": "soccer_schedule.json",
-        "observed_at_utc": "2026-12-07T10:30:00+00:00"
+        "observed_at_utc": "2026-12-14T09:13:00+00:00"
       },
       "revue": {
-        "home": "Sevilla",
-        "away": "Málaga",
+        "home": "Espanyol",
+        "away": "Celta Vigo",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
       },
@@ -122,19 +123,19 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NBA:401937079",
+      "key": "NBA:401910104",
       "league": "NBA",
-      "event_id": "401937079",
-      "kickoff_utc": "2026-12-09T00:00:00+00:00",
+      "event_id": "401910104",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
       "original": {
-        "home": "ATL",
-        "away": "BOS",
+        "home": "CHA",
+        "away": "TOR",
         "source": "nba_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
       },
       "revue": {
-        "home": "Hawks",
-        "away": "Celtics",
+        "home": "Hornets",
+        "away": "Raptors",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
       },
@@ -143,81 +144,18 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NBA:401937080",
+      "key": "NBA:401910105",
       "league": "NBA",
-      "event_id": "401937080",
-      "kickoff_utc": "2026-12-09T02:30:00+00:00",
+      "event_id": "401910105",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
       "original": {
-        "home": "MEM",
-        "away": "SA",
-        "source": "nba_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
-      },
-      "revue": {
-        "home": "Grizzlies",
-        "away": "Spurs",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": false,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NBA:401937103",
-      "league": "NBA",
-      "event_id": "401937103",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "original": {
-        "home": "IND",
-        "away": "MIA",
-        "source": "nba_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
-      },
-      "revue": {
-        "home": "Pacers",
-        "away": "Heat",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": false,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NBA:401937104",
-      "league": "NBA",
-      "event_id": "401937104",
-      "kickoff_utc": "2026-12-08T00:30:00+00:00",
-      "original": {
-        "home": "TOR",
-        "away": "CHA",
-        "source": "nba_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
-      },
-      "revue": {
-        "home": "Raptors",
-        "away": "Hornets",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": false,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NBA:401937105",
-      "league": "NBA",
-      "event_id": "401937105",
-      "kickoff_utc": "2026-12-08T01:00:00+00:00",
-      "original": {
-        "home": "CHI",
+        "home": "DET",
         "away": "BKN",
         "source": "nba_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
       },
       "revue": {
-        "home": "Bulls",
+        "home": "Pistons",
         "away": "Nets",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
@@ -227,18 +165,102 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NBA:401937106",
+      "key": "NBA:401910106",
       "league": "NBA",
-      "event_id": "401937106",
-      "kickoff_utc": "2026-12-08T01:00:00+00:00",
+      "event_id": "401910106",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
       "original": {
-        "home": "NO",
-        "away": "GS",
+        "home": "ORL",
+        "away": "PHI",
         "source": "nba_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
       },
       "revue": {
-        "home": "Pelicans",
+        "home": "Magic",
+        "away": "76ers",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910107",
+      "league": "NBA",
+      "event_id": "401910107",
+      "kickoff_utc": "2026-12-15T00:30:00+00:00",
+      "original": {
+        "home": "BOS",
+        "away": "WSH",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Celtics",
+        "away": "Wizards",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910108",
+      "league": "NBA",
+      "event_id": "401910108",
+      "kickoff_utc": "2026-12-15T01:00:00+00:00",
+      "original": {
+        "home": "CHI",
+        "away": "MIA",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Bulls",
+        "away": "Heat",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910109",
+      "league": "NBA",
+      "event_id": "401910109",
+      "kickoff_utc": "2026-12-15T01:00:00+00:00",
+      "original": {
+        "home": "DAL",
+        "away": "MIL",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Mavericks",
+        "away": "Bucks",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910110",
+      "league": "NBA",
+      "event_id": "401910110",
+      "kickoff_utc": "2026-12-15T01:00:00+00:00",
+      "original": {
+        "home": "MEM",
+        "away": "GS",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Grizzlies",
         "away": "Warriors",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
@@ -248,19 +270,145 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NFL:401873108",
-      "league": "NFL",
-      "event_id": "401873108",
-      "kickoff_utc": "2026-12-08T01:15:00+00:00",
+      "key": "NBA:401910111",
+      "league": "NBA",
+      "event_id": "401910111",
+      "kickoff_utc": "2026-12-15T01:30:00+00:00",
       "original": {
-        "home": "SEA",
-        "away": "DAL",
-        "source": "nfl_schedule.json",
-        "observed_at_utc": "2026-12-07T17:17:00+00:00"
+        "home": "HOU",
+        "away": "NY",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
       },
       "revue": {
-        "home": "Seahawks",
-        "away": "Cowboys",
+        "home": "Rockets",
+        "away": "Knicks",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910112",
+      "league": "NBA",
+      "event_id": "401910112",
+      "kickoff_utc": "2026-12-15T02:00:00+00:00",
+      "original": {
+        "home": "PHX",
+        "away": "ATL",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Suns",
+        "away": "Hawks",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910113",
+      "league": "NBA",
+      "event_id": "401910113",
+      "kickoff_utc": "2026-12-15T02:00:00+00:00",
+      "original": {
+        "home": "UTAH",
+        "away": "MIN",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Jazz",
+        "away": "Timberwolves",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910114",
+      "league": "NBA",
+      "event_id": "401910114",
+      "kickoff_utc": "2026-12-15T03:00:00+00:00",
+      "original": {
+        "home": "LAL",
+        "away": "NO",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Lakers",
+        "away": "Pelicans",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910115",
+      "league": "NBA",
+      "event_id": "401910115",
+      "kickoff_utc": "2026-12-16T01:00:00+00:00",
+      "original": {
+        "home": "CLE",
+        "away": "SA",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Cavaliers",
+        "away": "Spurs",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NBA:401910116",
+      "league": "NBA",
+      "event_id": "401910116",
+      "kickoff_utc": "2026-12-16T04:00:00+00:00",
+      "original": {
+        "home": "POR",
+        "away": "DEN",
+        "source": "nba_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Trail Blazers",
+        "away": "Nuggets",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NFL:401873123",
+      "league": "NFL",
+      "event_id": "401873123",
+      "kickoff_utc": "2026-12-15T01:15:00+00:00",
+      "original": {
+        "home": "JAX",
+        "away": "PIT",
+        "source": "nfl_schedule.json",
+        "observed_at_utc": "2026-12-14T22:59:00+00:00"
+      },
+      "revue": {
+        "home": "Jaguars",
+        "away": "Steelers",
         "models_available": 2,
         "bookmaker_prices_verified_live": false
       },
@@ -269,124 +417,19 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NHL:2026020482",
+      "key": "NHL:2026020531",
       "league": "NHL",
-      "event_id": "2026020482",
-      "kickoff_utc": "2026-12-07T18:00:00+00:00",
-      "original": {
-        "home": "NYI",
-        "away": "COL",
-        "source": "data.json:today",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "NYI",
-        "away": "COL",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020483",
-      "league": "NHL",
-      "event_id": "2026020483",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "original": {
-        "home": "TBL",
-        "away": "CBJ",
-        "source": "data.json:today",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "TBL",
-        "away": "CBJ",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020484",
-      "league": "NHL",
-      "event_id": "2026020484",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "original": {
-        "home": "NYR",
-        "away": "NJD",
-        "source": "data.json:today",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "NYR",
-        "away": "NJD",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020485",
-      "league": "NHL",
-      "event_id": "2026020485",
-      "kickoff_utc": "2026-12-08T02:00:00+00:00",
-      "original": {
-        "home": "VAN",
-        "away": "WSH",
-        "source": "data.json:today",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "VAN",
-        "away": "WSH",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020486",
-      "league": "NHL",
-      "event_id": "2026020486",
-      "kickoff_utc": "2026-12-09T00:00:00+00:00",
-      "original": {
-        "home": "MTL",
-        "away": "VGK",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "MTL",
-        "away": "VGK",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020487",
-      "league": "NHL",
-      "event_id": "2026020487",
-      "kickoff_utc": "2026-12-09T00:00:00+00:00",
+      "event_id": "2026020531",
+      "kickoff_utc": "2026-12-14T19:00:00+00:00",
       "original": {
         "home": "OTT",
-        "away": "ANA",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
+        "away": "BUF",
+        "source": "data.json:today",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
       },
       "revue": {
         "home": "OTT",
-        "away": "ANA",
+        "away": "BUF",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
       },
@@ -395,19 +438,19 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NHL:2026020488",
+      "key": "NHL:2026020532",
       "league": "NHL",
-      "event_id": "2026020488",
-      "kickoff_utc": "2026-12-09T00:00:00+00:00",
+      "event_id": "2026020532",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
       "original": {
-        "home": "FLA",
-        "away": "BOS",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
+        "home": "PHI",
+        "away": "FLA",
+        "source": "data.json:today",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
       },
       "revue": {
-        "home": "FLA",
-        "away": "BOS",
+        "home": "PHI",
+        "away": "FLA",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
       },
@@ -416,123 +459,18 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NHL:2026020489",
+      "key": "NHL:2026020533",
       "league": "NHL",
-      "event_id": "2026020489",
-      "kickoff_utc": "2026-12-09T00:30:00+00:00",
+      "event_id": "2026020533",
+      "kickoff_utc": "2026-12-15T00:30:00+00:00",
       "original": {
-        "home": "PIT",
-        "away": "CHI",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "PIT",
-        "away": "CHI",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020490",
-      "league": "NHL",
-      "event_id": "2026020490",
-      "kickoff_utc": "2026-12-09T00:00:00+00:00",
-      "original": {
-        "home": "CAR",
-        "away": "NYR",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "CAR",
-        "away": "NYR",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020491",
-      "league": "NHL",
-      "event_id": "2026020491",
-      "kickoff_utc": "2026-12-09T01:00:00+00:00",
-      "original": {
-        "home": "STL",
-        "away": "COL",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "STL",
-        "away": "COL",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020492",
-      "league": "NHL",
-      "event_id": "2026020492",
-      "kickoff_utc": "2026-12-09T00:00:00+00:00",
-      "original": {
-        "home": "WPG",
-        "away": "PHI",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "WPG",
-        "away": "PHI",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020493",
-      "league": "NHL",
-      "event_id": "2026020493",
-      "kickoff_utc": "2026-12-09T01:00:00+00:00",
-      "original": {
-        "home": "CGY",
-        "away": "NSH",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
-      },
-      "revue": {
-        "home": "CGY",
-        "away": "NSH",
-        "models_available": 3,
-        "bookmaker_prices_verified_live": false
-      },
-      "identical_names": true,
-      "id_and_kickoff_verified": true,
-      "model_output_parity_verified": false
-    },
-    {
-      "key": "NHL:2026020494",
-      "league": "NHL",
-      "event_id": "2026020494",
-      "kickoff_utc": "2026-12-09T01:00:00+00:00",
-      "original": {
-        "home": "MIN",
+        "home": "MTL",
         "away": "EDM",
-        "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
+        "source": "data.json:today",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
       },
       "revue": {
-        "home": "MIN",
+        "home": "MTL",
         "away": "EDM",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
@@ -542,20 +480,209 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "NHL:2026020495",
+      "key": "NHL:2026020534",
       "league": "NHL",
-      "event_id": "2026020495",
-      "kickoff_utc": "2026-12-09T03:00:00+00:00",
+      "event_id": "2026020534",
+      "kickoff_utc": "2026-12-15T02:00:00+00:00",
+      "original": {
+        "home": "COL",
+        "away": "UTA",
+        "source": "data.json:today",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "COL",
+        "away": "UTA",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020535",
+      "league": "NHL",
+      "event_id": "2026020535",
+      "kickoff_utc": "2026-12-15T03:00:00+00:00",
       "original": {
         "home": "SJS",
+        "away": "VAN",
+        "source": "data.json:today",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "SJS",
+        "away": "VAN",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020536",
+      "league": "NHL",
+      "event_id": "2026020536",
+      "kickoff_utc": "2026-12-16T00:00:00+00:00",
+      "original": {
+        "home": "BOS",
+        "away": "FLA",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "BOS",
+        "away": "FLA",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020537",
+      "league": "NHL",
+      "event_id": "2026020537",
+      "kickoff_utc": "2026-12-16T00:00:00+00:00",
+      "original": {
+        "home": "BUF",
+        "away": "CGY",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "BUF",
+        "away": "CGY",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020538",
+      "league": "NHL",
+      "event_id": "2026020538",
+      "kickoff_utc": "2026-12-16T00:30:00+00:00",
+      "original": {
+        "home": "DET",
+        "away": "LAK",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "DET",
+        "away": "LAK",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020539",
+      "league": "NHL",
+      "event_id": "2026020539",
+      "kickoff_utc": "2026-12-16T00:00:00+00:00",
+      "original": {
+        "home": "NJD",
+        "away": "NYR",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "NJD",
+        "away": "NYR",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020540",
+      "league": "NHL",
+      "event_id": "2026020540",
+      "kickoff_utc": "2026-12-16T00:00:00+00:00",
+      "original": {
+        "home": "PIT",
+        "away": "TBL",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "PIT",
+        "away": "TBL",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020541",
+      "league": "NHL",
+      "event_id": "2026020541",
+      "kickoff_utc": "2026-12-16T00:00:00+00:00",
+      "original": {
+        "home": "CBJ",
+        "away": "CAR",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "CBJ",
+        "away": "CAR",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020542",
+      "league": "NHL",
+      "event_id": "2026020542",
+      "kickoff_utc": "2026-12-16T01:00:00+00:00",
+      "original": {
+        "home": "STL",
+        "away": "WPG",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "STL",
+        "away": "WPG",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020543",
+      "league": "NHL",
+      "event_id": "2026020543",
+      "kickoff_utc": "2026-12-16T01:00:00+00:00",
+      "original": {
+        "home": "NSH",
         "away": "SEA",
         "source": "data.json:tomorrow",
-        "observed_at_utc": "2026-12-07T16:57:54.134389+00:00"
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
       },
       "revue": {
-        "home": "SJS",
+        "home": "NSH",
         "away": "SEA",
-        "models_available": 3,
+        "models_available": 1,
         "bookmaker_prices_verified_live": false
       },
       "identical_names": true,
@@ -563,20 +690,20 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "SERIEA:401875011",
-      "league": "SERIEA",
-      "event_id": "401875011",
-      "kickoff_utc": "2026-12-07T17:30:00+00:00",
+      "key": "NHL:2026020544",
+      "league": "NHL",
+      "event_id": "2026020544",
+      "kickoff_utc": "2026-12-16T01:00:00+00:00",
       "original": {
-        "home": "Venezia",
-        "away": "Sassuolo",
-        "source": "soccer_schedule.json",
-        "observed_at_utc": "2026-12-07T10:30:00+00:00"
+        "home": "MIN",
+        "away": "TOR",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
       },
       "revue": {
-        "home": "Venezia",
-        "away": "Sassuolo",
-        "models_available": 3,
+        "home": "MIN",
+        "away": "TOR",
+        "models_available": 1,
         "bookmaker_prices_verified_live": false
       },
       "identical_names": true,
@@ -584,19 +711,82 @@
       "model_output_parity_verified": false
     },
     {
-      "key": "SERIEA:401875107",
-      "league": "SERIEA",
-      "event_id": "401875107",
-      "kickoff_utc": "2026-12-07T19:45:00+00:00",
+      "key": "NHL:2026020545",
+      "league": "NHL",
+      "event_id": "2026020545",
+      "kickoff_utc": "2026-12-16T02:00:00+00:00",
       "original": {
-        "home": "Fiorentina",
-        "away": "Cagliari",
-        "source": "soccer_schedule.json",
-        "observed_at_utc": "2026-12-07T10:30:00+00:00"
+        "home": "UTA",
+        "away": "NYI",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
       },
       "revue": {
-        "home": "Fiorentina",
-        "away": "Cagliari",
+        "home": "UTA",
+        "away": "NYI",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "NHL:2026020546",
+      "league": "NHL",
+      "event_id": "2026020546",
+      "kickoff_utc": "2026-12-16T02:30:00+00:00",
+      "original": {
+        "home": "DAL",
+        "away": "WSH",
+        "source": "data.json:tomorrow",
+        "observed_at_utc": "2026-12-14T22:32:40.310811+00:00"
+      },
+      "revue": {
+        "home": "DAL",
+        "away": "WSH",
+        "models_available": 1,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": true,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "PL:401879205",
+      "league": "PL",
+      "event_id": "401879205",
+      "kickoff_utc": "2026-12-14T20:00:00+00:00",
+      "original": {
+        "home": "Hull City",
+        "away": "Tottenham Hotspur",
+        "source": "soccer_schedule.json",
+        "observed_at_utc": "2026-12-14T09:13:00+00:00"
+      },
+      "revue": {
+        "home": "Hull",
+        "away": "Spurs",
+        "models_available": 3,
+        "bookmaker_prices_verified_live": false
+      },
+      "identical_names": false,
+      "id_and_kickoff_verified": true,
+      "model_output_parity_verified": false
+    },
+    {
+      "key": "SERIEA:401874783",
+      "league": "SERIEA",
+      "event_id": "401874783",
+      "kickoff_utc": "2026-12-14T19:45:00+00:00",
+      "original": {
+        "home": "Juventus",
+        "away": "Monza",
+        "source": "soccer_schedule.json",
+        "observed_at_utc": "2026-12-14T09:13:00+00:00"
+      },
+      "revue": {
+        "home": "Juventus",
+        "away": "Monza",
         "models_available": 3,
         "bookmaker_prices_verified_live": false
       },
@@ -605,28 +795,29 @@
       "model_output_parity_verified": false
     }
   ],
-  "original_nhl_best_bets_reported": 7,
+  "original_nhl_best_bets_reported": 9,
   "nhl_same_market_model_comparisons": 7,
   "nhl_model_comparison_outcomes": {
-    "compared": 7
+    "compared": 7,
+    "unsupported_market_spread_or_prop": 2
   },
-  "nhl_mean_abs_probability_difference_pp": 12.49,
+  "nhl_mean_abs_probability_difference_pp": 11.01,
   "nhl_source_vs_revue": [
     {
       "league": "NHL",
-      "key": "NHL:2026020485",
-      "kickoff_utc": "2026-12-08T02:00:00+00:00",
-      "home": "VAN",
-      "away": "WSH",
+      "key": "NHL:2026020535",
+      "kickoff_utc": "2026-12-15T03:00:00+00:00",
+      "home": "SJS",
+      "away": "VAN",
       "market": "moneyline_including_overtime",
-      "side": "home",
+      "side": "away",
       "line": null,
-      "original_probability": 0.451,
-      "revue_probability": 0.215,
-      "difference_revue_minus_original_pp": -23.6,
+      "original_probability": 0.436,
+      "revue_probability": 0.259,
+      "difference_revue_minus_original_pp": -17.7,
       "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-06T23:24:21.445480+00:00",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-13T22:53:21.601476+00:00",
       "same_scheduled_fixture_and_market": true,
       "identical_features_verified": false,
       "identical_model_configuration_verified": false,
@@ -635,19 +826,19 @@
     },
     {
       "league": "NHL",
-      "key": "NHL:2026020484",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "home": "NYR",
-      "away": "NJD",
+      "key": "NHL:2026020534",
+      "kickoff_utc": "2026-12-15T02:00:00+00:00",
+      "home": "COL",
+      "away": "UTA",
       "market": "moneyline_including_overtime",
-      "side": "home",
+      "side": "away",
       "line": null,
-      "original_probability": 0.516,
-      "revue_probability": 0.348,
-      "difference_revue_minus_original_pp": -16.8,
+      "original_probability": 0.47,
+      "revue_probability": 0.322,
+      "difference_revue_minus_original_pp": -14.8,
       "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-06T23:24:21.445480+00:00",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-13T22:53:21.601476+00:00",
       "same_scheduled_fixture_and_market": true,
       "identical_features_verified": false,
       "identical_model_configuration_verified": false,
@@ -656,61 +847,19 @@
     },
     {
       "league": "NHL",
-      "key": "NHL:2026020482",
-      "kickoff_utc": "2026-12-07T18:00:00+00:00",
-      "home": "NYI",
-      "away": "COL",
-      "market": "moneyline_including_overtime",
-      "side": "home",
-      "line": null,
-      "original_probability": 0.496,
-      "revue_probability": 0.369,
-      "difference_revue_minus_original_pp": -12.7,
-      "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-06T23:24:21.445480+00:00",
-      "same_scheduled_fixture_and_market": true,
-      "identical_features_verified": false,
-      "identical_model_configuration_verified": false,
-      "source_quote_is_french_live_verified": false,
-      "calibration_verified": false
-    },
-    {
-      "league": "NHL",
-      "key": "NHL:2026020482",
-      "kickoff_utc": "2026-12-07T18:00:00+00:00",
-      "home": "NYI",
-      "away": "COL",
-      "market": "full_game_total",
-      "side": "under",
-      "line": 6.5,
-      "original_probability": 0.56,
-      "revue_probability": 0.5993,
-      "difference_revue_minus_original_pp": 3.93,
-      "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-07T15:42:02.073656+00:00",
-      "same_scheduled_fixture_and_market": true,
-      "identical_features_verified": false,
-      "identical_model_configuration_verified": false,
-      "source_quote_is_french_live_verified": false,
-      "calibration_verified": false
-    },
-    {
-      "league": "NHL",
-      "key": "NHL:2026020483",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "home": "TBL",
-      "away": "CBJ",
+      "key": "NHL:2026020532",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
+      "home": "PHI",
+      "away": "FLA",
       "market": "full_game_total",
       "side": "under",
       "line": 5.5,
       "original_probability": 0.56,
-      "revue_probability": 0.4926,
-      "difference_revue_minus_original_pp": -6.74,
+      "revue_probability": 0.4819,
+      "difference_revue_minus_original_pp": -7.81,
       "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-07T15:42:02.073656+00:00",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-14T21:27:05.393074+00:00",
       "same_scheduled_fixture_and_market": true,
       "identical_features_verified": false,
       "identical_model_configuration_verified": false,
@@ -719,19 +868,19 @@
     },
     {
       "league": "NHL",
-      "key": "NHL:2026020484",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "home": "NYR",
-      "away": "NJD",
+      "key": "NHL:2026020533",
+      "kickoff_utc": "2026-12-15T00:30:00+00:00",
+      "home": "MTL",
+      "away": "EDM",
       "market": "full_game_total",
       "side": "under",
       "line": 6.5,
       "original_probability": 0.56,
-      "revue_probability": 0.5921,
-      "difference_revue_minus_original_pp": 3.21,
+      "revue_probability": 0.5832,
+      "difference_revue_minus_original_pp": 2.32,
       "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-07T15:42:02.073656+00:00",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-14T21:27:05.393074+00:00",
       "same_scheduled_fixture_and_market": true,
       "identical_features_verified": false,
       "identical_model_configuration_verified": false,
@@ -740,19 +889,61 @@
     },
     {
       "league": "NHL",
-      "key": "NHL:2026020485",
-      "kickoff_utc": "2026-12-08T02:00:00+00:00",
-      "home": "VAN",
-      "away": "WSH",
+      "key": "NHL:2026020534",
+      "kickoff_utc": "2026-12-15T02:00:00+00:00",
+      "home": "COL",
+      "away": "UTA",
       "market": "full_game_total",
       "side": "under",
       "line": 6.5,
       "original_probability": 0.56,
-      "revue_probability": 0.3553,
-      "difference_revue_minus_original_pp": -20.47,
+      "revue_probability": 0.4757,
+      "difference_revue_minus_original_pp": -8.43,
       "status": "compared",
-      "original_observed_at_utc": "2026-12-07T16:57:54.134389+00:00",
-      "revue_observed_at_utc": "2026-12-07T15:42:02.073656+00:00",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-14T21:27:05.393074+00:00",
+      "same_scheduled_fixture_and_market": true,
+      "identical_features_verified": false,
+      "identical_model_configuration_verified": false,
+      "source_quote_is_french_live_verified": false,
+      "calibration_verified": false
+    },
+    {
+      "league": "NHL",
+      "key": "NHL:2026020535",
+      "kickoff_utc": "2026-12-15T03:00:00+00:00",
+      "home": "SJS",
+      "away": "VAN",
+      "market": "full_game_total",
+      "side": "under",
+      "line": 6.5,
+      "original_probability": 0.56,
+      "revue_probability": 0.4498,
+      "difference_revue_minus_original_pp": -11.02,
+      "status": "compared",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-14T21:27:05.393074+00:00",
+      "same_scheduled_fixture_and_market": true,
+      "identical_features_verified": false,
+      "identical_model_configuration_verified": false,
+      "source_quote_is_french_live_verified": false,
+      "calibration_verified": false
+    },
+    {
+      "league": "NHL",
+      "key": "NHL:2026020532",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
+      "home": "PHI",
+      "away": "FLA",
+      "market": "moneyline_including_overtime",
+      "side": "home",
+      "line": null,
+      "original_probability": 0.52,
+      "revue_probability": 0.37,
+      "difference_revue_minus_original_pp": -15.0,
+      "status": "compared",
+      "original_observed_at_utc": "2026-12-14T22:32:40.310811+00:00",
+      "revue_observed_at_utc": "2026-12-13T22:53:21.601476+00:00",
       "same_scheduled_fixture_and_market": true,
       "identical_features_verified": false,
       "identical_model_configuration_verified": false,
@@ -766,12 +957,12 @@
   "reference_historic_lock_timing": {
     "status": "observed",
     "original_source_basis": "all locks (including picks locked after the game started)",
-    "observed_classified_total": 7816,
-    "pre_start_recorded": 4819,
+    "observed_classified_total": 8149,
+    "pre_start_recorded": 5126,
     "locked_after_start_included": 222,
-    "unknown_lock_timing_included": 2775,
-    "pre_start_fraction_pct": 61.66,
-    "non_pre_match_proven_or_unknown": 2997,
+    "unknown_lock_timing_included": 2801,
+    "pre_start_fraction_pct": 62.9,
+    "non_pre_match_proven_or_unknown": 3023,
     "may_not_be_claimed_as_reproducible_roi": true,
     "note": "Original source figures count all locks, including late and unknown lock times. Do not compare published overall returns to Revue's verified pre-match paper ledger."
   }
