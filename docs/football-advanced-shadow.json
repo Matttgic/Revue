@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-14T18:27:16.455176+00:00",
+  "generated_at_utc": "2026-12-14T21:28:53.119213+00:00",
   "status": "shadow_experimental_never_auto_bet",
   "licensed_advanced_features": {
     "status": "no_authorized_source",
@@ -13,39 +13,7 @@
   "competitions": {
     "PL": {
       "name": "Premier League",
-      "games": [
-        {
-          "event_id": "401879205",
-          "home": "Hull",
-          "away": "Spurs",
-          "start_utc": "2026-12-14T20:00:00+00:00",
-          "league": "PL",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 8
-          },
-          "probabilities": {
-            "home_win_90": 0.31661,
-            "draw_90": 0.29947,
-            "away_win_90": 0.38392,
-            "over_2_5": 0.39913
-          },
-          "expected_score": {
-            "home": 1.053,
-            "away": 1.229
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-12-06T04:09:47.480280+00:00",
-            "away": "2026-12-07T04:41:25.522285+00:00"
-          }
-        }
-      ],
+      "games": [],
       "evaluation": {
         "status": "small_historical_score_backtest",
         "n": 29,
@@ -64,39 +32,7 @@
     },
     "LALIGA": {
       "name": "La Liga",
-      "games": [
-        {
-          "event_id": "401882772",
-          "home": "Espanyol",
-          "away": "Celta Vigo",
-          "start_utc": "2026-12-14T20:00:00+00:00",
-          "league": "LALIGA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 6,
-            "away": 6
-          },
-          "probabilities": {
-            "home_win_90": 0.50051,
-            "draw_90": 0.29494,
-            "away_win_90": 0.20455,
-            "over_2_5": 0.3483
-          },
-          "expected_score": {
-            "home": 1.362,
-            "away": 0.73
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-12-05T08:38:34.775626+00:00",
-            "away": "2026-12-06T09:39:38.097322+00:00"
-          }
-        }
-      ],
+      "games": [],
       "evaluation": {
         "status": "small_historical_score_backtest",
         "n": 22,
@@ -115,52 +51,20 @@
     },
     "SERIEA": {
       "name": "Serie A",
-      "games": [
-        {
-          "event_id": "401874783",
-          "home": "Juventus",
-          "away": "Monza",
-          "start_utc": "2026-12-14T19:45:00+00:00",
-          "league": "SERIEA",
-          "model": "advanced_shadow_v1",
-          "training_games": {
-            "home": 7,
-            "away": 8
-          },
-          "probabilities": {
-            "home_win_90": 0.56079,
-            "draw_90": 0.21784,
-            "away_win_90": 0.22137,
-            "over_2_5": 0.64306
-          },
-          "expected_score": {
-            "home": 2.112,
-            "away": 1.201
-          },
-          "xg_used": false,
-          "espn_stats_used": true,
-          "status": "shadow_non_calibre",
-          "odds": null,
-          "espn_stats_source": "ESPN observed boxscore stats; not xG/Opta",
-          "espn_features_published_at": {
-            "home": "2026-12-07T07:42:11.038081+00:00",
-            "away": "2026-12-06T04:09:47.480280+00:00"
-          }
-        }
-      ],
+      "games": [],
       "evaluation": {
         "status": "small_historical_score_backtest",
-        "n": 28,
+        "n": 29,
         "licensed_features_used_in_backtest": 0,
         "shadow": {
-          "brier": 0.62893,
-          "logloss": 1.04733
+          "brier": 0.62471,
+          "logloss": 1.04091
         },
         "baseline": {
-          "brier": 0.63123,
-          "logloss": 1.05296
+          "brier": 0.6281,
+          "logloss": 1.04774
         },
-        "shadow_brier_delta_vs_baseline": -0.0023,
+        "shadow_brier_delta_vs_baseline": -0.00339,
         "interpretation": "Negative delta favors shadow, but this is NOT proof of value against bookmakers."
       }
     },
