@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-15T02:57:57.693546+00:00",
+  "generated_at_utc": "2026-12-15T05:28:41.413275+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -15,40 +15,6 @@
   "leagues": {
     "NBA": {
       "games": [
-        {
-          "event_id": "401910114",
-          "league": "NBA",
-          "home": "Lakers",
-          "away": "Pelicans",
-          "start_utc": "2026-12-15T03:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "shadow_non_calibre",
-          "training_games": {
-            "home": 11,
-            "away": 14
-          },
-          "probabilities": {
-            "home_win": 0.63068,
-            "away_win": 0.36932
-          },
-          "components": {
-            "monte_carlo": 0.60677,
-            "bayes": 0.62711,
-            "elo": 0.68371,
-            "weights": {
-              "monte_carlo": 0.52,
-              "bayes": 0.23,
-              "elo": 0.25
-            },
-            "iterations": 768,
-            "method": "deterministic_independent_gaussian_points"
-          },
-          "expected_score": {
-            "home": 113.89,
-            "away": 111.37
-          },
-          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
-        },
         {
           "event_id": "401910115",
           "league": "NBA",
@@ -664,23 +630,23 @@
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 88,
+        "n": 95,
         "scores": {
           "baseline": {
-            "brier_binary": 0.254,
-            "logloss_binary": 0.70098
+            "brier_binary": 0.2522,
+            "logloss_binary": 0.69737
           },
           "previous_shadow": {
-            "brier_binary": 0.24916,
-            "logloss_binary": 0.69117
+            "brier_binary": 0.24742,
+            "logloss_binary": 0.68765
           },
           "ensemble": {
-            "brier_binary": 0.2465,
-            "logloss_binary": 0.68592
+            "brier_binary": 0.24488,
+            "logloss_binary": 0.68264
           }
         },
-        "delta_brier_vs_baseline": -0.0075,
-        "delta_brier_vs_previous_shadow": -0.00266,
+        "delta_brier_vs_baseline": -0.00732,
+        "delta_brier_vs_previous_shadow": -0.00254,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -693,36 +659,6 @@
     },
     "NCAAB": {
       "games": [
-        {
-          "event_id": "401921730",
-          "league": "NCAAB",
-          "home": "Stanford",
-          "away": "N Colorado",
-          "start_utc": "2026-12-15T03:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 0,
-            "away": 1
-          },
-          "probabilities": null,
-          "components": null
-        },
-        {
-          "event_id": "401921737",
-          "league": "NCAAB",
-          "home": "Oregon St",
-          "away": "Arizona St",
-          "start_utc": "2026-12-15T03:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 0,
-            "away": 1
-          },
-          "probabilities": null,
-          "components": null
-        },
         {
           "event_id": "401909570",
           "league": "NCAAB",
@@ -1014,23 +950,23 @@
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 77,
+        "n": 78,
         "scores": {
           "baseline": {
-            "brier_binary": 0.2285,
-            "logloss_binary": 0.64904
+            "brier_binary": 0.2283,
+            "logloss_binary": 0.64865
           },
           "previous_shadow": {
-            "brier_binary": 0.23086,
-            "logloss_binary": 0.65431
+            "brier_binary": 0.23079,
+            "logloss_binary": 0.65416
           },
           "ensemble": {
-            "brier_binary": 0.22972,
-            "logloss_binary": 0.65209
+            "brier_binary": 0.22933,
+            "logloss_binary": 0.65132
           }
         },
-        "delta_brier_vs_baseline": 0.00122,
-        "delta_brier_vs_previous_shadow": -0.00114,
+        "delta_brier_vs_baseline": 0.00103,
+        "delta_brier_vs_previous_shadow": -0.00146,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
