@@ -1,6 +1,6 @@
 {
   "version": "revue_phase13_model_evaluation_v1",
-  "generated_at_utc": "2026-12-15T04:56:13.209471+00:00",
+  "generated_at_utc": "2026-12-15T10:58:57.827406+00:00",
   "status": "research_only_awaiting_prospective_evidence",
   "protocol": {
     "prospective_only": true,
@@ -23,8 +23,8 @@
   },
   "metrics": {
     "locked": 1145,
-    "settled": 985,
-    "distinct_settled_fixtures": 851,
+    "settled": 986,
+    "distinct_settled_fixtures": 852,
     "paired_comparisons": 3,
     "paired_observation_overlap_not_independent": 201
   },
@@ -676,15 +676,15 @@
     "NBA::revue_nba_espn_previous_standings_prior_v1": {
       "league": "NBA",
       "model_id": "revue_nba_espn_previous_standings_prior_v1",
-      "settled": 419,
+      "settled": 420,
       "frozen_locked": 436,
       "raw": {
-        "n": 419,
-        "brier": 0.450003,
-        "logloss": 0.641259
+        "n": 420,
+        "brier": 0.449381,
+        "logloss": 0.640607
       },
       "uniform_reference_same_matches": {
-        "n": 419,
+        "n": 420,
         "brier": 0.5,
         "logloss": 0.693147
       },
@@ -716,9 +716,9 @@
             {
               "lower": 0.6,
               "upper": 0.8,
-              "n": 150,
-              "mean_predicted": 0.67597,
-              "observed_rate": 0.68
+              "n": 151,
+              "mean_predicted": 0.67608,
+              "observed_rate": 0.68212
             },
             {
               "lower": 0.8,
@@ -742,9 +742,9 @@
             {
               "lower": 0.2,
               "upper": 0.4,
-              "n": 150,
-              "mean_predicted": 0.32403,
-              "observed_rate": 0.32
+              "n": 151,
+              "mean_predicted": 0.32392,
+              "observed_rate": 0.31788
             },
             {
               "lower": 0.4,
@@ -774,7 +774,7 @@
         "training_required": 100,
         "holdout_required": 40,
         "training_n": 100,
-        "holdout_n": 312,
+        "holdout_n": 313,
         "training_cutoff_utc": "2026-10-29T06:57:01.290920+00:00",
         "frozen_temperature": 0.65,
         "temperature_candidates": [
@@ -788,22 +788,22 @@
         ],
         "holdout": {
           "raw": {
-            "n": 312,
-            "brier": 0.451642,
-            "logloss": 0.643188
+            "n": 313,
+            "brier": 0.450803,
+            "logloss": 0.642306
           },
           "temperature_scaled": {
-            "n": 312,
-            "brier": 0.456296,
-            "logloss": 0.650019
+            "n": 313,
+            "brier": 0.455155,
+            "logloss": 0.648747
           },
           "uniform_reference": {
-            "n": 312,
+            "n": 313,
             "brier": 0.5,
             "logloss": 0.693147
           },
-          "brier_delta_scaled_minus_raw": 0.004654,
-          "logloss_delta_scaled_minus_raw": 0.006831
+          "brier_delta_scaled_minus_raw": 0.004352,
+          "logloss_delta_scaled_minus_raw": 0.006441
         },
         "status": "holdout_exploratory_not_better"
       },
@@ -1471,29 +1471,29 @@
   ],
   "NHL": {
     "locked": 481,
-    "settled": 464,
-    "paired_settled": 446,
+    "settled": 465,
+    "paired_settled": 447,
     "reference_score": {
-      "n": 464,
-      "brier": 0.478404,
-      "logloss": 0.672489
+      "n": 465,
+      "brier": 0.479543,
+      "logloss": 0.673705
     },
     "paired": {
-      "games": 446,
+      "games": 447,
       "reference": {
-        "n": 446,
-        "brier": 0.479732,
-        "logloss": 0.674302
+        "n": 447,
+        "brier": 0.480914,
+        "logloss": 0.675563
       },
       "candidate": {
-        "n": 446,
-        "brier": 0.475588,
-        "logloss": 0.668886
+        "n": 447,
+        "brier": 0.47671,
+        "logloss": 0.670075
       },
       "comparison_validated": true,
-      "delta_brier_candidate_minus_reference": -0.004144
+      "delta_brier_candidate_minus_reference": -0.004204
     },
-    "native_binary_scalar_brier": 0.239202,
+    "native_binary_scalar_brier": 0.239772,
     "separate_official_NHL_source": true,
     "original_sql_parity_proven": false,
     "automatically_deployed": false
