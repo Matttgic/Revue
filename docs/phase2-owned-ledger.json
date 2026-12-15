@@ -68803,13 +68803,30 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-15T05:36:59.280295+00:00",
+      "home_score": 111,
+      "away_score": 103,
+      "result": "home",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.16508258,
+          "log_loss": 0.3386947
+        },
+        "own_elo": {
+          "brier": 0.16354208,
+          "log_loss": 0.3368112
+        },
+        "advanced_team": {
+          "brier": 0.224879,
+          "log_loss": 0.40844956
+        },
+        "montecarlo_bayes": {
+          "brier": 0.22384741,
+          "log_loss": 0.40729178
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -92580,6 +92597,23 @@
       "home_after": 1534.42,
       "away_after": 1478.71,
       "observed_home_outcome": 1
+    },
+    "NBA:401910114": {
+      "key": "NBA:401910114",
+      "league": "NBA",
+      "event_id": "401910114",
+      "home": "Lakers",
+      "away": "Pelicans",
+      "start_utc": "2026-12-15T03:00:00+00:00",
+      "observed_at_utc": "2026-12-15T05:36:59.280295+00:00",
+      "home_score": 111,
+      "away_score": 103,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1576.54,
+      "away_before": 1427.5,
+      "home_after": 1583.69,
+      "away_after": 1420.35,
+      "observed_home_outcome": 1
     }
   },
   "elo_ratings": {
@@ -92612,8 +92646,8 @@
       "Nets": 1456.84,
       "Knicks": 1503.3,
       "Jazz": 1436.33,
-      "Lakers": 1576.54,
-      "Pelicans": 1427.5,
+      "Lakers": 1583.69,
+      "Pelicans": 1420.35,
       "Grizzlies": 1574.91
     },
     "MLB": {
@@ -93010,5 +93044,5 @@
       "CA Baptist": 1488.0
     }
   },
-  "updated_at_utc": "2026-12-15T04:58:55.345648+00:00"
+  "updated_at_utc": "2026-12-15T05:37:17.695359+00:00"
 }
