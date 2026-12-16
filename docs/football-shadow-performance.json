@@ -1,13 +1,13 @@
 {
-  "generated_at_utc": "2026-12-15T22:00:31.010022+00:00",
+  "generated_at_utc": "2026-12-16T01:00:02.115198+00:00",
   "status": "prospective_football_score_audit_only",
   "source": "ESPN final scores; only verified pre-match frozen predictions",
   "prediction_source": "Revue independent baseline and shadow model",
   "performance": {
     "ALL": {
-      "n_recorded": 444,
+      "n_recorded": 447,
       "n_settled": 441,
-      "n_pending": 3,
+      "n_pending": 6,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
@@ -21,27 +21,44 @@
       },
       "brier_delta_candidate_minus_baseline": -0.00175
     },
-    "PL": {
-      "n_recorded": 100,
-      "n_settled": 99,
+    "LALIGA": {
+      "n_recorded": 92,
+      "n_settled": 91,
       "n_pending": 1,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
-          "brier": 0.638855,
-          "logloss": 1.058512
+          "brier": 0.613798,
+          "logloss": 1.026139
         },
         "shadow_metrics": {
-          "brier": 0.636461,
-          "logloss": 1.054845
+          "brier": 0.607421,
+          "logloss": 1.016292
         }
       },
-      "brier_delta_candidate_minus_baseline": -0.002394
+      "brier_delta_candidate_minus_baseline": -0.006377
+    },
+    "BUNDESLIGA": {
+      "n_recorded": 73,
+      "n_settled": 72,
+      "n_pending": 1,
+      "n_invalid": 0,
+      "scores": {
+        "baseline_metrics": {
+          "brier": 0.642919,
+          "logloss": 1.058537
+        },
+        "shadow_metrics": {
+          "brier": 0.64574,
+          "logloss": 1.061509
+        }
+      },
+      "brier_delta_candidate_minus_baseline": 0.002821
     },
     "SERIEA": {
-      "n_recorded": 100,
+      "n_recorded": 102,
       "n_settled": 100,
-      "n_pending": 0,
+      "n_pending": 2,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
@@ -72,44 +89,27 @@
       },
       "brier_delta_candidate_minus_baseline": 0.000586
     },
-    "BUNDESLIGA": {
-      "n_recorded": 72,
-      "n_settled": 72,
-      "n_pending": 0,
-      "n_invalid": 0,
-      "scores": {
-        "baseline_metrics": {
-          "brier": 0.642919,
-          "logloss": 1.058537
-        },
-        "shadow_metrics": {
-          "brier": 0.64574,
-          "logloss": 1.061509
-        }
-      },
-      "brier_delta_candidate_minus_baseline": 0.002821
-    },
-    "LALIGA": {
-      "n_recorded": 92,
-      "n_settled": 91,
+    "PL": {
+      "n_recorded": 100,
+      "n_settled": 99,
       "n_pending": 1,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
-          "brier": 0.613798,
-          "logloss": 1.026139
+          "brier": 0.638855,
+          "logloss": 1.058512
         },
         "shadow_metrics": {
-          "brier": 0.607421,
-          "logloss": 1.016292
+          "brier": 0.636461,
+          "logloss": 1.054845
         }
       },
-      "brier_delta_candidate_minus_baseline": -0.006377
+      "brier_delta_candidate_minus_baseline": -0.002394
     },
     "WITH_ESPN_SHOTS": {
-      "n_recorded": 410,
+      "n_recorded": 413,
       "n_settled": 407,
-      "n_pending": 3,
+      "n_pending": 6,
       "n_invalid": 0,
       "scores": {
         "baseline_metrics": {
