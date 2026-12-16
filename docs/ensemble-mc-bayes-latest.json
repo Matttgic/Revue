@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-16T06:30:59.897678+00:00",
+  "generated_at_utc": "2026-12-16T08:08:39.290154+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -970,23 +970,23 @@
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 88,
+        "n": 89,
         "scores": {
           "baseline": {
-            "brier_binary": 0.254,
-            "logloss_binary": 0.7012
+            "brier_binary": 0.25451,
+            "logloss_binary": 0.70221
           },
           "previous_shadow": {
-            "brier_binary": 0.24856,
-            "logloss_binary": 0.69007
+            "brier_binary": 0.24903,
+            "logloss_binary": 0.69101
           },
           "ensemble": {
-            "brier_binary": 0.24586,
-            "logloss_binary": 0.68472
+            "brier_binary": 0.24626,
+            "logloss_binary": 0.68554
           }
         },
-        "delta_brier_vs_baseline": -0.00814,
-        "delta_brier_vs_previous_shadow": -0.0027,
+        "delta_brier_vs_baseline": -0.00825,
+        "delta_brier_vs_previous_shadow": -0.00277,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -1073,7 +1073,7 @@
             "method": "deterministic_independent_gaussian_points"
           },
           "expected_score": {
-            "home": 79.79,
+            "home": 79.8,
             "away": 75.19
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
@@ -1132,7 +1132,7 @@
           "model": "mc_bayes_elo_shadow_v1",
           "status": "insufficient_history",
           "training_games": {
-            "home": 8,
+            "home": 9,
             "away": 1
           },
           "probabilities": null,
