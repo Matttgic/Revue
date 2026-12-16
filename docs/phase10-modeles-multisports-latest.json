@@ -1,8 +1,8 @@
 {
   "version": "revue_phase10_multisport_model_candidates_v1",
   "status": "shadow_research_only_unvalidated",
-  "generated_at_utc": "2026-12-16T01:01:11.910905+00:00",
-  "fixture_inventory_source_at_utc": "2026-12-15T15:03:07.297994+00:00",
+  "generated_at_utc": "2026-12-16T02:58:24.446590+00:00",
+  "fixture_inventory_source_at_utc": "2026-12-16T01:01:11.957938+00:00",
   "models": [
     {
       "event_id": "401910116",
@@ -311,17 +311,163 @@
         "previous_standings": "2026-12-16T01:00:01.475427+00:00"
       },
       "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401910130",
+      "league": "NBA",
+      "home": "Pacers",
+      "away": "Trail Blazers",
+      "start_utc": "2026-12-18T00:00:00+00:00",
+      "model_id": "revue_nba_espn_previous_standings_prior_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win": 0.47743,
+        "away_win": 0.52257
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "previous_standings": "2026-12-16T01:00:01.475427+00:00"
+      },
+      "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401910131",
+      "league": "NBA",
+      "home": "76ers",
+      "away": "Mavericks",
+      "start_utc": "2026-12-18T00:00:00+00:00",
+      "model_id": "revue_nba_espn_previous_standings_prior_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win": 0.55291,
+        "away_win": 0.44709
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "previous_standings": "2026-12-16T01:00:01.475427+00:00"
+      },
+      "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401910132",
+      "league": "NBA",
+      "home": "Nuggets",
+      "away": "Hawks",
+      "start_utc": "2026-12-18T02:00:00+00:00",
+      "model_id": "revue_nba_espn_previous_standings_prior_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win": 0.52732,
+        "away_win": 0.47268
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "previous_standings": "2026-12-16T01:00:01.475427+00:00"
+      },
+      "method": "ESPN prior-season standings with early-season regression; no confirmed lineups"
+    },
+    {
+      "event_id": "401875016",
+      "league": "SERIEA",
+      "home": "Frosinone",
+      "away": "Lazio",
+      "start_utc": "2026-12-18T17:30:00+00:00",
+      "model_id": "revue_football_espn_shots_log_pool_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win_90": 0.363869,
+        "draw_90": 0.200941,
+        "away_win_90": 0.43519,
+        "over_2_5": 0.806545
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "multisports": "2026-12-16T00:59:57.750894+00:00",
+        "espn_shots_shadow": "2026-12-16T01:00:01.879587+00:00"
+      },
+      "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
+      "model_disagreement_tv": 0.01662
+    },
+    {
+      "event_id": "401884700",
+      "league": "BUNDESLIGA",
+      "home": "Bayern",
+      "away": "Bremen",
+      "start_utc": "2026-12-18T19:30:00+00:00",
+      "model_id": "revue_football_espn_shots_log_pool_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win_90": 0.425556,
+        "draw_90": 0.247268,
+        "away_win_90": 0.327176,
+        "over_2_5": 0.583573
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "multisports": "2026-12-16T00:59:57.750894+00:00",
+        "espn_shots_shadow": "2026-12-16T01:00:01.879587+00:00"
+      },
+      "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
+      "model_disagreement_tv": 0.0101
+    },
+    {
+      "event_id": "401874996",
+      "league": "SERIEA",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "start_utc": "2026-12-18T19:45:00+00:00",
+      "model_id": "revue_football_espn_shots_log_pool_v1",
+      "status": "shadow_research_only_unvalidated",
+      "probabilities": {
+        "home_win_90": 0.215279,
+        "draw_90": 0.188981,
+        "away_win_90": 0.59574,
+        "over_2_5": 0.714664
+      },
+      "calibrated": false,
+      "source_sql_parity": false,
+      "bookable_price_verified": false,
+      "EV": null,
+      "betting_recommendation": null,
+      "inputs_observed_utc": {
+        "multisports": "2026-12-16T00:59:57.750894+00:00",
+        "espn_shots_shadow": "2026-12-16T01:00:01.879587+00:00"
+      },
+      "method": "Correlated ESPN score/shot feature models, geometric pool 45/55, requires >=3 team-history matches; not Opta xG",
+      "model_disagreement_tv": 0.04224
     }
   ],
   "metrics": {
-    "candidates": 14,
-    "events_covered": 14,
+    "candidates": 20,
+    "events_covered": 20,
     "models_by_league": {
-      "NBA": 14
+      "NBA": 17,
+      "SERIEA": 2,
+      "BUNDESLIGA": 1
     },
     "decisions": {
-      "not_pregame_20m": 1,
-      "nba_advanced_prior_mode_unverified": 14
+      "nba_advanced_prior_mode_unverified": 17,
+      "football_correlated_research_pool": 3
     }
   },
   "calibrated": false,
