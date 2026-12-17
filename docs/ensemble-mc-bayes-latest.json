@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-17T01:33:14.620391+00:00",
+  "generated_at_utc": "2026-12-17T04:32:39.602069+00:00",
   "status": "experimental_no_bets",
   "source": "ESPN cached results; generated Revue model coefficients",
   "parameters": {
@@ -15,40 +15,6 @@
   "leagues": {
     "NBA": {
       "games": [
-        {
-          "event_id": "401910129",
-          "league": "NBA",
-          "home": "Timberwolves",
-          "away": "Lakers",
-          "start_utc": "2026-12-17T02:30:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "shadow_non_calibre",
-          "training_games": {
-            "home": 14,
-            "away": 11
-          },
-          "probabilities": {
-            "home_win": 0.58042,
-            "away_win": 0.41958
-          },
-          "components": {
-            "monte_carlo": 0.55729,
-            "bayes": 0.57656,
-            "elo": 0.63209,
-            "weights": {
-              "monte_carlo": 0.52,
-              "bayes": 0.23,
-              "elo": 0.25
-            },
-            "iterations": 768,
-            "method": "deterministic_independent_gaussian_points"
-          },
-          "expected_score": {
-            "home": 111.92,
-            "away": 109.99
-          },
-          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
-        },
         {
           "event_id": "401910130",
           "league": "NBA",
@@ -660,27 +626,61 @@
             "away": 111.69
           },
           "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
+        },
+        {
+          "event_id": "401910148",
+          "league": "NBA",
+          "home": "Nuggets",
+          "away": "Lakers",
+          "start_utc": "2026-12-20T02:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "shadow_non_calibre",
+          "training_games": {
+            "home": 13,
+            "away": 11
+          },
+          "probabilities": {
+            "home_win": 0.50199,
+            "away_win": 0.49801
+          },
+          "components": {
+            "monte_carlo": 0.47656,
+            "bayes": 0.5011,
+            "elo": 0.55571,
+            "weights": {
+              "monte_carlo": 0.52,
+              "bayes": 0.23,
+              "elo": 0.25
+            },
+            "iterations": 768,
+            "method": "deterministic_independent_gaussian_points"
+          },
+          "expected_score": {
+            "home": 112.53,
+            "away": 112.86
+          },
+          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
         }
       ],
       "evaluation": {
         "status": "chronological_score_backtest_no_odds",
-        "n": 81,
+        "n": 93,
         "scores": {
           "baseline": {
-            "brier_binary": 0.25504,
-            "logloss_binary": 0.70323
+            "brier_binary": 0.25035,
+            "logloss_binary": 0.69382
           },
           "previous_shadow": {
-            "brier_binary": 0.2498,
-            "logloss_binary": 0.6926
+            "brier_binary": 0.2463,
+            "logloss_binary": 0.6856
           },
           "ensemble": {
-            "brier_binary": 0.24666,
-            "logloss_binary": 0.68635
+            "brier_binary": 0.24308,
+            "logloss_binary": 0.67909
           }
         },
-        "delta_brier_vs_baseline": -0.00838,
-        "delta_brier_vs_previous_shadow": -0.00314,
+        "delta_brier_vs_baseline": -0.00727,
+        "delta_brier_vs_previous_shadow": -0.00322,
         "warning": "Small sample, same hyperparameters across sports. No ROI/CLV, no automatic promotion."
       }
     },
@@ -693,55 +693,6 @@
     },
     "NCAAB": {
       "games": [
-        {
-          "event_id": "401906873",
-          "league": "NCAAB",
-          "home": "Texas",
-          "away": "Memphis",
-          "start_utc": "2026-12-17T02:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "shadow_non_calibre",
-          "training_games": {
-            "home": 8,
-            "away": 5
-          },
-          "probabilities": {
-            "home_win": 0.63818,
-            "away_win": 0.36182
-          },
-          "components": {
-            "monte_carlo": 0.64062,
-            "bayes": 0.61886,
-            "elo": 0.65086,
-            "weights": {
-              "monte_carlo": 0.52,
-              "bayes": 0.23,
-              "elo": 0.25
-            },
-            "iterations": 768,
-            "method": "deterministic_independent_gaussian_points"
-          },
-          "expected_score": {
-            "home": 79.5,
-            "away": 75.47
-          },
-          "notes": "Independent research: score-only Monte Carlo, Beta(8,8), Elo. No confirmed injury/pitcher/quarterback data."
-        },
-        {
-          "event_id": "401918953",
-          "league": "NCAAB",
-          "home": "Louisville",
-          "away": "Long Island",
-          "start_utc": "2026-12-17T02:00:00+00:00",
-          "model": "mc_bayes_elo_shadow_v1",
-          "status": "insufficient_history",
-          "training_games": {
-            "home": 9,
-            "away": 0
-          },
-          "probabilities": null,
-          "components": null
-        },
         {
           "event_id": "401920813",
           "league": "NCAAB",
@@ -1031,6 +982,21 @@
           "training_games": {
             "home": 0,
             "away": 3
+          },
+          "probabilities": null,
+          "components": null
+        },
+        {
+          "event_id": "401921677",
+          "league": "NCAAB",
+          "home": "San Diego St",
+          "away": "BYU",
+          "start_utc": "2026-12-20T03:00:00+00:00",
+          "model": "mc_bayes_elo_shadow_v1",
+          "status": "insufficient_history",
+          "training_games": {
+            "home": 1,
+            "away": 10
           },
           "probabilities": null,
           "components": null
