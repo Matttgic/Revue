@@ -1,6 +1,6 @@
 {
   "version": "revue_phase11_source_quality_v1",
-  "generated_at_utc": "2026-12-17T07:29:41.236516+00:00",
+  "generated_at_utc": "2026-12-17T18:32:14.704153+00:00",
   "status": "input_gates_verified_missing_original_model_sources",
   "sports": {
     "NBA": {
@@ -12,8 +12,8 @@
       "original_sql_parity_proven": false
     },
     "NHL": {
-      "goalie_observations": 9,
-      "both_sides_confirmed_by_ESPN": 0,
+      "goalie_observations": 18,
+      "both_sides_confirmed_by_ESPN": 3,
       "actual_starters_verified": false,
       "missing": [
         "actual_starting_goalies_independently_confirmed",
@@ -47,15 +47,15 @@
   "NHL_espn_observations": {
     "source_report_valid": true,
     "source_age": {
-      "age_hours": 0.3,
+      "age_hours": 0.16,
       "status": "recent",
       "max_age_hours": 12
     },
     "future_nhl_fixtures": 19,
-    "matched_upcoming_fixtures": 9,
-    "goalie_sides_confirmed_by_espn": 1,
-    "goalie_sides_projected_by_espn": 17,
-    "fixtures_with_both_espn_confirmed": 0,
+    "matched_upcoming_fixtures": 18,
+    "goalie_sides_confirmed_by_espn": 9,
+    "goalie_sides_projected_by_espn": 27,
+    "fixtures_with_both_espn_confirmed": 3,
     "actual_game_starts_independently_verified": 0,
     "used_in_prediction": false,
     "fixtures": [
@@ -64,10 +64,10 @@
         "event_id": "2026020551",
         "home": "BOS",
         "away": "STL",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Jeremy Swayman",
-          "status": "projected"
+          "status": "confirmed"
         },
         "away_goalie": {
           "name": "Joel Hofer",
@@ -83,16 +83,16 @@
         "event_id": "2026020552",
         "home": "TBL",
         "away": "CGY",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
-          "name": "Andrei Vasilevskiy",
-          "status": "projected"
+          "name": "Dennis Hildeby",
+          "status": "confirmed"
         },
         "away_goalie": {
           "name": "Dustin Wolf",
-          "status": "projected"
+          "status": "confirmed"
         },
-        "both_reported_confirmed": false,
+        "both_reported_confirmed": true,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
         "note": "ESPN status is observed provider wording, not a guarantee of actual starting lineup."
@@ -102,16 +102,16 @@
         "event_id": "2026020554",
         "home": "PIT",
         "away": "LAK",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Sergei Murashov",
-          "status": "projected"
+          "status": "confirmed"
         },
         "away_goalie": {
           "name": "Darcy Kuemper",
-          "status": "projected"
+          "status": "confirmed"
         },
-        "both_reported_confirmed": false,
+        "both_reported_confirmed": true,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
         "note": "ESPN status is observed provider wording, not a guarantee of actual starting lineup."
@@ -121,16 +121,16 @@
         "event_id": "2026020555",
         "home": "WSH",
         "away": "DET",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Logan Thompson",
-          "status": "projected"
+          "status": "confirmed"
         },
         "away_goalie": {
           "name": "Michal Postava",
           "status": "confirmed"
         },
-        "both_reported_confirmed": false,
+        "both_reported_confirmed": true,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
         "note": "ESPN status is observed provider wording, not a guarantee of actual starting lineup."
@@ -140,10 +140,10 @@
         "event_id": "2026020556",
         "home": "CBJ",
         "away": "SEA",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Cam Talbot",
-          "status": "projected"
+          "status": "confirmed"
         },
         "away_goalie": {
           "name": "Philipp Grubauer",
@@ -159,7 +159,7 @@
         "event_id": "2026020553",
         "home": "NJD",
         "away": "TOR",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Connor Hellebuyck",
           "status": "projected"
@@ -178,7 +178,7 @@
         "event_id": "2026020557",
         "home": "EDM",
         "away": "DAL",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Devon Levi",
           "status": "projected"
@@ -197,7 +197,7 @@
         "event_id": "2026020558",
         "home": "UTA",
         "away": "CAR",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Karel Vejmelka",
           "status": "projected"
@@ -216,7 +216,7 @@
         "event_id": "2026020560",
         "home": "OTT",
         "away": "CHI",
-        "source_observed_utc": "2026-12-17T07:11:49.973453+00:00",
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
         "home_goalie": {
           "name": "Linus Ullmark",
           "status": "projected"
@@ -235,9 +235,15 @@
         "event_id": "2026020561",
         "home": "NYR",
         "away": "NSH",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Joonas Korpisalo",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Juuse Saros",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -248,9 +254,15 @@
         "event_id": "2026020562",
         "home": "PHI",
         "away": "DET",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Joseph Woll",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Daniil Tarasov",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -261,9 +273,15 @@
         "event_id": "2026020563",
         "home": "PIT",
         "away": "SEA",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Arturs Silovs",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Joey Daccord",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -274,9 +292,15 @@
         "event_id": "2026020559",
         "home": "BUF",
         "away": "MTL",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Colten Ellis",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Jacob Fowler",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -287,9 +311,15 @@
         "event_id": "2026020564",
         "home": "MIN",
         "away": "ANA",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Filip Gustavsson",
+          "status": "confirmed"
+        },
+        "away_goalie": {
+          "name": "Ville Husso",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -300,9 +330,15 @@
         "event_id": "2026020565",
         "home": "COL",
         "away": "CAR",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Scott Wedgewood",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Brandon Bussi",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -326,9 +362,15 @@
         "event_id": "2026020567",
         "home": "NJD",
         "away": "BOS",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Connor Hellebuyck",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Jeremy Swayman",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -339,9 +381,15 @@
         "event_id": "2026020568",
         "home": "FLA",
         "away": "CGY",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Jacob Markstrom",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Dustin Wolf",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -352,9 +400,15 @@
         "event_id": "2026020569",
         "home": "EDM",
         "away": "UTA",
-        "source_observed_utc": null,
-        "home_goalie": null,
-        "away_goalie": null,
+        "source_observed_utc": "2026-12-17T18:22:48.347570+00:00",
+        "home_goalie": {
+          "name": "Devon Levi",
+          "status": "projected"
+        },
+        "away_goalie": {
+          "name": "Karel Vejmelka",
+          "status": "projected"
+        },
         "both_reported_confirmed": false,
         "source_ready_for_lineup_dependent_models": false,
         "probabilities_modified": false,
@@ -490,32 +544,32 @@
   },
   "freshness": {
     "goalies": {
-      "age_hours": 0.3,
+      "age_hours": 0.16,
       "status": "recent",
       "max_age_hours": 12
     },
     "nba": {
-      "age_hours": 13.26,
+      "age_hours": 3.99,
       "status": "recent",
       "max_age_hours": 48
     },
     "mlb": {
-      "age_hours": 875.46,
+      "age_hours": 886.51,
       "status": "stale",
       "max_age_hours": 48
     },
     "football": {
-      "age_hours": 0.45,
+      "age_hours": 0.47,
       "status": "recent",
       "max_age_hours": 48
     },
     "center": {
-      "age_hours": 1.71,
+      "age_hours": 1.23,
       "status": "recent",
       "max_age_hours": 12
     },
     "picks": {
-      "age_hours": 1.67,
+      "age_hours": 1.64,
       "status": "recent",
       "max_age_hours": 24
     }
