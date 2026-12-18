@@ -70714,13 +70714,22 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-18T23:34:20.189073+00:00",
+      "home_score": 1,
+      "away_score": 5,
+      "result": "away",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.27546974,
+          "log_loss": 0.5582667
+        },
+        "football_advanced": {
+          "brier": 0.22307455,
+          "log_loss": 0.487044
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -70760,13 +70769,22 @@
           }
         }
       },
-      "status": "pending",
-      "resolved_at_utc": null,
-      "home_score": null,
-      "away_score": null,
-      "result": null,
-      "score_source": null,
-      "model_scores": null,
+      "status": "settled",
+      "resolved_at_utc": "2026-12-18T23:34:20.189073+00:00",
+      "home_score": 2,
+      "away_score": 0,
+      "result": "home",
+      "score_source": "ESPN scoreboard",
+      "model_scores": {
+        "baseline": {
+          "brier": 0.49979669,
+          "log_loss": 0.85533084
+        },
+        "football_advanced": {
+          "brier": 0.49703652,
+          "log_loss": 0.85371507
+        }
+      },
       "real_bet": false,
       "stake_units": 0
     },
@@ -74804,6 +74822,658 @@
           "training_games": {
             "home": 7,
             "away": 7
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NFL:401873138": {
+      "event_id": "401873138",
+      "league": "NFL",
+      "home": "Vikings",
+      "away": "Lions",
+      "start_utc": "2026-12-21T01:20:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.5268,
+            0.4732
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 8
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.448760903,
+            0.551239097
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 9,
+            "away": 9
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.50437,
+            0.49563
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 8
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.48014,
+            0.51986
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 8
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910152": {
+      "event_id": "401910152",
+      "league": "NBA",
+      "home": "Cavaliers",
+      "away": "Jazz",
+      "start_utc": "2026-12-20T23:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.5219,
+            0.4781
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 14
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.539407432,
+            0.460592568
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 29,
+            "away": 30
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.50883,
+            0.49117
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 14
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.48247,
+            0.51753
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 14
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910153": {
+      "event_id": "401910153",
+      "league": "NBA",
+      "home": "Heat",
+      "away": "Kings",
+      "start_utc": "2026-12-20T23:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.7428,
+            0.2572
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 12
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.794487941,
+            0.205512059
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 29,
+            "away": 28
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.70247,
+            0.29753
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 12
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.68552,
+            0.31448
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 12
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910154": {
+      "event_id": "401910154",
+      "league": "NBA",
+      "home": "Hawks",
+      "away": "Thunder",
+      "start_utc": "2026-12-21T00:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.6476,
+            0.3524
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 12
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.608799563,
+            0.391200437
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 29,
+            "away": 29
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.59962,
+            0.40038
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 12
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.59234,
+            0.40766
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 12,
+            "away": 12
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910155": {
+      "event_id": "401910155",
+      "league": "NBA",
+      "home": "Pelicans",
+      "away": "Spurs",
+      "start_utc": "2026-12-21T00:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.3933,
+            0.6067
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 13,
+            "away": 15
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.224426029,
+            0.775573971
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 30,
+            "away": 33
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.42278,
+            0.57722
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 13,
+            "away": 15
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.41063,
+            0.58937
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 13,
+            "away": 15
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910156": {
+      "event_id": "401910156",
+      "league": "NBA",
+      "home": "Celtics",
+      "away": "Pistons",
+      "start_utc": "2026-12-21T01:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.6573,
+            0.3427
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 14
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.632257411,
+            0.367742589
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 31,
+            "away": 29
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.64421,
+            0.35579
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 14
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.5941,
+            0.4059
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 14
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910157": {
+      "event_id": "401910157",
+      "league": "NBA",
+      "home": "Bucks",
+      "away": "Warriors",
+      "start_utc": "2026-12-21T01:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.4986,
+            0.5014
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 12
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.294685043,
+            0.705314957
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 31,
+            "away": 29
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.4825,
+            0.5175
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 12
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.48849,
+            0.51151
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 14,
+            "away": 12
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "NBA:401910158": {
+      "event_id": "401910158",
+      "league": "NBA",
+      "home": "Clippers",
+      "away": "Pacers",
+      "start_utc": "2026-12-21T03:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "full_game_two_way",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.4406,
+            0.5594
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 13,
+            "away": 13
+          }
+        },
+        "own_elo": {
+          "model_id": "revue_own_future_only_elo_k24_v1",
+          "probabilities": [
+            0.376187345,
+            0.623812655
+          ],
+          "published_at_utc": "2026-12-18T23:50:18.203975+00:00",
+          "training_games": {
+            "home": 27,
+            "away": 30
+          },
+          "source": "only observed Revue-owned ESPN finals from prior runs",
+          "home_advantage_added": false
+        },
+        "advanced_team": {
+          "model_id": "elo_recent_margin_shadow_v1",
+          "probabilities": [
+            0.43957,
+            0.56043
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.768122+00:00",
+          "training_games": {
+            "home": 13,
+            "away": 13
+          }
+        },
+        "montecarlo_bayes": {
+          "model_id": "mc_bayes_elo_shadow_v1",
+          "probabilities": [
+            0.43756,
+            0.56244
+          ],
+          "published_at_utc": "2026-12-18T23:49:58.029937+00:00",
+          "training_games": {
+            "home": 13,
+            "away": 13
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "LALIGA:401882765": {
+      "event_id": "401882765",
+      "league": "LALIGA",
+      "home": "Athletic",
+      "away": "Betis",
+      "start_utc": "2026-12-21T20:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "1X2_90min",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.493750625,
+            0.226977302,
+            0.279272073
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 7
+          }
+        },
+        "football_advanced": {
+          "model_id": "advanced_shadow_v1",
+          "probabilities": [
+            0.50376,
+            0.23408,
+            0.26216
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.428026+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 7
+          }
+        }
+      },
+      "status": "pending",
+      "resolved_at_utc": null,
+      "home_score": null,
+      "away_score": null,
+      "result": null,
+      "score_source": null,
+      "model_scores": null,
+      "real_bet": false,
+      "stake_units": 0
+    },
+    "PL:401879202": {
+      "event_id": "401879202",
+      "league": "PL",
+      "home": "Chelsea",
+      "away": "Aston Villa",
+      "start_utc": "2026-12-21T20:00:00+00:00",
+      "locked_at_utc": "2026-12-18T23:50:18.203975+00:00",
+      "market": "1X2_90min",
+      "probabilities": {
+        "baseline": {
+          "model_id": "revue_independent_score_elo_v1",
+          "probabilities": [
+            0.3327,
+            0.2114,
+            0.4559
+          ],
+          "published_at_utc": "2026-12-18T23:49:54.517252+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 8
+          }
+        },
+        "football_advanced": {
+          "model_id": "advanced_shadow_v1",
+          "probabilities": [
+            0.32934,
+            0.21572,
+            0.45494
+          ],
+          "published_at_utc": "2026-12-18T23:49:57.428026+00:00",
+          "training_games": {
+            "home": 8,
+            "away": 8
           }
         }
       },
@@ -97972,6 +98642,40 @@
       "home_after": 1519.43,
       "away_after": 1589.93,
       "observed_home_outcome": 0
+    },
+    "BUNDESLIGA:401884700": {
+      "key": "BUNDESLIGA:401884700",
+      "league": "BUNDESLIGA",
+      "event_id": "401884700",
+      "home": "Bayern",
+      "away": "Bremen",
+      "start_utc": "2026-12-18T19:30:00+00:00",
+      "observed_at_utc": "2026-12-18T23:34:20.189073+00:00",
+      "home_score": 2,
+      "away_score": 0,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1528.53,
+      "away_before": 1498.18,
+      "home_after": 1539.48,
+      "away_after": 1487.23,
+      "observed_home_outcome": 1
+    },
+    "SERIEA:401874996": {
+      "key": "SERIEA:401874996",
+      "league": "SERIEA",
+      "event_id": "401874996",
+      "home": "Lecce",
+      "away": "Inter Milan",
+      "start_utc": "2026-12-18T19:45:00+00:00",
+      "observed_at_utc": "2026-12-18T23:34:20.189073+00:00",
+      "home_score": 1,
+      "away_score": 5,
+      "score_source": "ESPN scoreboard",
+      "home_before": 1448.12,
+      "away_before": 1541.87,
+      "home_after": 1439.28,
+      "away_after": 1550.71,
+      "observed_home_outcome": 0
     }
   },
   "elo_ratings": {
@@ -98018,7 +98722,7 @@
     "SERIEA": {
       "Como": 1550.85,
       "AS Roma": 1536.45,
-      "Lecce": 1448.12,
+      "Lecce": 1439.28,
       "Bologna": 1538.91,
       "Lazio": 1589.93,
       "Monza": 1487.88,
@@ -98032,7 +98736,7 @@
       "Udinese": 1440.19,
       "Frosinone": 1519.43,
       "Napoli": 1489.49,
-      "Inter Milan": 1541.87,
+      "Inter Milan": 1550.71,
       "Genoa": 1496.72,
       "Fiorentina": 1462.23,
       "Parma": 1463.05
@@ -98111,13 +98815,13 @@
       "Elversberg": 1500.89,
       "Augsburg": 1492.37,
       "Mainz": 1479.56,
-      "Bremen": 1498.18,
+      "Bremen": 1487.23,
       "Paderborn": 1486.15,
       "Hamburg": 1486.56,
       "Stuttgart": 1498.88,
       "Union Berlin": 1442.42,
       "Dortmund": 1542.78,
-      "Bayern": 1528.53,
+      "Bayern": 1539.48,
       "RB Leipzig": 1506.2,
       "Leverkusen": 1546.3,
       "Hoffenheim": 1510.75
@@ -98412,5 +99116,5 @@
       "Holy Cross": 1488.0
     }
   },
-  "updated_at_utc": "2026-12-18T20:28:31.290593+00:00"
+  "updated_at_utc": "2026-12-18T23:50:18.203975+00:00"
 }
