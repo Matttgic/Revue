@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-18T02:36:54.884491+00:00",
+  "generated_at_utc": "2026-12-18T05:04:37.346302+00:00",
   "mode": "SHADOW_NO_BET",
   "source": "ESPN archived scores",
   "leagues": {
@@ -604,20 +604,44 @@
             "margin_probability": 0.4589,
             "last_games_form": 5
           }
+        },
+        {
+          "event_id": "401910158",
+          "league": "NBA",
+          "home": "Clippers",
+          "away": "Pacers",
+          "start_utc": "2026-12-21T03:00:00+00:00",
+          "status": "shadow_non_calibre",
+          "model": "elo_recent_margin_shadow_v1",
+          "training_games": {
+            "home": 13,
+            "away": 12
+          },
+          "probabilities": {
+            "home_win": 0.42594,
+            "away_win": 0.57406
+          },
+          "odds": null,
+          "expected_margin_home": -2.452,
+          "components": {
+            "elo_probability": 0.43,
+            "margin_probability": 0.419,
+            "last_games_form": 5
+          }
         }
       ],
       "evaluation": {
-        "n": 91,
+        "n": 92,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.24763,
-          "logloss_binary": 0.68841
+          "brier_binary": 0.24819,
+          "logloss_binary": 0.68952
         },
         "baseline": {
-          "brier_binary": 0.25088,
-          "logloss_binary": 0.69505
+          "brier_binary": 0.25148,
+          "logloss_binary": 0.69626
         },
-        "brier_delta_candidate_minus_baseline": -0.00325,
+        "brier_delta_candidate_minus_baseline": -0.00329,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
@@ -1313,17 +1337,17 @@
         }
       ],
       "evaluation": {
-        "n": 76,
+        "n": 77,
         "status": "small_walk_forward_scores_only",
         "candidate": {
-          "brier_binary": 0.23069,
-          "logloss_binary": 0.65397
+          "brier_binary": 0.23003,
+          "logloss_binary": 0.65264
         },
         "baseline": {
-          "brier_binary": 0.22795,
-          "logloss_binary": 0.64796
+          "brier_binary": 0.22736,
+          "logloss_binary": 0.64679
         },
-        "brier_delta_candidate_minus_baseline": 0.00274,
+        "brier_delta_candidate_minus_baseline": 0.00267,
         "note": "No historical sportsbook odds; not a profit claim."
       }
     },
